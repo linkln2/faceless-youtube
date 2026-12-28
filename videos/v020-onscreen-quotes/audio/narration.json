@@ -1,0 +1,44 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "A journey of a thousand miles begins with a single step.",
+   "spoken": "A journey of a thousand miles begins with a single step.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "d7cd36154b4ca415",
+   "duration": 3.264
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "Every encounter is a once-in-a-lifetime moment.",
+   "spoken": "Every encounter is a once-in-a-lifetime moment.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "625df7d0d2ce2fc0",
+   "duration": 2.812
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "Fall seven times, stand up eight.",
+   "spoken": "Fall seven times, stand up eight.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "5f6e733cdb2136cb",
+   "duration": 2.036
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "Tomorrow, a new wind will blow.",
+   "spoken": "Tomorrow, a new wind will blow.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "8ff4e6f70c5c4bc1",
+   "duration": 1.733
+  }
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "In a small town in Japan, two strangers kept missing the same train. Her name was Aiko. His name was Ren.",
+   "spoken": "In a small town in Japan, two strangers kept missing the same train. Her name was Aiko. His name was Ren.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "0dea076cc169159a",
+   "duration": 7.095
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "One evening, the wind carried a little piece of paper into his hands. It was a poem.",
+   "spoken": "One evening, the wind carried a little piece of paper into his hands. It was a poem.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "2b4b3f307ae23c26",
+   "duration": 4.957
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "He returned it without reading a word. And somehow, that was enough for her to remember him.",
+   "spoken": "He returned it without reading a word. And somehow, that was enough for her to remember him.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "ed5edda85c3eabe6",
+   "duration": 5.278
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "That night, she kept thinking about the boy who never read her poem.",
+   "spoken": "That night, she kept thinking about the boy who never read her poem.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "82dd814c1ebab965",
+   "duration": 3.376
+  },
+  "vo_05.wav": {
+   "line": 5,
+   "text": "After that, they started noticing each other everywhere. On the morning train. At the station.",
+   "spoken": "After that, they started noticing each other everywhere. On the morning train. At the station.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "deb8c8949c685bb2",
+   "duration": 5.308
+  },
+  "vo_06.wav": {
+   "line": 6,
+   "text": "And once, beneath an umbrella, when the rain refused to stop.",
+   "spoken": "And once, beneath an umbrella, when the rain refused to stop.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "cb489f5fe9934b11",
+   "duration": 3.49
+  },
+  "vo_07.wav": {
+   "line": 7,
+   "text": "Neither of them said what they felt. But sometimes, the quietest moments say the most.",
+   "spoken": "Neither of them said what they felt. But sometimes, the quietest moments say the most.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "32aa349c36b04a9f",
+   "duration": 5.205
+  },
+  "vo_08.wav": {
+   "line": 8,
+   "text": "Then one evening, he didn't come. She waited until the last train had gone.",
+   "spoken": "Then one evening, he didn't come. She waited until the last train had gone.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "72c3a3840e00249b",
+   "duration": 4.253
+  },
+  "vo_09.wav": {
+   "line": 9,
+   "text": "Across town, Ren sat with an unfinished letter, and a message he couldn't bring himself to send.",
+   "spoken": "Across town, Ren sat with an unfinished letter, and a message he couldn't bring himself to send.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "2d3c1d52a57a9d88",
+   "duration": 5.608
+  },
+  "vo_10.wav": {
+   "line": 10,
+   "text": "Days passed. She began to wonder if their story had ended before it ever began.",
+   "spoken": "Days passed. She began to wonder if their story had ended before it ever began.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "2590d173ca19aa79",
+   "duration": 4.615
+  },
+  "vo_11.wav": {
+   "line": 11,
+   "text": "Until one night, her phone lit up. A simple message. \"Will you meet me at the festival?\"",
+   "spoken": "Until one night, her phone lit up. A simple message. \"Will you meet me at the festival?\"",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "9d32c0f7361f17b4",
+   "duration": 4.854
+  },
+  "vo_12.wav": {
+   "line": 12,
+   "text": "Under the Tanabata lights, they found each other again.",
+   "spoken": "Under the Tanabata lights, they found each other again.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "566e59321b8ce44a",
+   "duration": 2.933
+  },
+  "vo_13.wav": {
+   "line": 13,
+   "text": "Later, by the river, he handed her a little folded poem. This time, she opened it. It said...",
+   "spoken": "Later, by the river, he handed her a little folded poem. This time, she opened it. It said...",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "5fda76c901385cbe",
+   "duration": 5.655
+  },
+  "vo_14.wav": {
+   "line": 14,
+   "text": "\"If I could make one wish beneath a thousand stars, it would be for one more ordinary day with you.\"",
+   "spoken": "\"If I could make one wish beneath a thousand stars, it would be for one more ordinary day with you.\"",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "cdba737642f528ba",
+   "duration": 5.5
+  },
+  "vo_15.wav": {
+   "line": 15,
+   "text": "And as the fireworks lit up the sky, Aiko finally understood.",
+   "spoken": "And as the fireworks lit up the sky, Aiko finally understood.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "9576e58c98cd8a1d",
+   "duration": 3.853
+  },
+  "vo_16.wav": {
+   "line": 16,
+   "text": "Some love stories don't begin with a confession. Sometimes, they begin with someone choosing to come back.",
+   "spoken": "Some love stories don't begin with a confession. Sometimes, they begin with someone choosing to come back.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "lang": "en-us",
+   "sig": "5ef4f5796ee3f079",
+   "duration": 6.241
+  }
+ }
+}

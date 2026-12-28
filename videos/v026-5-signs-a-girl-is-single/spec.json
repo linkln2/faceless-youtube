@@ -1,0 +1,720 @@
+{
+ "id": "v026-girl-single-signs",
+ "title": "5 Signs a Girl Is Single",
+ "fps": 30,
+ "platforms": [
+  "yt"
+ ],
+ "sources": {
+  "g01": {
+   "file": "g01_v020_Woman_walking_towards_camera_109ccd80.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g02": {
+   "file": "g02_v023_Woman_asking_for_contact_98d6bd2f.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g03": {
+   "file": "g03_v023_Woman_dancing_on_city_street_6b2661d6.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g04": {
+   "file": "g04_v023_Woman_pointing_at_camera_b03e3714.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g05": {
+   "file": "g05_v023_Woman_sharing_contact_information_6a73f185.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g06": {
+   "file": "g06_v023_Woman_walking_toward_camera_48ece1b5.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g07": {
+   "file": "g07_v024_2.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g08": {
+   "file": "g08_v024_4.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g09": {
+   "file": "g09_v025_Person_jumping_and_turning_around_4b39c139.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g10": {
+   "file": "g10_v025_Woman_waves_and_smiles_on_31a1c09e.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  }
+ },
+ "music": {
+  "file": "videos/v026-5-signs-a-girl-is-single/Stylish Vlog Event Trap by Infraction [Copyright Free Music].mp3",
+  "allow_unlisted": true,
+  "style": "upbeat-dance",
+  "gain_db": -20.0,
+  "duck_db": -3.0
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "01-hook",
+    "seconds": 2.08,
+    "shots": {
+     "source": "g04",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "02-last-one",
+    "seconds": 2.16,
+    "shots": {
+     "source": "g01",
+     "source_in": 4.8,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "03-num1",
+    "seconds": 2.17,
+    "shots": {
+     "source": "g03",
+     "source_in": 0.5,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "04-solo",
+    "seconds": 1.31,
+    "shots": {
+     "source": "g09",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "05-trips",
+    "seconds": 1.65,
+    "shots": {
+     "source": "g10",
+     "source_in": 4.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "06-num2",
+    "seconds": 2.17,
+    "shots": {
+     "source": "g02",
+     "source_in": 2.2,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "07-chat",
+    "seconds": 2.22,
+    "shots": {
+     "source": "g05",
+     "source_in": 2.4,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "08-num3",
+    "seconds": 1.42,
+    "shots": {
+     "source": "g10",
+     "source_in": 1.8,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "09-weekends",
+    "seconds": 1.41,
+    "shots": {
+     "source": "g06",
+     "source_in": 3.5,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "10-num4",
+    "seconds": 1.45,
+    "shots": {
+     "source": "g07",
+     "source_in": 0.5,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "11-cat",
+    "seconds": 2.05,
+    "shots": {
+     "source": "g07",
+     "source_in": 4.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "12-num5",
+    "seconds": 2.31,
+    "shots": {
+     "source": "g08",
+     "source_in": 3.5,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "13-question",
+    "seconds": 1.78,
+    "shots": {
+     "source": "g04",
+     "source_in": 5.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "14-which",
+    "seconds": 1.73,
+    "shots": {
+     "source": "g03",
+     "source_in": 5.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "15-ending",
+    "seconds": 2.81,
+    "shots": {
+     "source": "g06",
+     "source_in": 5.0,
+     "framing": "wide"
+    }
+   }
+  ]
+ },
+ "narration": {
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+   {
+    "text": "Five signs a girl might be single.",
+    "at": 0.1
+   },
+   {
+    "text": "And the last one is the most obvious."
+   },
+   {
+    "text": "Number one. She talks about doing fun things on her own, like solo trips or concerts."
+   },
+   {
+    "text": "Number two. She replies fast, even late at night, and keeps the chat going."
+   },
+   {
+    "text": "Number three. Her weekends always seem to be free."
+   },
+   {
+    "text": "Number four. She never mentions a boyfriend, not even once."
+   },
+   {
+    "text": "Number five. She asks if you're single."
+   },
+   {
+    "text": "That's rarely a random question!"
+   },
+   {
+    "text": "Which sign do you notice first? Comment one to five."
+   }
+  ]
+ },
+ "subtitles": {
+  "mode": "text",
+  "uppercase": true,
+  "max_chars_per_line": 20,
+  "max_lines": 2,
+  "size": 78,
+  "cues": [
+   {
+    "start": 0.1,
+    "end": 2.09,
+    "text": "FIVE SIGNS A GIRL\nMIGHT BE SINGLE.",
+    "color": "#FFF000",
+    "size": 92
+   },
+   {
+    "start": 2.12,
+    "end": 4.38,
+    "text": "AND THE LAST ONE IS\nTHE MOST OBVIOUS."
+   },
+   {
+    "start": 4.41,
+    "end": 5.44,
+    "text": "NUMBER ONE.",
+    "color": "#FFF000",
+    "size": 110
+   },
+   {
+    "start": 5.47,
+    "end": 6.64,
+    "text": "SHE TALKS\nABOUT DOING FUN"
+   },
+   {
+    "start": 6.67,
+    "end": 7.8,
+    "text": "THINGS ON HER OWN,",
+    "color": "#FFF000"
+   },
+   {
+    "start": 7.83,
+    "end": 9.69,
+    "text": "LIKE SOLO TRIPS\nOR CONCERTS."
+   },
+   {
+    "start": 9.72,
+    "end": 10.71,
+    "text": "NUMBER TWO.",
+    "color": "#FFF000",
+    "size": 110
+   },
+   {
+    "start": 10.74,
+    "end": 12.0,
+    "text": "SHE REPLIES FAST,",
+    "color": "#FFF000"
+   },
+   {
+    "start": 12.03,
+    "end": 12.73,
+    "text": "EVEN LATE AT NIGHT,"
+   },
+   {
+    "start": 12.76,
+    "end": 14.33,
+    "text": "AND KEEPS THE\nCHAT GOING."
+   },
+   {
+    "start": 14.36,
+    "end": 15.31,
+    "text": "NUMBER THREE.",
+    "color": "#FFF000",
+    "size": 110
+   },
+   {
+    "start": 15.34,
+    "end": 17.23,
+    "text": "HER WEEKENDS ALWAYS\nSEEM TO BE FREE.",
+    "color": "#FFF000"
+   },
+   {
+    "start": 17.26,
+    "end": 18.25,
+    "text": "NUMBER FOUR.",
+    "color": "#FFF000",
+    "size": 110
+   },
+   {
+    "start": 18.28,
+    "end": 19.85,
+    "text": "SHE NEVER MENTIONS\nA BOYFRIEND,",
+    "color": "#FF3434"
+   },
+   {
+    "start": 19.88,
+    "end": 20.85,
+    "text": "NOT EVEN ONCE."
+   },
+   {
+    "start": 20.88,
+    "end": 21.67,
+    "text": "NUMBER FIVE.",
+    "color": "#FFF000",
+    "size": 110
+   },
+   {
+    "start": 21.7,
+    "end": 23.09,
+    "text": "SHE ASKS IF\nYOU'RE SINGLE.",
+    "color": "#FF3434",
+    "size": 100
+   },
+   {
+    "start": 23.12,
+    "end": 24.94,
+    "text": "THAT'S RARELY A\nRANDOM QUESTION!"
+   },
+   {
+    "start": 24.97,
+    "end": 26.74,
+    "text": "WHICH SIGN DO\nYOU NOTICE FIRST?",
+    "color": "#FFF000"
+   },
+   {
+    "start": 26.77,
+    "end": 28.26,
+    "text": "COMMENT ONE TO FIVE.",
+    "color": "#FF3434"
+   }
+  ]
+ },
+ "labels": {
+  "03-num1": [
+   {
+    "text": "#1",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1000,
+    "size": 170,
+    "seconds": 1.6
+   },
+   {
+    "text": "DOES FUN THINGS SOLO",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1130,
+    "size": 84,
+    "seconds": 1.6
+   }
+  ],
+  "06-num2": [
+   {
+    "text": "#2",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1000,
+    "size": 170,
+    "seconds": 1.6
+   },
+   {
+    "text": "REPLIES FAST",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1130,
+    "size": 84,
+    "seconds": 1.6
+   }
+  ],
+  "08-num3": [
+   {
+    "text": "#3",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1000,
+    "size": 170,
+    "seconds": 1.39
+   },
+   {
+    "text": "FREE WEEKENDS",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1130,
+    "size": 84,
+    "seconds": 1.39
+   }
+  ],
+  "10-num4": [
+   {
+    "text": "#4",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1000,
+    "size": 170,
+    "seconds": 1.42
+   },
+   {
+    "text": "NO BOYFRIEND TALK",
+    "fill": "#FF3434",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1130,
+    "size": 84,
+    "seconds": 1.42
+   }
+  ],
+  "12-num5": [
+   {
+    "text": "#5",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1000,
+    "size": 170,
+    "seconds": 1.6
+   },
+   {
+    "text": "ASKS IF YOU'RE SINGLE",
+    "fill": "#FF3434",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1130,
+    "size": 84,
+    "seconds": 1.6
+   },
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 760,
+    "y": 640,
+    "size": 170,
+    "seconds": 1.2
+   }
+  ],
+  "07-chat": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 490,
+    "y": 660,
+    "size": 170,
+    "seconds": 1.2
+   }
+  ],
+  "13-question": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 820,
+    "y": 620,
+    "size": 170,
+    "seconds": 1.0
+   }
+  ],
+  "15-ending": [
+   {
+    "text": "WHICH SIGN DO YOU NOTICE FIRST? ♥",
+    "fill": "#ffffff",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1100,
+    "size": 62,
+    "seconds": 2.78
+   },
+   {
+    "text": "COMMENT 1–5",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1210,
+    "size": 100,
+    "seconds": 2.78
+   }
+  ]
+ },
+ "effects": {
+  "transitions": [
+   {
+    "section": "03-num1",
+    "effect": "flash",
+    "frames": 4
+   },
+   {
+    "section": "06-num2",
+    "effect": "flash",
+    "frames": 4
+   },
+   {
+    "section": "08-num3",
+    "effect": "flash",
+    "frames": 4
+   },
+   {
+    "section": "10-num4",
+    "effect": "flash",
+    "frames": 4
+   },
+   {
+    "section": "12-num5",
+    "effect": "flash",
+    "frames": 4
+   }
+  ]
+ },
+ "sfx": {
+  "on_cuts": false,
+  "section_whoosh": false,
+  "gain_db": -4.0,
+  "prefer": {
+   "label": "sparkle"
+  }
+ },
+ "style": {
+  "labels": {
+   "font": "Impact",
+   "font_style": "Regular"
+  },
+  "subtitles": {
+   "font": "Impact",
+   "font_style": "Regular",
+   "outline": 8,
+   "stroke_width": 10
+  },
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -6.5
+  }
+ },
+ "export": {
+  "file": "girl-single-signs-preview.mp4"
+ },
+ "_notes": "10 girls drawn at random (SystemRandom) from v020/v023/v024/v025; clips copied byte-for-byte with gNN_<project>_ prefixes. Music: owner-placed Infraction track copied from v025."
+}

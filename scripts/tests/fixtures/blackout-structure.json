@@ -1,0 +1,289 @@
+{
+  "_comment": "Frozen copy of the v012 blackout structure (5-bar drop, library-selected music) for the tests; the live spec in videos/ may change.",
+  "id": "v012-dark-vs-pastel-kawaii",
+  "title": "Dark Kawaii 🖤 vs Pastel Kawaii 🩷",
+  "fps": 30,
+  "platforms": [
+    "yt",
+    "tiktok",
+    "ig",
+    "fb"
+  ],
+  "narration": [],
+  "music": {
+    "style": "kawaii-pop",
+    "nominal_bpm": 150
+  },
+  "sources": {
+    "doorway": {
+      "file": "Two_girls_in_doorway_blackout_84d46810.mp4",
+      "notes": "720x1280 24 fps; girls standing; lights go out instantly at 3.00 s (Y 163 -> 16 by 3.33 s); slow fade back from 4.3 s is NOT used",
+      "size": [
+        720,
+        1280
+      ],
+      "framings": {
+        "both-wide": "fill"
+      }
+    },
+    "danceA": {
+      "file": "Two_women_performing_robotic_dance_af048db7.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "same duo, same doorway, synchronised robotic dance, 7.93 s, 720x1280 24 fps. Framings from scripts/v011-build-vo.py (GOTH/PINK/BOTH)",
+      "framings": {
+        "dark-wide": [
+          210,
+          230,
+          600
+        ],
+        "dark-close": [
+          300,
+          185,
+          450
+        ],
+        "dark-push": [
+          230,
+          200,
+          520,
+          300
+        ],
+        "pastel-wide": [
+          210,
+          490,
+          600
+        ],
+        "pastel-close": [
+          300,
+          510,
+          450
+        ],
+        "pastel-push": [
+          230,
+          500,
+          520,
+          300
+        ],
+        "both": [
+          230,
+          345,
+          520
+        ],
+        "both-wide": "fill",
+        "both-push": [
+          200,
+          345,
+          450,
+          240
+        ]
+      }
+    },
+    "danceB": {
+      "file": null,
+      "expected_duration": 7.93,
+      "optional": true,
+      "status": "optional upgrade: a second, more explosive take for the drop (Flow, 1080p if possible); until then the drop reuses danceA"
+    },
+    "cover": {
+      "file": "Neon Gothic and Pastel Kawaii Duo-2.png",
+      "still": true,
+      "size": [
+        941,
+        1672
+      ]
+    },
+    "hook": {
+      "file": "Neon Kawaii Idol Duo-1.png",
+      "still": true
+    }
+  },
+  "structure": {
+    "beats_per_bar": 4,
+    "sections": [
+      {
+        "name": "dark",
+        "bars": 3,
+        "cut_every": 2,
+        "label": "DARK KAWAII 🖤",
+        "shots": {
+          "source": "danceA",
+          "source_in": 0.0,
+          "framings": [
+            "dark-wide",
+            "dark-close",
+            "dark-push"
+          ]
+        }
+      },
+      {
+        "name": "pastel",
+        "bars": 2,
+        "cut_every": 2,
+        "label": "PASTEL KAWAII 🩷",
+        "shots": {
+          "source": "danceA",
+          "source_in": 1.6,
+          "framings": [
+            "pastel-wide",
+            "pastel-close",
+            "pastel-push"
+          ]
+        }
+      },
+      {
+        "name": "together",
+        "beats": 2,
+        "shots": {
+          "source": "doorway",
+          "align": {
+            "source_time": 3.0,
+            "to": "end"
+          },
+          "framing": "both-wide"
+        }
+      },
+      {
+        "name": "blackout",
+        "beats": 2,
+        "music": "silent",
+        "continues": true,
+        "events": {
+          "stop": [
+            "start"
+          ],
+          "build": [
+            "end"
+          ]
+        }
+      },
+      {
+        "name": "drop",
+        "bars": 5,
+        "cut_every": 2,
+        "drop": true,
+        "events": {
+          "section": [
+            "start"
+          ]
+        },
+        "shots": {
+          "source": "danceA",
+          "source_in": 0.0,
+          "framings": [
+            "both-wide",
+            "dark-close",
+            "pastel-close",
+            "both-push",
+            "both"
+          ],
+          "last": {
+            "source": "danceA",
+            "source_in": 4.0,
+            "framing": "both-wide"
+          }
+        }
+      },
+      {
+        "name": "vote",
+        "bars": 2,
+        "label": "DARK 🖤 or LIGHT 🩷?",
+        "shots": {
+          "source": "cover",
+          "source_in": 0.0,
+          "framing": "push"
+        }
+      }
+    ]
+  },
+  "sfx": {
+    "on_cuts": false,
+    "section_whoosh": false,
+    "_comment": "no whooshes / noise risers (harsh); tonal sounds only: click, reverse chime, sub impact, sparkle pops",
+    "prefer": {
+      "stop": "click",
+      "build": "reverse-chime-0.4",
+      "section": "sub-impact-01",
+      "label": "sparkle"
+    }
+  },
+  "labels": {
+    "_comment": "FilmCraft text has no emoji glyphs (renders NO GLYPH); the heart U+2665 works and takes the fill colour",
+    "dark": [
+      {
+        "text": "♥ DARK KAWAII ♥",
+        "fill": "#ff2e88",
+        "stroke": "#14000a",
+        "y": 1470,
+        "size": 96
+      }
+    ],
+    "pastel": [
+      {
+        "text": "♥ PASTEL KAWAII ♥",
+        "fill": "#ffc4e6",
+        "stroke": "#9b3cff",
+        "y": 1470,
+        "size": 96
+      }
+    ],
+    "vote": [
+      {
+        "text": "DARK ♥",
+        "fill": "#1b1b1b",
+        "stroke": "#ff2e88",
+        "y": 1330,
+        "size": 120
+      },
+      {
+        "text": "or LIGHT ♥ ?",
+        "fill": "#ffc4e6",
+        "stroke": "#9b3cff",
+        "y": 1480,
+        "size": 104,
+        "delay_beats": 1
+      }
+    ]
+  },
+  "effects": {
+    "punch": [
+      "dark",
+      "pastel",
+      "drop"
+    ],
+    "transitions": [
+      {
+        "section": "pastel",
+        "effect": "zoom_blur",
+        "frames": 4
+      },
+      {
+        "section": "together",
+        "effect": "cross_zoom",
+        "frames": 4
+      },
+      {
+        "section": "drop",
+        "effect": "flash",
+        "frames": 6
+      },
+      {
+        "section": "drop",
+        "every_other_cut": "zoom_blur",
+        "frames": 4
+      },
+      {
+        "section": "vote",
+        "effect": "dip",
+        "color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "frames": 6
+      }
+    ]
+  }
+}

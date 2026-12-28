@@ -1,0 +1,88 @@
+# v019 FINAL NARRATION — A Journey Between Two Worlds
+# Verified 2026-11-20. Changes from script-owner-original.txt are listed at the end.
+# One paragraph = one narration line (whole sentences, Kokoro af_heart).
+
+## Opening
+What if one journey could take us from ancient temples to breathtaking ocean cliffs, from peaceful Japanese gardens to the colorful streets of South Korea?
+Today, we're exploring eight unforgettable destinations along a virtual cruise route.
+Our adventure begins in Tokyo. And every stop has a different story to tell.
+
+## Tokyo
+Tokyo is a city of contrasts. Beyond its futuristic skyline, centuries of tradition are still part of everyday life.
+At Senso-ji Temple in Asakusa, the enormous red lantern, the five-story pagoda and the lively Nakamise shopping street create one of Japan's most recognizable scenes.
+As we leave Tokyo behind, the skyline slowly disappears, and the open sea welcomes us.
+
+## Muroran
+Far to the north, Hokkaido reveals a completely different side of Japan.
+Near Muroran, Cape Chikyu rises above the Pacific Ocean, where steep cliffs meet an endless blue horizon.
+The white lighthouse stands over the rugged coastline, while powerful waves break against the rocks below.
+Sometimes, the most unforgettable view is simply the ocean stretching as far as you can see.
+
+## Sakata
+Continuing along Japan's coast, we reach Sakata, a historic port city shaped by trade and tradition.
+The Sankyo Soko rice warehouses, built in 1893, remind us of a time when rice and coastal shipping helped the region prosper.
+Beneath the tall zelkova trees, their wooden walls preserve the character of an earlier Japan.
+Sakata is also home to Somaro, a former traditional restaurant that is now a registered cultural property, where Sakata's maiko still dance for visitors.
+
+## Kanazawa
+Next is Kanazawa, where craftsmanship, history and nature seem to belong together.
+Kenrokuen is celebrated as one of Japan's three great landscape gardens.
+Its peaceful ponds, winding paths, carefully shaped trees and iconic stone lantern create a scene that transforms beautifully with the seasons.
+Nearby, the wooden streets of Higashi Chaya and the historic Kanazawa Castle grounds reveal more of the city's heritage.
+Nothing here needs to be rushed. Every view invites you to stop and look a little longer.
+
+## Busan
+Now we cross the sea and arrive in South Korea. Busan welcomes us with an entirely different kind of beauty.
+High above the city, Gamcheon Culture Village is a maze of narrow pathways, colorful houses, murals and rooftops.
+But behind its cheerful appearance lies a deeper history. The neighborhood grew as a home for refugees during the Korean War.
+Over time, community creativity and art projects helped transform it into the destination visitors know today.
+Here, the past and present meet, and every little alley leads to another unexpected view.
+
+## Yatsushiro
+Our journey returns to Japan, this time to Yatsushiro on the island of Kyushu. Here, the atmosphere becomes quieter again.
+Shohinken Garden offers a glimpse into traditional Japanese landscape design, where water, plants and architecture work together in harmony.
+In late May and early June, its famous Higo irises bring delicate shades of purple and white to the garden.
+Not every beautiful destination needs noise or crowds. Some are best enjoyed in silence.
+
+## Kochi
+Further along Japan's southern coast, Kochi invites us into the country's castle history.
+Kochi Castle is remarkable because both its keep and its main palace, rebuilt in the seventeen hundreds, still stand today. That's a rare combination in Japan.
+Its white walls, dark tiled roofs and imposing stone foundations reveal the craftsmanship of another era.
+
+## Osaka
+Then comes Osaka, a city that knows how to surprise you.
+During the day, Osaka Castle Park offers a peaceful escape, with historic architecture rising above the trees.
+But after sunset, the city reveals another personality.
+In Dotonbori, giant illuminated signs light up the streets, sightseeing boats glide along the canal, and crowds gather around restaurants and food stalls.
+From the peaceful gardens of Kanazawa to the glowing streets of Osaka, Japan never seems to run out of contrasts.
+
+## Return to Tokyo
+And finally, our journey brings us back to Tokyo. The skyline appears across the water, with Rainbow Bridge welcoming us into the bay.
+Along our illustrative route, that's about four thousand nine hundred kilometers of ancient temples, spectacular coastlines, historic towns, colorful neighborhoods and extraordinary gardens.
+Together, they tell a story of culture, history and discovery.
+Now I have one question for you. If you could choose just one of these places to visit, which would it be?
+Tell me in the comments, and join me for our next virtual journey.
+
+# ---------------------------------------------------------------
+# Changes from the owner's working script (and why)
+# - Opening: "remarkable virtual cruise route" -> "virtual cruise route" (keeps it clearly illustrative).
+# - Tokyo: "historic pagoda" -> "five-story pagoda" (the current pagoda is a 1973 reconstruction); "enormous red lantern".
+# - Sakata/Somaro: now "a former traditional restaurant that is now a registered cultural property, where Sakata's maiko
+#   still dance for visitors". Somaro (Edo-era ryotei Soma-ya) was registered as a Tangible Cultural Property in 1996,
+#   reopened in 2000; maiko dance performances are held there.
+# - Sankyo Soko: 1893 confirmed (built by the Sakai family for the Sakata Rice Exchange; National Historic Site 2021).
+# - Busan: "developed" -> "grew" (wording only). Refugee origins and later art projects are well documented.
+# - Yatsushiro: "late spring and early summer" -> "late May and early June" (city leaflets: late May to mid-June;
+#   full bloom early June). Shohinken is a designated Place of Scenic Beauty.
+# - Kochi: "original castle tower and main palace" -> "both its keep and its main palace, rebuilt in the seventeen
+#   hundreds, still stand today". The surviving buildings date from the 1729-1753 rebuild after the 1727 fire;
+#   Kochi is widely described as the only castle where both keep and honmaru palace survive ("rare" is the safe word).
+# - Return: added the ~4,900 km line, framed as "our illustrative route" (no ship or operator named).
+# - Trimmed for a ~5-minute runtime (first measured version was 316 s of speech): removed repeated reflective
+#   lines (Tokyo 'past and present', Sakata closing, Busan-to-Yatsushiro bridge, Kochi 'walking through' and
+#   'above the city', Osaka 'neon reflections', 'every destination showed us'); all facts and the stop order kept.
+# - Several adjacent short sentences are merged into one narration line so the voice is generated as whole sentences.
+# Pronunciation notes for TTS: Senso-ji (SEN-soh-jee), Nakamise (nah-kah-MEE-seh), Muroran (moo-ROH-rahn),
+#   Chikyu (CHEE-kyoo), Sankyo Soko (SAHN-kyoh SOH-koh), Somaro (SOH-mah-roh), Kenrokuen (ken-ROH-koo-en),
+#   Higashi Chaya (hee-GAH-shee CHAH-yah), Gamcheon (GAHM-chun), Yatsushiro (yah-tsoo-SHEE-roh),
+#   Shohinken (SHOH-heen-ken), Higo (HEE-goh), Dotonbori (doh-TOHN-boh-ree).

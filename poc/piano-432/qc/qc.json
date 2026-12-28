@@ -1,0 +1,202 @@
+{
+ "calibration": {
+  "salamander": {
+   "bend": -1334,
+   "bend_cents": -32.568359375,
+   "notes": [
+    {
+     "midi": 45,
+     "et432": 108.0,
+     "measured": 107.53463537481672,
+     "dev_cents": -7.475887435745468
+    },
+    {
+     "midi": 57,
+     "et432": 216.0,
+     "measured": 216.02828021653227,
+     "dev_cents": 0.22665031937756855
+    },
+    {
+     "midi": 61,
+     "et432": 272.1429467772926,
+     "measured": 271.99103741474926,
+     "dev_cents": -0.9666393766233474
+    },
+    {
+     "midi": 69,
+     "et432": 432.0,
+     "measured": 431.9926115926908,
+     "dev_cents": -0.0296091937145765
+    },
+    {
+     "midi": 73,
+     "et432": 544.2858935545852,
+     "measured": 545.2200231875297,
+     "dev_cents": 2.9686803866232445
+    },
+    {
+     "midi": 81,
+     "et432": 864.0,
+     "measured": 865.5706338965174,
+     "dev_cents": 3.144289772768413
+    }
+   ]
+  },
+  "osiris": {
+   "bend": -1492,
+   "bend_cents": -36.42578125,
+   "notes": [
+    {
+     "midi": 45,
+     "et432": 108.0,
+     "measured": 107.38174018377987,
+     "dev_cents": -9.939146967545039
+    },
+    {
+     "midi": 57,
+     "et432": 216.0,
+     "measured": 215.51825130011656,
+     "dev_cents": -3.865514824992949
+    },
+    {
+     "midi": 61,
+     "et432": 272.1429467772926,
+     "measured": 271.8314020692565,
+     "dev_cents": -1.983023157151997
+    },
+    {
+     "midi": 69,
+     "et432": 432.0,
+     "measured": 432.0032657859358,
+     "dev_cents": 0.013087542681787186
+    },
+    {
+     "midi": 73,
+     "et432": 544.2858935545852,
+     "measured": 544.3680685822653,
+     "dev_cents": 0.2613579909151784
+    },
+    {
+     "midi": 81,
+     "et432": 864.0,
+     "measured": 865.2759994155996,
+     "dev_cents": 2.5548889090483557
+    }
+   ]
+  }
+ },
+ "renders": [
+  {
+   "stem": "piano432_A_basic_salamander",
+   "format": "48000 Hz / PCM_24 / 2 ch",
+   "duration_s": 120.95,
+   "lufs": -22.000000000741895,
+   "short_term_p10_p95": [
+    -24.93647901610175,
+    -20.214930926208172
+   ],
+   "loudness_range_lu": 4.721548089893577,
+   "sample_peak_dbfs": -4.276716320566171,
+   "clipped_samples": 0,
+   "held_note_pitch": [
+    {
+     "beat": 92,
+     "midi": 73,
+     "et432": 544.2858935545852,
+     "measured": 545.3599074761149,
+     "dev_cents": 3.4127972052937836
+    },
+    {
+     "beat": 76,
+     "midi": 75,
+     "et432": 610.9402589451771,
+     "measured": 611.6575982264629,
+     "dev_cents": 2.031546716230344
+    }
+   ],
+   "raw_tail_rms_dbfs": -103.7489282733239,
+   "lead_in_rms_dbfs": -240.0,
+   "spectral_centroid_hz": 287.77778392817123,
+   "energy_above_4k_pct": 0.0006882254982573472,
+   "energy_below_120_pct": 31.197478656443522,
+   "suspect_clicks_s": [],
+   "dc_offset": 2.8329761476823575e-05
+  },
+  {
+   "stem": "piano432_B_expressive_salamander",
+   "format": "48000 Hz / PCM_24 / 2 ch",
+   "duration_s": 124.45,
+   "lufs": -22.00395796709461,
+   "short_term_p10_p95": [
+    -32.01094609622146,
+    -17.49736497410419
+   ],
+   "loudness_range_lu": 14.51358112211727,
+   "sample_peak_dbfs": -1.0867811867692025,
+   "clipped_samples": 0,
+   "held_note_pitch": [
+    {
+     "beat": 92,
+     "midi": 73,
+     "et432": 544.2858935545852,
+     "measured": 545.3627525007864,
+     "dev_cents": 3.42182865529014
+    },
+    {
+     "beat": 76,
+     "midi": 75,
+     "et432": 610.9402589451771,
+     "measured": 611.5930922760748,
+     "dev_cents": 1.8489596167097075
+    }
+   ],
+   "raw_tail_rms_dbfs": -101.50196625392039,
+   "lead_in_rms_dbfs": -240.0,
+   "spectral_centroid_hz": 301.830359948979,
+   "energy_above_4k_pct": 0.0022175016643847805,
+   "energy_below_120_pct": 38.520355344314915,
+   "suspect_clicks_s": [
+    74.726
+   ],
+   "dc_offset": 3.7793209211277455e-05
+  },
+  {
+   "stem": "piano432_C_expressive_osiris-warm",
+   "format": "48000 Hz / PCM_24 / 2 ch",
+   "duration_s": 124.4,
+   "lufs": -22.000000001090147,
+   "short_term_p10_p95": [
+    -27.941026056168738,
+    -18.46775206663066
+   ],
+   "loudness_range_lu": 9.473273989538079,
+   "sample_peak_dbfs": -2.679667192812601,
+   "clipped_samples": 0,
+   "held_note_pitch": [
+    {
+     "beat": 92,
+     "midi": 73,
+     "et432": 544.2858935545852,
+     "measured": 543.75680272249,
+     "dev_cents": -1.6837209401908348
+    },
+    {
+     "beat": 76,
+     "midi": 75,
+     "et432": 610.9402589451771,
+     "measured": 611.3597011226445,
+     "dev_cents": 1.1881741495094649
+    }
+   ],
+   "raw_tail_rms_dbfs": -240.0,
+   "lead_in_rms_dbfs": -240.0,
+   "spectral_centroid_hz": 148.65738736370898,
+   "energy_above_4k_pct": 5.24673659201168e-05,
+   "energy_below_120_pct": 51.58941379891858,
+   "suspect_clicks_s": [
+    0.544
+   ],
+   "dc_offset": 1.3858949943242988e-06
+  }
+ ]
+}

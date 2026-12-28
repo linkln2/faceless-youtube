@@ -1,0 +1,34 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "Every morning starts the same way...",
+   "spoken": "Every morning starts the same way...",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "8cad9c69b6a2fdab",
+   "duration": 1.808
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "But today... I feel different.",
+   "spoken": "But today... I feel different.",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "4e2d3e6e33786c80",
+   "duration": 1.714
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "Now... let's make today unforgettable.",
+   "spoken": "Now... let's make today unforgettable.",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "b8ceec0c61c13c78",
+   "duration": 2.219
+  }
+ }
+}

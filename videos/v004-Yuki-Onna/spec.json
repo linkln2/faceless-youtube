@@ -1,0 +1,735 @@
+{
+ "id": "v004-yuki-onna",
+ "title": "Yuki-Onna — The Beautiful Wife Who Wasn't Human",
+ "fps": 30,
+ "platforms": [
+  "yt"
+ ],
+ "sources": {
+  "s01": {
+   "file": "assets/scenes/s01_first_encounter_in_snow.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     700,
+     135
+    ]
+   }
+  },
+  "s02": {
+   "file": "assets/scenes/s02_snow_hut_silent_warning.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     480,
+     640,
+     138
+    ]
+   }
+  },
+  "s03": {
+   "file": "assets/scenes/s03_spring_reunion_under_cherry_blossoms.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     768,
+     132
+    ]
+   }
+  },
+  "s05": {
+   "file": "assets/scenes/s05_family_with_newborn.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     720,
+     136
+    ]
+   }
+  },
+  "s06": {
+   "file": "assets/scenes/s06_winter_hearth_conversation.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     138,
+     500,
+     640,
+     125
+    ]
+   }
+  },
+  "s07": {
+   "file": "assets/scenes/s07_supernatural_revelation.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     138,
+     512,
+     600,
+     125
+    ]
+   }
+  },
+  "s08": {
+   "file": "assets/scenes/s08_farewell_over_sleeping_children.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     138,
+     512,
+     840,
+     145
+    ]
+   }
+  },
+  "s09": {
+   "file": "assets/scenes/s09_farewell_in_snowstorm.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     700,
+     130
+    ]
+   }
+  },
+  "s10": {
+   "file": "assets/scenes/s10_family_watches_distant_spirit_at_dawn.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "wide": [
+     125,
+     512,
+     768,
+     130
+    ],
+    "close": [
+     140,
+     560,
+     560,
+     150
+    ]
+   }
+  },
+  "s11": {
+   "file": "assets/scenes/s11_return_to_village.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     470,
+     836,
+     124
+    ]
+   }
+  },
+  "s12": {
+   "file": "assets/scenes/s12_welcome_home.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     470,
+     800,
+     122
+    ]
+   }
+  },
+  "s13": {
+   "file": "assets/scenes/s13_yuki_sewing.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "face": [
+     150,
+     420,
+     560,
+     160
+    ],
+    "wide": [
+     115,
+     470,
+     836,
+     126
+    ]
+   }
+  },
+  "s14": {
+   "file": "assets/scenes/s14_family_happiness.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     135,
+     470,
+     961,
+     140
+    ]
+   }
+  },
+  "s15": {
+   "file": "assets/scenes/s15_confrontation.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "wide": [
+     115,
+     470,
+     836,
+     122
+    ],
+    "her": [
+     150,
+     700,
+     640,
+     158
+    ]
+   }
+  },
+  "s16": {
+   "file": "assets/scenes/s16_snow_hut_memory.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "wide": [
+     115,
+     470,
+     836,
+     124
+    ],
+    "close": [
+     150,
+     600,
+     600,
+     158
+    ]
+   }
+  },
+  "s17": {
+   "file": "assets/scenes/s17_secret_promise.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "wide": [
+     115,
+     470,
+     836,
+     124
+    ],
+    "close": [
+     150,
+     520,
+     600,
+     158
+    ]
+   }
+  },
+  "s18": {
+   "file": "assets/scenes/s18_yuki_snow_portrait.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     470,
+     836,
+     125
+    ]
+   }
+  },
+  "s19": {
+   "file": "assets/scenes/s19_lonely_dawn.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     470,
+     836,
+     122
+    ]
+   }
+  },
+  "s20": {
+   "file": "assets/scenes/s20_night_storm.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "wide": [
+     115,
+     470,
+     836,
+     122
+    ],
+    "lights": [
+     140,
+     650,
+     1000,
+     165
+    ]
+   }
+  }
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "00-hook-wife",
+    "seconds": 3.3,
+    "shots": {
+     "source": "s13",
+     "framing": "face"
+    }
+   },
+   {
+    "name": "01-hook-creature",
+    "seconds": 3.5,
+    "shots": {
+     "source": "s18",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "02-storm",
+    "seconds": 9.2,
+    "shots": {
+     "source": "s20",
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "03-hut",
+    "seconds": 5.4,
+    "shots": {
+     "source": "s20",
+     "framing": "lights"
+    }
+   },
+   {
+    "name": "04-breath",
+    "seconds": 10.8,
+    "shots": {
+     "source": "s16",
+     "framings": [
+      "wide",
+      "close"
+     ]
+    },
+    "cuts_at_s": [
+     5.6
+    ]
+   },
+   {
+    "name": "05-turns",
+    "seconds": 2.3,
+    "shots": {
+     "source": "s02",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "06-promise",
+    "seconds": 9.4,
+    "shots": {
+     "source": "s17",
+     "framings": [
+      "wide",
+      "close"
+     ]
+    },
+    "cuts_at_s": [
+     4.6
+    ]
+   },
+   {
+    "name": "07-gone",
+    "seconds": 2.8,
+    "shots": {
+     "source": "s01",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "08-dawn",
+    "seconds": 6.2,
+    "shots": {
+     "source": "s19",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "09-years",
+    "seconds": 2.0,
+    "shots": {
+     "source": "s11",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "10-meeting",
+    "seconds": 7.4,
+    "shots": {
+     "source": "s03",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "11-wife",
+    "seconds": 3.0,
+    "shots": {
+     "source": "s12",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "12-children",
+    "seconds": 3.9,
+    "shots": {
+     "source": "s05",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "13-ageless",
+    "seconds": 6.7,
+    "shots": {
+     "source": "s14",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "14-sewing",
+    "seconds": 5.2,
+    "shots": {
+     "source": "s13",
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "15-telling",
+    "seconds": 9.3,
+    "shots": {
+     "source": "s06",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "16-everything",
+    "seconds": 2.5,
+    "shots": {
+     "source": "s15",
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "17-she-drops-it",
+    "seconds": 2.5,
+    "shots": {
+     "source": "s15",
+     "framing": "her"
+    }
+   },
+   {
+    "name": "18-reveal",
+    "seconds": 6.4,
+    "shots": {
+     "source": "s07",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "19-spared",
+    "seconds": 6.6,
+    "shots": {
+     "source": "s08",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "20-melt",
+    "seconds": 8.0,
+    "shots": {
+     "source": "s09",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "21-alone",
+    "seconds": 12.2,
+    "shots": {
+     "source": "s10",
+     "framings": [
+      "wide",
+      "close"
+     ]
+    },
+    "cuts_at_s": [
+     3.7
+    ]
+   }
+  ]
+ },
+ "narration": {
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lines": [
+   {
+    "text": "He married a beautiful woman... never knowing she was the creature that once spared his life.",
+    "at": 0.3
+   },
+   {
+    "text": "Long ago, in Musashi Province, two woodcutters were caught in a terrible snowstorm. Old Mosaku, and his young apprentice, Minokichi.",
+    "at": 7.1
+   },
+   {
+    "text": "They took shelter in a ferryman's hut, and fell asleep to the howling wind.",
+    "at": 16.33
+   },
+   {
+    "text": "In the night, Minokichi woke to snow on his face. A woman, all in white, was bending over Mosaku, breathing on him. Her breath was like bright white smoke.",
+    "at": 21.7
+   },
+   {
+    "text": "Then she turned to Minokichi.",
+    "at": 32.48
+   },
+   {
+    "text": "\"I meant to treat you like the other man,\" she whispered. \"But you are so young. If you ever tell anyone what you saw tonight, I will know. And I will kill you.\"",
+    "at": 34.75
+   },
+   {
+    "text": "She was gone, into the storm.",
+    "at": 44.17
+   },
+   {
+    "text": "At dawn, Mosaku lay frozen to death. And Minokichi kept his promise.",
+    "at": 47.0
+   },
+   {
+    "text": "Years passed.",
+    "at": 53.3
+   },
+   {
+    "text": "One day, on the road home, he met a young traveler named O-Yuki. Her voice was as sweet as a songbird's.",
+    "at": 55.17
+   },
+   {
+    "text": "She never left. She became his wife.",
+    "at": 62.54
+   },
+   {
+    "text": "She gave him children, every one of them fair of skin.",
+    "at": 65.57
+   },
+   {
+    "text": "Strangely, while the other village women grew old, O-Yuki never seemed to age at all.",
+    "at": 69.5
+   },
+   {
+    "text": "One winter night, after the children were asleep, she sat sewing by lamplight.",
+    "at": 76.31
+   },
+   {
+    "text": "Watching her, Minokichi said, \"You remind me of something strange. When I was eighteen, I saw a woman as beautiful and as white as you.\"",
+    "at": 81.4
+   },
+   {
+    "text": "And he told her everything.",
+    "at": 90.66
+   },
+   {
+    "text": "O-Yuki threw down her sewing.",
+    "at": 93.12
+   },
+   {
+    "text": "\"It was I,\" she cried. \"It was Yuki! I told you I would kill you if you ever said one word!\"",
+    "at": 95.65
+   },
+   {
+    "text": "\"But for those children sleeping there, I would kill you this very moment. Now take good care of them.\"",
+    "at": 102.04
+   },
+   {
+    "text": "Her voice faded into the cry of the wind. She melted into a bright white mist, and was never seen again.",
+    "at": 108.68
+   },
+   {
+    "text": "Minokichi raised their children alone.",
+    "at": 116.77
+   },
+   {
+    "text": "He had kept her secret for years... and lost her with a single sentence.",
+    "at": 120.32
+   }
+  ]
+ },
+ "subtitles": {
+  "mode": "track",
+  "max_chars_per_line": 28,
+  "max_lines": 2
+ },
+ "sfx": {
+  "on_cuts": false,
+  "section_whoosh": false
+ },
+ "music": {
+  "file": "videos/v004-Yuki-Onna/audio/music_winter_piano.wav",
+  "allow_unlisted": true,
+  "style": "chill-lofi",
+  "gain_db": -20.0,
+  "duck_db": -3.0
+ },
+ "effects": {
+  "transitions": [
+   {
+    "section": "02-storm",
+    "effect": "dip",
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "frames": 12
+   },
+   {
+    "section": "09-years",
+    "effect": "dip",
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "frames": 12
+   },
+   {
+    "section": "14-sewing",
+    "effect": "dip",
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "frames": 12
+   },
+   {
+    "section": "18-reveal",
+    "effect": "dip",
+    "color": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "frames": 10
+   },
+   {
+    "section": "21-alone",
+    "effect": "dip",
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "frames": 14
+   }
+  ]
+ },
+ "style": {
+  "subtitles": {
+   "font": "Avenir Next",
+   "font_style": "Demi Bold",
+   "size": 50,
+   "outline": 5,
+   "stroke_width": 6
+  },
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -6.5
+  }
+ },
+ "export": {
+  "file": "yuki-onna-preview.mp4"
+ },
+ "_notes": "19 owner stills, camera push/pull only (no paid I2V). Placeholder score from audio/make_music.py. No SFX (none licensed in library)."
+}

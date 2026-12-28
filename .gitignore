@@ -1,0 +1,60 @@
+# System / editor
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+*.partial.*
+*.tmp.*
+
+# Secrets must never enter the repository
+.env
+.env.*
+*.pem
+*.key
+.filmcraft-control-token
+
+# Media stays on the local disk (video, audio, images, models)
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[mM]4[aA]
+*.[fF][lL][aA][cC]
+*.[oO][gG][gG]
+*.wv
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[hH][eE][iI][cC]
+*.[pP][dD][fF]
+*.[zZ][iI][pP]
+*.gz
+*.task
+*.onnx
+*.bin
+
+# Raw asset drops
+/17.11.26/
+/Assets-New/
+
+# Rendered deliverables, editor backups and caches
+videos/*/exports/*
+!videos/*/exports/.gitkeep
+Auto-Save/
+shared/music/.cache/
+
+# PoC: third-party sample libraries, build trees and renders
+poc/cruise-map-triptrail/out/
+poc/piano-432/instruments/*
+!poc/piano-432/instruments/custom/
+poc/piano-432/tools/
+poc/piano-432/renders/
+poc/piano-432/stems/
+
+# FilmCraft session locks
+.*.fcproj.lock

@@ -1,0 +1,3 @@
+file,title,artist,source,licence,platforms,monetization,attribution,style,bpm,downbeat_s,drop_s,notes
+int-phonk-groove-120bpm.wav,Phonk groove 120 (placeholder),internal,internal: scripts/export-placeholder-music.py (v011-synth-phonk.py formulas),"internal-generated (original numpy synthesis, no third-party samples; owned)",all,yes,,energetic-phonk,120,0.0,8.0,placeholder; second drop 40.0 s; breakdown 32-40 s; end hit 64.0 s
+int-kawaii-blackout-150bpm.wav,Kawaii Blackout Drop 150 (placeholder),internal,internal: scripts/export-placeholder-kawaii.py,"internal-generated (original numpy synthesis, no third-party samples; owned)",all,yes,,kawaii-pop,150,0.0,9.6,"placeholder for v012; silent 8.8-9.6 (blackout); dark 0-4.8, pastel 4.8-8.0, drop 9.6-17.6, outro to 20.8"

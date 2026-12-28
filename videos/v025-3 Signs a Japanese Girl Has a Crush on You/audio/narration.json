@@ -1,0 +1,104 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "Three signs a Japanese girl might have a crush on you.",
+   "spoken": "Three signs a Japanese girl might have a crush on you.",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "d2b0cc75f574e207",
+   "duration": 3.194
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "And the last one is surprisingly easy to miss!",
+   "spoken": "And the last one is surprisingly easy to miss!",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "8fc3d9a2a3e1da12",
+   "duration": 2.54
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "Number one. She finds little excuses to talk to you.",
+   "spoken": "Number one. She finds little excuses to talk to you.",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "7e0b31b25e1e5fb9",
+   "duration": 3.239
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "Maybe she asks random questions, remembers tiny details, or suddenly starts messaging you more often.",
+   "spoken": "Maybe she asks random questions, remembers tiny details, or suddenly starts messaging you more often.",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "240eb1cb9a634d4b",
+   "duration": 6.831
+  },
+  "vo_05.wav": {
+   "line": 5,
+   "text": "Number two. She acts differently around you.",
+   "spoken": "Number two. She acts differently around you.",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "da7de12369039bb6",
+   "duration": 2.337
+  },
+  "vo_06.wav": {
+   "line": 6,
+   "text": "She might smile, look away, play with her hair, or get a little nervous when you catch her looking.",
+   "spoken": "She might smile, look away, play with her hair, or get a little nervous when you catch her looking.",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "3739aa6958b1db19",
+   "duration": 5.0
+  },
+  "vo_07.wav": {
+   "line": 7,
+   "text": "Number three. She makes an effort to see you.",
+   "spoken": "Number three. She makes an effort to see you.",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "7e1b0cb7b6325121",
+   "duration": 2.385
+  },
+  "vo_08.wav": {
+   "line": 8,
+   "text": "Whether it's grabbing coffee, going for a walk, or finding time to message, consistent effort can be a much stronger sign than flirting.",
+   "spoken": "Whether it's grabbing coffee, going for a walk, or finding time to message, consistent effort can be a much stronger sign than flirting.",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "c61d5250a319f28c",
+   "duration": 8.039
+  },
+  "vo_09.wav": {
+   "line": 9,
+   "text": "But remember, everyone's different.",
+   "spoken": "But remember, everyone's different.",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "1478216444ee4525",
+   "duration": 1.881
+  },
+  "vo_10.wav": {
+   "line": 10,
+   "text": "So tell me… which sign have you noticed? One, two, or three?",
+   "spoken": "So tell me, which sign have you noticed? One, two, or three?",
+   "voice": "am_michael",
+   "speed": 1.12,
+   "lang": "en-us",
+   "sig": "c7c52d74f8466213",
+   "duration": 3.232
+  }
+ }
+}

@@ -1,0 +1,530 @@
+{
+  "_comment": "v014 Osaka girl. One girl (short bob, floral crop top + trousers) in four Flow street-dance clips, 720x1280 24 fps, 7.93 s each. No close-ups, no food, no recognisable Osaka location in the footage: the takoyaki line plays over dance footage with a TAKOYAKI label. Music starts on the bass drop at 151.2 s of the track (128 BPM, beat 0.469 s). Each narration line owns one section; labels pop on the key word.",
+  "id": "v014-girl-osaka",
+  "title": "Thinking of Marrying an Osaka Girl? 🇯🇵❤️",
+  "fps": 30,
+  "platforms": [
+    "yt",
+    "tiktok",
+    "ig"
+  ],
+  "music": {
+    "style": "comedy",
+    "nominal_bpm": 128,
+    "file": "videos/v014-girl-osaca/Phao - 2 Phut Hon (KAIZ Remix)  TikTok Vietnamese Music 2020 - Light Night Music.mp3",
+    "allow_unlisted": true,
+    "downbeat": 151.2,
+    "restart_after_silence": true,
+    "gain_db": -5.0,
+    "licence_note": "USER-PROVIDED, LICENCE UNKNOWN: 'Phao - 2 Phut Hon (KAIZ Remix)', a commercial Vietnamese track (not Japanese-inspired). Expect Content ID claims / muting on YouTube; on TikTok/Reels add the sound in-app. shared/music has no Japanese-style licensed track."
+  },
+  "sources": {
+    "c1": {
+      "file": "Woman_dancing_in_street_47378d99.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Arcaded street. Camera starts close (0-1.5 s, face ~ (375, 335)) and pulls back; dancing 2-7.9; smiling head tilt ~6.5.",
+      "framings": {
+        "wide": "fill",
+        "mid": [
+          220,
+          365,
+          560
+        ],
+        "face": [
+          320,
+          365,
+          470
+        ],
+        "smile-face": [
+          300,
+          330,
+          500
+        ]
+      }
+    },
+    "c2": {
+      "file": "Woman_dancing_on_street_63cc2ccc.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Green-shutter street, full body. Fists up / playful 0-2.5, hair flip ~4.5, hands up waving 6-7.9. Face ~ (360, 240).",
+      "framings": {
+        "wide": "fill",
+        "mid": [
+          230,
+          360,
+          470
+        ],
+        "face": [
+          330,
+          360,
+          400
+        ]
+      }
+    },
+    "c3": {
+      "file": "Woman_dancing_on_the_street_e2cfca4c.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Shop street with bicycles. Arms out, hip sways 0-5, arms up 6-7.5. Face ~ (380, 270).",
+      "framings": {
+        "wide": "fill",
+        "mid": [
+          230,
+          380,
+          520
+        ],
+        "face": [
+          330,
+          380,
+          440
+        ]
+      }
+    },
+    "c4": {
+      "file": "Woman_dancing_with_tissue_moves_2fb85ba7.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Palace courtyard. Spin with flying hair 2.0-3.5, wide arm moves 3.5-6, arms up 7.5. Face ~ (390, 380-410).",
+      "framings": {
+        "wide": "fill",
+        "mid": [
+          230,
+          385,
+          600
+        ],
+        "face": [
+          320,
+          385,
+          540
+        ]
+      }
+    }
+  },
+  "structure": {
+    "beats_per_bar": 4,
+    "sections": [
+      {
+        "name": "hook",
+        "beats": 8,
+        "cuts_at": [
+          3,
+          6
+        ],
+        "shots": {
+          "source": "c1",
+          "source_in": 0.0,
+          "framings": [
+            "wide",
+            "face",
+            "mid"
+          ]
+        },
+        "events": {
+          "label": [
+            2
+          ]
+        }
+      },
+      {
+        "name": "honest",
+        "beats": 6,
+        "cuts_at": [
+          3
+        ],
+        "shots": {
+          "source": "c2",
+          "source_in": 0.2,
+          "framings": [
+            "mid",
+            "face"
+          ]
+        },
+        "events": {
+          "label": [
+            1
+          ]
+        }
+      },
+      {
+        "name": "heart",
+        "beats": 8,
+        "cuts_at": [
+          3,
+          6
+        ],
+        "shots": {
+          "source": "c4",
+          "source_in": 1.0,
+          "framings": [
+            "mid",
+            "wide",
+            "mid"
+          ]
+        },
+        "events": {
+          "label": [
+            4
+          ]
+        }
+      },
+      {
+        "name": "takoyaki",
+        "beats": 9,
+        "cuts_at": [
+          3,
+          6
+        ],
+        "shots": {
+          "source": "c3",
+          "source_in": 0.0,
+          "framings": [
+            "mid",
+            "face",
+            "wide"
+          ]
+        },
+        "events": {
+          "label": [
+            2
+          ]
+        }
+      },
+      {
+        "name": "humor",
+        "beats": 6,
+        "cuts_at": [
+          3
+        ],
+        "shots": {
+          "source": "c2",
+          "source_in": 3.3,
+          "framings": [
+            "wide",
+            "mid"
+          ]
+        },
+        "events": {
+          "label": [
+            2
+          ]
+        }
+      },
+      {
+        "name": "finale",
+        "beats": 5,
+        "shots": {
+          "source": "c3",
+          "source_in": 5.0,
+          "framing": "mid"
+        },
+        "events": {
+          "cut": [
+            "start"
+          ]
+        }
+      },
+      {
+        "name": "smile",
+        "beats": 6,
+        "cuts_at": [
+          3
+        ],
+        "events": {
+          "end": [
+            3
+          ]
+        },
+        "shots": {
+          "source": "c1",
+          "source_in": 5.0,
+          "framings": [
+            "mid",
+            "smile-face"
+          ]
+        }
+      }
+    ]
+  },
+  "narration": {
+    "voice": "af_bella",
+    "speed": 1.0,
+    "lines": [
+      {
+        "text": "Thinking of marrying an Osaka girl? Here's what you should know!",
+        "section": "hook",
+        "offset": 0.05
+      },
+      {
+        "text": "First, she's honest. Bad outfit? She'll tell you!",
+        "section": "honest",
+        "offset": 0.0
+      },
+      {
+        "text": "Second, she's got a big heart and an even bigger personality.",
+        "section": "heart",
+        "offset": 0.12
+      },
+      {
+        "text": "Third, takoyaki is serious business. Don't mess with the toppings!",
+        "section": "takoyaki",
+        "offset": 0.15
+      },
+      {
+        "text": "And finally, humor is her love language.",
+        "section": "humor",
+        "offset": 0.15
+      },
+      {
+        "text": "Marry an Osaka girl? Expect honesty, laughter, and never a boring day!",
+        "section": "finale",
+        "offset": 0.15
+      }
+    ]
+  },
+  "subtitles": {
+    "mode": "track",
+    "cues": [
+      {
+        "start": 0.05,
+        "end": 0.595,
+        "text": "THINKING OF"
+      },
+      {
+        "start": 0.615,
+        "end": 1.18,
+        "text": "MARRYING AN"
+      },
+      {
+        "start": 1.21,
+        "end": 2.19,
+        "text": "OSAKA GIRL?"
+      },
+      {
+        "start": 2.22,
+        "end": 2.92,
+        "text": "HERE'S WHAT YOU SHOULD"
+      },
+      {
+        "start": 2.95,
+        "end": 3.48,
+        "text": "KNOW!"
+      },
+      {
+        "start": 3.73,
+        "end": 4.481,
+        "text": "FIRST, SHE'S"
+      },
+      {
+        "start": 4.501,
+        "end": 4.95,
+        "text": "HONEST."
+      },
+      {
+        "start": 4.98,
+        "end": 5.71,
+        "text": "BAD OUTFIT?"
+      },
+      {
+        "start": 5.74,
+        "end": 6.59,
+        "text": "SHE'LL TELL YOU!"
+      },
+      {
+        "start": 6.69,
+        "end": 7.42,
+        "text": "SECOND,"
+      },
+      {
+        "start": 7.45,
+        "end": 7.961,
+        "text": "SHE'S GOT"
+      },
+      {
+        "start": 7.981,
+        "end": 8.63,
+        "text": "A BIG HEART"
+      },
+      {
+        "start": 8.66,
+        "end": 9.49,
+        "text": "AND AN EVEN BIGGER"
+      },
+      {
+        "start": 9.53,
+        "end": 10.42,
+        "text": "PERSONALITY."
+      },
+      {
+        "start": 10.45,
+        "end": 10.93,
+        "text": "THIRD,"
+      },
+      {
+        "start": 10.96,
+        "end": 11.416,
+        "text": "TAKOYAKI"
+      },
+      {
+        "start": 11.436,
+        "end": 12.03,
+        "text": "IS SERIOUS"
+      },
+      {
+        "start": 12.06,
+        "end": 13.12,
+        "text": "BUSINESS."
+      },
+      {
+        "start": 13.15,
+        "end": 13.71,
+        "text": "DON'T MESS WITH THE"
+      },
+      {
+        "start": 13.74,
+        "end": 14.57,
+        "text": "TOPPINGS!"
+      },
+      {
+        "start": 14.68,
+        "end": 15.63,
+        "text": "AND FINALLY,"
+      },
+      {
+        "start": 15.67,
+        "end": 16.39,
+        "text": "HUMOR IS HER LOVE"
+      },
+      {
+        "start": 16.42,
+        "end": 17.25,
+        "text": "LANGUAGE."
+      },
+      {
+        "start": 17.48,
+        "end": 18.125,
+        "text": "MARRY AN"
+      },
+      {
+        "start": 18.145,
+        "end": 19.06,
+        "text": "OSAKA GIRL?"
+      },
+      {
+        "start": 19.09,
+        "end": 19.81,
+        "text": "EXPECT HONESTY,"
+      },
+      {
+        "start": 19.84,
+        "end": 20.73,
+        "text": "LAUGHTER,"
+      },
+      {
+        "start": 20.77,
+        "end": 21.425,
+        "text": "AND NEVER A"
+      },
+      {
+        "start": 21.445,
+        "end": 22.12,
+        "text": "BORING DAY!"
+      }
+    ]
+  },
+  "style": {
+    "subtitles": {
+      "uppercase": true,
+      "size": 50,
+      "margin": 0.17,
+      "max_chars_per_line": 24,
+      "max_lines": 1
+    },
+    "mix": {
+      "limiter": true
+    }
+  },
+  "labels": {
+    "hook": [
+      {
+        "text": "OSAKA GIRL?",
+        "fill": "#ffffff",
+        "stroke": "#d7002a",
+        "y": 300,
+        "size": 112,
+        "delay_beats": 2,
+        "seconds": 1.6
+      }
+    ],
+    "honest": [
+      {
+        "text": "HONEST",
+        "fill": "#ffd23f",
+        "stroke": "#000000",
+        "y": 300,
+        "size": 120,
+        "delay_beats": 1,
+        "seconds": 1.4
+      }
+    ],
+    "heart": [
+      {
+        "text": "♥ BIG HEART ♥",
+        "fill": "#ff4f9a",
+        "stroke": "#3a0016",
+        "y": 300,
+        "size": 104,
+        "delay_beats": 4,
+        "seconds": 1.6
+      }
+    ],
+    "takoyaki": [
+      {
+        "text": "TAKOYAKI",
+        "fill": "#ff8a1f",
+        "stroke": "#2a1000",
+        "y": 300,
+        "size": 120,
+        "delay_beats": 2,
+        "seconds": 1.6
+      }
+    ],
+    "humor": [
+      {
+        "text": "HUMOR",
+        "fill": "#3fd6ff",
+        "stroke": "#001a2a",
+        "y": 300,
+        "size": 120,
+        "delay_beats": 2,
+        "seconds": 1.4
+      }
+    ]
+  },
+  "sfx": {
+    "on_cuts": false,
+    "section_whoosh": false,
+    "prefer": {
+      "label": "pop-blip-01",
+      "cut": "whoosh-short-02",
+      "end": "sub-impact-01"
+    }
+  },
+  "effects": {
+    "punch": [
+      "hook",
+      "honest",
+      "takoyaki",
+      "smile"
+    ],
+    "transitions": []
+  }
+}

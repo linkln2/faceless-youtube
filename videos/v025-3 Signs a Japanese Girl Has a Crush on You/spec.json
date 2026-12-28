@@ -1,0 +1,849 @@
+{
+ "id": "v025-japanese-crush-signs",
+ "title": "3 Signs a Japanese Girl Has a Crush on You",
+ "fps": 30,
+ "platforms": [
+  "yt"
+ ],
+ "sources": {
+  "c1": {
+   "file": "Girl_smiling_and_playing_hair_b8e9030a.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     420
+    ]
+   }
+  },
+  "c2": {
+   "file": "Person_jumping_and_turning_around_4b39c139.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     175,
+     360,
+     520
+    ]
+   }
+  },
+  "c3": {
+   "file": "Woman_fixing_hat_getting_up_6bf21f2e.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "c4": {
+   "file": "Woman_kissing_camera_man_6e8a8148.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     175,
+     360,
+     520
+    ]
+   }
+  },
+  "c5": {
+   "file": "Woman_touching_lip_and_smiling_25194ab8.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     430
+    ]
+   }
+  },
+  "c6": {
+   "file": "Woman_trying_to_kiss_cameraman_52094fc4.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     175,
+     360,
+     520
+    ]
+   }
+  },
+  "c7": {
+   "file": "Woman_waves_and_smiles_on_31a1c09e.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     175,
+     360,
+     520
+    ]
+   }
+  },
+  "c8": {
+   "file": "create_a_video_with_this_93d93c74.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     175,
+     360,
+     520
+    ]
+   }
+  },
+  "c9": {
+   "file": "make_a_video_07e0d6f1.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     175,
+     360,
+     520
+    ]
+   }
+  },
+  "c10": {
+   "file": "video_962387a0-80bc-4424-a369-b4716ccca653.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     520
+    ]
+   }
+  }
+ },
+ "music": {
+  "file": "videos/v025-3 Signs a Japanese Girl Has a Crush on You/Stylish Vlog Event Trap by Infraction [Copyright Free Music].mp3",
+  "allow_unlisted": true,
+  "style": "upbeat-dance",
+  "gain_db": -20.0,
+  "duck_db": -3.0
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "01-hook",
+    "seconds": 1.81,
+    "shots": {
+     "source": "c3",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "02-crush",
+    "seconds": 1.57,
+    "shots": {
+     "source": "c9",
+     "source_in": 0.3,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "03-last-one",
+    "seconds": 1.5,
+    "shots": {
+     "source": "c8",
+     "source_in": 5.5,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "04-easy-miss",
+    "seconds": 1.18,
+    "shots": {
+     "source": "c6",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "05-num1",
+    "seconds": 1.51,
+    "shots": {
+     "source": "c7",
+     "source_in": 2.0,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "06-excuses",
+    "seconds": 1.83,
+    "shots": {
+     "source": "c3",
+     "source_in": 2.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "07-questions",
+    "seconds": 2.31,
+    "shots": {
+     "source": "c5",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "08-details",
+    "seconds": 1.82,
+    "shots": {
+     "source": "c1",
+     "source_in": 0.0,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "09-messaging",
+    "seconds": 1.64,
+    "shots": {
+     "source": "c2",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "10-more-often",
+    "seconds": 1.2,
+    "shots": {
+     "source": "c2",
+     "source_in": 2.8,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "11-num2",
+    "seconds": 1.65,
+    "shots": {
+     "source": "c8",
+     "source_in": 3.5,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "12-smile",
+    "seconds": 1.91,
+    "shots": {
+     "source": "c10",
+     "source_in": 1.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "13-look-away",
+    "seconds": 0.74,
+    "shots": {
+     "source": "c5",
+     "source_in": 2.6,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "14-hair",
+    "seconds": 1.22,
+    "shots": {
+     "source": "c1",
+     "source_in": 3.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "15-nervous",
+    "seconds": 2.07,
+    "shots": {
+     "source": "c4",
+     "source_in": 2.2,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "16-num3",
+    "seconds": 1.15,
+    "shots": {
+     "source": "c6",
+     "source_in": 2.0,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "17-see-you",
+    "seconds": 1.36,
+    "shots": {
+     "source": "c2",
+     "source_in": 5.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "18-coffee",
+    "seconds": 1.48,
+    "shots": {
+     "source": "c1",
+     "source_in": 6.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "19-walk",
+    "seconds": 1.64,
+    "shots": {
+     "source": "c7",
+     "source_in": 4.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "20-message",
+    "seconds": 1.28,
+    "shots": {
+     "source": "c8",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "21-effort",
+    "seconds": 1.57,
+    "shots": {
+     "source": "c3",
+     "source_in": 4.5,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "22-flirting",
+    "seconds": 2.18,
+    "shots": {
+     "source": "c6",
+     "source_in": 4.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "23-remember",
+    "seconds": 2.01,
+    "shots": {
+     "source": "c5",
+     "source_in": 4.5,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "24-which-sign",
+    "seconds": 2.03,
+    "shots": {
+     "source": "c4",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "25-ending",
+    "seconds": 2.65,
+    "shots": {
+     "source": "c10",
+     "source_in": 4.9,
+     "framing": "wide"
+    }
+   }
+  ]
+ },
+ "narration": {
+  "voice": "am_michael",
+  "speed": 1.12,
+  "lines": [
+   {
+    "text": "Three signs a Japanese girl might have a crush on you.",
+    "at": 0.1
+   },
+   {
+    "text": "And the last one is surprisingly easy to miss!"
+   },
+   {
+    "text": "Number one. She finds little excuses to talk to you."
+   },
+   {
+    "text": "Maybe she asks random questions, remembers tiny details, or suddenly starts messaging you more often."
+   },
+   {
+    "text": "Number two. She acts differently around you."
+   },
+   {
+    "text": "She might smile, look away, play with her hair, or get a little nervous when you catch her looking."
+   },
+   {
+    "text": "Number three. She makes an effort to see you."
+   },
+   {
+    "text": "Whether it's grabbing coffee, going for a walk, or finding time to message, consistent effort can be a much stronger sign than flirting."
+   },
+   {
+    "text": "But remember, everyone's different."
+   },
+   {
+    "text": "So tell me… which sign have you noticed? One, two, or three?",
+    "spoken": "So tell me, which sign have you noticed? One, two, or three?"
+   }
+  ]
+ },
+ "subtitles": {
+  "mode": "text",
+  "uppercase": true,
+  "max_chars_per_line": 20,
+  "max_lines": 2,
+  "size": 78,
+  "cues": [
+   {
+    "start": 0.1,
+    "end": 2.08,
+    "text": "THREE SIGNS A\nJAPANESE GIRL MIGHT",
+    "color": "#FFF000",
+    "size": 92
+   },
+   {
+    "start": 2.11,
+    "end": 3.38,
+    "text": "HAVE A CRUSH\nON YOU.",
+    "color": "#FF3434",
+    "size": 100
+   },
+   {
+    "start": 3.41,
+    "end": 5.09,
+    "text": "AND THE LAST ONE\nIS SURPRISINGLY"
+   },
+   {
+    "start": 5.13,
+    "end": 6.04,
+    "text": "EASY TO MISS!",
+    "color": "#FFF000",
+    "size": 96
+   },
+   {
+    "start": 6.07,
+    "end": 7.02,
+    "text": "NUMBER ONE.",
+    "color": "#FFF000",
+    "size": 110
+   },
+   {
+    "start": 7.05,
+    "end": 8.46,
+    "text": "SHE FINDS LITTLE\nEXCUSES TO"
+   },
+   {
+    "start": 8.49,
+    "end": 9.4,
+    "text": "TALK TO YOU.",
+    "color": "#FFF000",
+    "size": 96
+   },
+   {
+    "start": 9.43,
+    "end": 11.68,
+    "text": "MAYBE SHE ASKS\nRANDOM QUESTIONS,"
+   },
+   {
+    "start": 11.72,
+    "end": 13.55,
+    "text": "REMEMBERS\nTINY DETAILS,"
+   },
+   {
+    "start": 13.58,
+    "end": 15.13,
+    "text": "OR SUDDENLY\nSTARTS MESSAGING"
+   },
+   {
+    "start": 15.16,
+    "end": 16.35,
+    "text": "YOU MORE OFTEN."
+   },
+   {
+    "start": 16.38,
+    "end": 17.13,
+    "text": "NUMBER TWO.",
+    "color": "#FFF000",
+    "size": 110
+   },
+   {
+    "start": 17.16,
+    "end": 18.81,
+    "text": "SHE ACTS DIFFERENTLY\nAROUND YOU."
+   },
+   {
+    "start": 18.84,
+    "end": 19.86,
+    "text": "SHE MIGHT SMILE,"
+   },
+   {
+    "start": 19.89,
+    "end": 20.65,
+    "text": "LOOK AWAY,"
+   },
+   {
+    "start": 20.68,
+    "end": 21.85,
+    "text": "PLAY WITH\nHER HAIR,"
+   },
+   {
+    "start": 21.89,
+    "end": 22.8,
+    "text": "OR GET A LITTLE\nNERVOUS WHEN YOU",
+    "color": "#FF3434"
+   },
+   {
+    "start": 22.83,
+    "end": 23.93,
+    "text": "CATCH HER LOOKING."
+   },
+   {
+    "start": 23.96,
+    "end": 24.84,
+    "text": "NUMBER THREE.",
+    "color": "#FFF000",
+    "size": 110
+   },
+   {
+    "start": 24.87,
+    "end": 26.43,
+    "text": "SHE MAKES AN\nEFFORT TO SEE YOU.",
+    "color": "#FFF000"
+   },
+   {
+    "start": 26.46,
+    "end": 27.92,
+    "text": "WHETHER IT'S\nGRABBING COFFEE,"
+   },
+   {
+    "start": 27.95,
+    "end": 29.51,
+    "text": "GOING FOR A WALK,"
+   },
+   {
+    "start": 29.55,
+    "end": 31.31,
+    "text": "OR FINDING TIME\nTO MESSAGE,"
+   },
+   {
+    "start": 31.34,
+    "end": 32.33,
+    "text": "CONSISTENT EFFORT\nCAN BE A MUCH",
+    "color": "#FFF000"
+   },
+   {
+    "start": 32.37,
+    "end": 34.59,
+    "text": "STRONGER SIGN\nTHAN FLIRTING.",
+    "color": "#FF3434"
+   },
+   {
+    "start": 34.62,
+    "end": 35.39,
+    "text": "BUT REMEMBER,"
+   },
+   {
+    "start": 35.43,
+    "end": 36.59,
+    "text": "EVERYONE'S\nDIFFERENT."
+   },
+   {
+    "start": 36.62,
+    "end": 37.2,
+    "text": "SO TELL ME…"
+   },
+   {
+    "start": 37.23,
+    "end": 38.64,
+    "text": "WHICH SIGN HAVE\nYOU NOTICED? ONE,",
+    "color": "#FFF000"
+   },
+   {
+    "start": 38.67,
+    "end": 39.98,
+    "text": "TWO, OR THREE?",
+    "color": "#FF3434",
+    "size": 100
+   }
+  ]
+ },
+ "labels": {
+  "01-hook": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 820,
+    "y": 580,
+    "size": 170,
+    "seconds": 1.1
+   }
+  ],
+  "05-num1": [
+   {
+    "text": "#1",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1000,
+    "size": 170,
+    "seconds": 1.48
+   },
+   {
+    "text": "FINDS REASONS TO TALK",
+    "fill": "#ffffff",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1130,
+    "size": 76,
+    "seconds": 1.48
+   },
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 730,
+    "y": 440,
+    "size": 170,
+    "seconds": 1.0
+   }
+  ],
+  "11-num2": [
+   {
+    "text": "#2",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1000,
+    "size": 170,
+    "seconds": 1.6
+   },
+   {
+    "text": "GETS A LITTLE SHY",
+    "fill": "#FF3434",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1130,
+    "size": 84,
+    "seconds": 1.6
+   }
+  ],
+  "12-smile": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 900,
+    "y": 800,
+    "size": 170,
+    "seconds": 1.0
+   }
+  ],
+  "14-hair": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 700,
+    "y": 600,
+    "size": 170,
+    "seconds": 1.0
+   }
+  ],
+  "16-num3": [
+   {
+    "text": "#3",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1000,
+    "size": 170,
+    "seconds": 1.12
+   },
+   {
+    "text": "MAKES TIME FOR YOU",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1130,
+    "size": 84,
+    "seconds": 1.12
+   }
+  ],
+  "17-see-you": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 700,
+    "y": 260,
+    "size": 170,
+    "seconds": 0.8,
+    "delay_beats": 1.5
+   }
+  ],
+  "22-flirting": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 580,
+    "y": 830,
+    "size": 170,
+    "seconds": 1.0
+   },
+   {
+    "text": "♥",
+    "fill": "#FF3434",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 830,
+    "y": 600,
+    "size": 120,
+    "seconds": 1.2,
+    "delay_beats": 1
+   }
+  ],
+  "25-ending": [
+   {
+    "text": "WHICH SIGN HAVE YOU NOTICED? ♥",
+    "fill": "#ffffff",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1100,
+    "size": 66,
+    "seconds": 2.62
+   },
+   {
+    "text": "COMMENT 1, 2 OR 3",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1210,
+    "size": 100,
+    "seconds": 2.62
+   }
+  ]
+ },
+ "effects": {
+  "transitions": [
+   {
+    "section": "05-num1",
+    "effect": "flash",
+    "frames": 4
+   },
+   {
+    "section": "11-num2",
+    "effect": "flash",
+    "frames": 4
+   },
+   {
+    "section": "16-num3",
+    "effect": "flash",
+    "frames": 4
+   }
+  ]
+ },
+ "sfx": {
+  "on_cuts": false,
+  "section_whoosh": false,
+  "gain_db": -4.0,
+  "prefer": {
+   "label": "sparkle"
+  }
+ },
+ "style": {
+  "labels": {
+   "font": "Impact",
+   "font_style": "Regular"
+  },
+  "subtitles": {
+   "font": "Impact",
+   "font_style": "Regular",
+   "outline": 8,
+   "stroke_width": 10
+  },
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -6.5
+  }
+ },
+ "export": {
+  "file": "japanese-crush-signs-preview.mp4"
+ },
+ "_notes": "Owner-placed music copied from v024 (Stylish Vlog Event Trap / Infraction). Clip audio muted. c1-c9 = clip files in alphabetical order."
+}

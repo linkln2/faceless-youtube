@@ -1,0 +1,308 @@
+{
+ "id": "v020-japanese-sayings",
+ "title": "Three Japanese Sayings",
+ "fps": 30,
+ "platforms": [
+  "yt",
+  "tiktok",
+  "ig"
+ ],
+ "_notes": "Veo clips are slow motion: every shot runs at 1.6x (step cadence measured ~0.8-1.1 s/step in source vs ~0.55 s real). Clip ambience is added at 1x by scripts/v020-add-ambience.py (not sped, so no pitch shift). Text fades added by the same script. No music key: tempo defaults to 120 bpm, so label delay_beats are half-seconds. Narration (owner request 2026-11-21): English translation of each saying, starting as its English line appears; no captions (labels already show the words). Round 4 (owner: leg glitches): dropped walkB (10acda0b, legs merge 4.6-6.9 s) and walkD (e9453805, long merge spans); every shot range avoids spans where the boots merge for >=0.33 s (scratchpad legs.py). Added streetG (edab8907). streetG (edab8907) is real-time: plays at 1x (owner 2026-11-21).",
+ "sources": {
+  "walkA": {
+   "file": "Woman_walking_on_city_sidewalk_0d9de87f.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "walkB": {
+   "file": "Woman_walking_on_city_sidewalk_10acda0b.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "walkC": {
+   "file": "Woman_walking_on_city_sidewalk_a34c89d3.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "walkD": {
+   "file": "Woman_walking_on_city_sidewalk_e9453805.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "towardE": {
+   "file": "Woman_walking_towards_camera_109ccd80.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "towardF": {
+   "file": "Woman_walking_towards_camera_c9eeb96e.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "streetG": {
+   "file": "Woman_walking_on_street_edab8907.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  }
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "01-open",
+    "seconds": 2.65,
+    "shots": {
+     "source": "streetG",
+     "framing": "wide",
+     "source_in": 0.0,
+     "speed": 1.0
+    }
+   },
+   {
+    "name": "02-saying1",
+    "seconds": 3.9,
+    "shots": {
+     "source": "towardF",
+     "framing": "wide",
+     "source_in": 0.0,
+     "speed": 1.6
+    }
+   },
+   {
+    "name": "03-walk",
+    "seconds": 2.15,
+    "shots": {
+     "source": "streetG",
+     "framing": "wide",
+     "source_in": 4.4,
+     "speed": 1.0
+    }
+   },
+   {
+    "name": "04-saying2",
+    "seconds": 3.75,
+    "shots": {
+     "source": "walkA",
+     "framing": "wide",
+     "source_in": 0.75,
+     "speed": 1.6
+    }
+   },
+   {
+    "name": "05-saying3",
+    "seconds": 3.4,
+    "shots": {
+     "source": "walkC",
+     "framing": "wide",
+     "source_in": 0.83,
+     "speed": 1.6
+    }
+   },
+   {
+    "name": "06-saying4",
+    "seconds": 4.6,
+    "shots": {
+     "source": "towardE",
+     "framing": "wide",
+     "source_in": 0.5,
+     "speed": 1.6
+    }
+   }
+  ]
+ },
+ "labels": {
+  "02-saying1": [
+   {
+    "text": "千里の道も一歩から",
+    "size": 104,
+    "y": 1290,
+    "delay_beats": 0.7,
+    "seconds": 3.55,
+    "fill": "#ffffff",
+    "stroke": "#1a1a1a",
+    "stroke_width": 4
+   },
+   {
+    "text": "A journey of a thousand miles\nbegins with a single step.",
+    "size": 48,
+    "y": 1425,
+    "delay_beats": 1.2,
+    "seconds": 3.25,
+    "fill": "#ffffff",
+    "stroke": "#1a1a1a",
+    "stroke_width": 3
+   }
+  ],
+  "04-saying2": [
+   {
+    "text": "一期一会",
+    "size": 124,
+    "y": 1290,
+    "delay_beats": 0.7,
+    "seconds": 3.35,
+    "fill": "#ffffff",
+    "stroke": "#1a1a1a",
+    "stroke_width": 4
+   },
+   {
+    "text": "Every encounter is\na once-in-a-lifetime moment.",
+    "size": 48,
+    "y": 1425,
+    "delay_beats": 1.2,
+    "seconds": 3.1,
+    "fill": "#ffffff",
+    "stroke": "#1a1a1a",
+    "stroke_width": 3
+   }
+  ],
+  "05-saying3": [
+   {
+    "text": "七転び八起き",
+    "size": 116,
+    "y": 1290,
+    "delay_beats": 0.7,
+    "seconds": 3.0,
+    "fill": "#ffffff",
+    "stroke": "#1a1a1a",
+    "stroke_width": 4
+   },
+   {
+    "text": "Fall seven times,\nstand up eight.",
+    "size": 48,
+    "y": 1425,
+    "delay_beats": 1.2,
+    "seconds": 2.75,
+    "fill": "#ffffff",
+    "stroke": "#1a1a1a",
+    "stroke_width": 3
+   }
+  ],
+  "06-saying4": [
+   {
+    "text": "明日は明日の風が吹く",
+    "size": 100,
+    "y": 1290,
+    "delay_beats": 1.0,
+    "seconds": 3.6,
+    "fill": "#ffffff",
+    "stroke": "#1a1a1a",
+    "stroke_width": 4
+   },
+   {
+    "text": "Tomorrow, a new wind will blow.",
+    "size": 48,
+    "y": 1410,
+    "delay_beats": 1.5,
+    "seconds": 3.35,
+    "fill": "#ffffff",
+    "stroke": "#1a1a1a",
+    "stroke_width": 3
+   }
+  ]
+ },
+ "effects": {
+  "transitions": [
+   {
+    "section": "02-saying1",
+    "effect": "cross_dissolve",
+    "frames": 10
+   },
+   {
+    "section": "03-walk",
+    "effect": "cross_dissolve",
+    "frames": 10
+   },
+   {
+    "section": "04-saying2",
+    "effect": "cross_dissolve",
+    "frames": 10
+   },
+   {
+    "section": "05-saying3",
+    "effect": "cross_dissolve",
+    "frames": 10
+   },
+   {
+    "section": "06-saying4",
+    "effect": "cross_dissolve",
+    "frames": 10
+   }
+  ]
+ },
+ "subtitles": false,
+ "sfx": {
+  "enabled": false
+ },
+ "style": {
+  "labels": {
+   "font": "Hiragino Mincho ProN",
+   "font_style": "W6",
+   "pop": [
+    [
+     0,
+     100
+    ]
+   ]
+  },
+  "mix": {
+   "limiter": true
+  }
+ },
+ "narration": {
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+   {
+    "text": "A journey of a thousand miles begins with a single step.",
+    "at": 3.2
+   },
+   {
+    "text": "Every encounter is a once-in-a-lifetime moment.",
+    "at": 9.35
+   },
+   {
+    "text": "Fall seven times, stand up eight.",
+    "at": 13.1
+   },
+   {
+    "text": "Tomorrow, a new wind will blow.",
+    "at": 16.65
+   }
+  ]
+ }
+}

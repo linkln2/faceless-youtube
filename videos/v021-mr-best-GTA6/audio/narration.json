@@ -1,0 +1,244 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "Yep. That's me, getting robbed in Vice City.",
+   "spoken": "Yep. That's me, getting robbed in Vice City.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "4c3c9ab3511c55af",
+   "duration": 2.732
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "By Mr Best.",
+   "spoken": "By Mr Best.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "d20546c10f12fe36",
+   "duration": 1.124
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "Let me rewind.",
+   "spoken": "Let me rewind.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "856e2a7295a075b3",
+   "duration": 1.09
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "I thought I was having a normal day.",
+   "spoken": "I thought I was having a normal day.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "a98063f6155b51bf",
+   "duration": 1.972
+  },
+  "vo_05.wav": {
+   "line": 5,
+   "text": "Just me, a park bench and a good book.",
+   "spoken": "Just me, a park bench and a good book.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "7b69114d3f959590",
+   "duration": 2.253
+  },
+  "vo_06.wav": {
+   "line": 6,
+   "text": "Sun's out, birds are singing, and nobody's trying to sell me a timeshare.",
+   "spoken": "Sun's out, birds are singing, and nobody's trying to sell me a timeshare.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "42aff8464c1baa8c",
+   "duration": 4.306
+  },
+  "vo_07.wav": {
+   "line": 7,
+   "text": "But apparently, even reading isn't safe in this city.",
+   "spoken": "But apparently, even reading isn't safe in this city.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "a1b2832eb8205a27",
+   "duration": 3.178
+  },
+  "vo_08.wav": {
+   "line": 8,
+   "text": "Because out of nowhere...",
+   "spoken": "Because out of nowhere...",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "4f1d6576df4d3f5c",
+   "duration": 1.328
+  },
+  "vo_09.wav": {
+   "line": 9,
+   "text": "Mr Best showed up. And he wasn't here to give away a million dollars.",
+   "spoken": "Mr Best showed up. And he wasn't here to give away a million dollars.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "249a7fcafe3d7f72",
+   "duration": 4.436
+  },
+  "vo_10.wav": {
+   "line": 10,
+   "text": "He wanted MY money!",
+   "spoken": "He wanted my money!",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "9c25c16cb80c3cc8",
+   "duration": 1.296
+  },
+  "vo_11.wav": {
+   "line": 11,
+   "text": "I couldn't believe it. This guy was robbing me... while eating chocolate!",
+   "spoken": "I couldn't believe it. This guy was robbing me... while eating chocolate!",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "064c409e29180037",
+   "duration": 4.108
+  },
+  "vo_12.wav": {
+   "line": 12,
+   "text": "So I handed over my wallet.",
+   "spoken": "So I handed over my wallet.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "16554decf44ee967",
+   "duration": 1.804
+  },
+  "vo_13.wav": {
+   "line": 13,
+   "text": "And honestly, I thought that was the end of it.",
+   "spoken": "And honestly, I thought that was the end of it.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "7e758d98a869ef7d",
+   "duration": 2.577
+  },
+  "vo_14.wav": {
+   "line": 14,
+   "text": "But then, I heard something in the distance.",
+   "spoken": "But then, I heard something in the distance.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "6610109e6e7b555f",
+   "duration": 2.365
+  },
+  "vo_15.wav": {
+   "line": 15,
+   "text": "Police sirens.",
+   "spoken": "Police sirens.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "63020adf4b83ab0f",
+   "duration": 1.118
+  },
+  "vo_16.wav": {
+   "line": 16,
+   "text": "Two officers were running straight toward us.",
+   "spoken": "Two officers were running straight toward us.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "311a81e561820500",
+   "duration": 2.45
+  },
+  "vo_17.wav": {
+   "line": 17,
+   "text": "Mr Best suddenly realized he had a serious problem.",
+   "spoken": "Mr Best suddenly realized he had a serious problem.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "844d076625bd35df",
+   "duration": 3.307
+  },
+  "vo_18.wav": {
+   "line": 18,
+   "text": "He tried to get away. But the officers weren't having it.",
+   "spoken": "He tried to get away. But the officers weren't having it.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "cf64ebcfb028cae3",
+   "duration": 3.212
+  },
+  "vo_19.wav": {
+   "line": 19,
+   "text": "A few moments later, he was in handcuffs.",
+   "spoken": "A few moments later, he was in handcuffs.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "98bfa2a8addd6462",
+   "duration": 2.576
+  },
+  "vo_20.wav": {
+   "line": 20,
+   "text": "And his next stop? Vice City jail.",
+   "spoken": "And his next stop? Vice City jail.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "41012ba4ec647313",
+   "duration": 2.371
+  },
+  "vo_21.wav": {
+   "line": 21,
+   "text": "Man... this wasn't worth it.",
+   "spoken": "Man... this wasn't worth it.",
+   "voice": "am_onyx",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "221ee819300e4f47",
+   "duration": 1.606
+  },
+  "vo_22.wav": {
+   "line": 22,
+   "text": "I guess taking someone's wallet wasn't such a great idea after all.",
+   "spoken": "I guess taking someone's wallet wasn't such a great idea after all.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "c6b9123c47b25f60",
+   "duration": 4.14
+  },
+  "vo_23.wav": {
+   "line": 23,
+   "text": "Remember: robbery can take you to jail.",
+   "spoken": "Remember: robbery can take you to jail.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "795c48327a75fbaa",
+   "duration": 2.433
+  },
+  "vo_24.wav": {
+   "line": 24,
+   "text": "Anyway... back to my book.",
+   "spoken": "Anyway... back to my book.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "04da6032f2e97064",
+   "duration": 1.58
+  }
+ }
+}

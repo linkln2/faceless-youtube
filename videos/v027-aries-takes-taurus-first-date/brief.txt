@@ -1,0 +1,9 @@
+v027 — What happens when Aries takes Taurus on a first date?
+
+Format: new "zodiac love" series. Illustrated whiteboard/doodle style Short, 1080x1920, 9:16, 30 fps, ~40-50 s.
+Editor: FilmCraft via shortkit (spec.json). No live-action footage.
+Visuals: GPT-made illustrations supplied by the owner (see image-prompts.md), saved to assets/ with the numbered names listed there.
+Animation: cutout-style — characters on transparent PNGs animated over backgrounds with position/scale keyframes (slide-ins, bounces, punch-ins, slow pushes). Captions high-contrast, two lines max.
+Voice: Kokoro af_heart, whole sentences, English only.
+Audio: playful/upbeat music from shared/music, subtle pop/whoosh SFX from shared/sfx.
+Tone: light, affectionate zodiac stereotypes. Aries = fast, bold, impatient, fiery red. Taurus = slow, comfy, food-loving, stubborn, earthy green.

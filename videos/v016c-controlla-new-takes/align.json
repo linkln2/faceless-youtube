@@ -1,0 +1,50 @@
+{
+ "song_json": "song/song.json",
+ "timing": "song/lyrics-timing.json",
+ "offset": 2.12,
+ "window": [
+  15.0,
+  30.3
+ ],
+ "shots": [
+  {
+   "section": "diway",
+   "line": 8,
+   "clip_phrase": [
+    0.46,
+    2.94
+   ],
+   "framings": [
+    "mid",
+    "close"
+   ],
+   "audio": "song/clipstems/pinkcat-clip1-better.wav"
+  },
+  {
+   "section": "fesey",
+   "line": 10,
+   "clip_phrase": [
+    0.03,
+    2.93
+   ],
+   "framings": [
+    "mid",
+    "close"
+   ],
+   "audio": "song/clipstems/nurse2-clip2-best.wav"
+  },
+  {
+   "section": "brap",
+   "line": 14,
+   "clip_phrase": [
+    0.24,
+    4.14
+   ],
+   "framings": [
+    "close",
+    "mid"
+   ],
+   "audio": "song/clipstems/street-clip5.wav"
+  }
+ ]
+}

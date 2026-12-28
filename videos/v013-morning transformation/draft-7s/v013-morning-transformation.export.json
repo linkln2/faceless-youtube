@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "spec": "videos/v013-morning transformation/spec.json",
+ "project": "videos/v013-morning transformation/v013-morning-transformation.fcproj",
+ "export": "videos/v013-morning transformation/exports/v013-morning-transformation.mp4",
+ "preset": "YouTube Shorts 1080×1920",
+ "mode": "headless",
+ "burn_captions": false,
+ "frames": 217,
+ "bytes": 10905534,
+ "render_seconds": 1.99,
+ "wall_seconds": 2.04,
+ "sha256": "8fc2d9a9d66cb25707c233dc2f5c461c737beac6bbc816a83fcdeaa30efe5590",
+ "warnings": [],
+ "offline_media": [],
+ "cli_calls": 1,
+ "exported_at": "2026-11-19T13:41:40"
+}

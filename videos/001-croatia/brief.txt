@@ -1,0 +1,9 @@
+Topic: Croatia travel inspiration — Dubrovnik, the Adriatic coast, Plitvice, and Korčula.
+Target length: approximately 45 seconds.
+Format: 1080×1920, 9:16, YouTube Shorts.
+Language: English voiceover, titles, and captions.
+Source-media rule: use the supplied videos only as B-roll. Do not reuse their narration or music.
+Voiceover: original local FilmCraft TTS voice, saved as voiceover.wav and used as the timing spine.
+Style: fast but readable; restrained punch-ins; mostly clean cuts with a few subtle transitions.
+Captions: no more than two lines, white with a dark outline, positioned above Shorts interface controls.
+Music/SFX/watermark: only when separately provided or approved.

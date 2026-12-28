@@ -1,0 +1,9 @@
+{"timing": "song/lyrics-timing.json", "window": [15.0, 30.2], "song_offset": 2.12, "spec_id": "v016b-storyboard-draft",
+ "character": "A young Caribbean woman in her 20s with long dark wavy hair, warm brown skin and a bright confident smile.",
+ "outfit": "She wears the same outfit in every take: a fitted red satin top and high-waisted black trousers, gold hoop earrings.",
+ "sing_ratio": 0.7, "max_syl_rate": 5.5, "min_sing_s": 0.7, "max_sing_s": 6.0, "lead_s": 1.0, "clip_s": 8.0,
+ "dance_sources": [{"key": "dance1", "file": "dance1.mp4", "framings": {"wide": "fill"}},
+                   {"key": "doc", "file": "Woman_dances_in_doctor_dress_shoes-change.mp4", "framings": {"wide": "fill"}}],
+ "dance_moves": ["full-body bounce with hip roll", "spin and hair flip", "footwork, hands up", "slow wine, hands on thighs"],
+ "music": {"style": "upbeat-dance", "nominal_bpm": 128, "file": "videos/v016b-controlla-align-test/Controlla - Tera Kòrá.mp3",
+           "allow_unlisted": true, "downbeat": 2.12, "restart_after_silence": true, "gain_db": 0.0}}

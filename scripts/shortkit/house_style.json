@@ -1,0 +1,99 @@
+{
+  "_comment": "House style for every spec-driven Short. One place for the constants that used to be re-typed per video. A spec overrides any value under its own \"style\" key (same shape, only the keys that differ). Defaults reproduce the v012 build exactly.",
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000
+  },
+  "labels": {
+    "font": "Inter",
+    "font_style": "Black",
+    "size": 92,
+    "x": 540,
+    "y": 1500,
+    "fill": "#ffffff",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "shadow": true,
+    "max_seconds": 1.6,
+    "pop": [[0, 55], [0.1, 108], [0.18, 100]]
+  },
+  "framing": {
+    "default_source_size": [720, 1280],
+    "punch_scale": 1.12,
+    "punch_seconds": 0.22,
+    "push_scale": 1.06
+  },
+  "transitions": {
+    "frames": 4,
+    "align": ["center", "start", "end"],
+    "aliases": {"dip": "dip_to_color"}
+  },
+  "narration": {
+    "voice": "af_bella",
+    "speed": 1.0,
+    "lang": "en-us",
+    "folder": "audio",
+    "track": "A1",
+    "gain_db": 0.0,
+    "first_at": 0.05,
+    "gap_s": 0.12,
+    "lead_s": 0.04,
+    "tail_s": 0.08,
+    "estimate_chars_per_s": 15.0,
+    "model_dir": "~/.faceless-shorts/kokoro"
+  },
+  "subtitles": {
+    "mode": "track",
+    "font": "Inter",
+    "font_style": "Black",
+    "size": 58,
+    "color": "#ffffff",
+    "outline": 6,
+    "outline_color": "#000000",
+    "background": false,
+    "align": "center",
+    "anchor": "bottom",
+    "margin": 0.19,
+    "uppercase": false,
+    "max_chars_per_line": 22,
+    "max_lines": 2,
+    "min_seconds": 0.5,
+    "tail_s": 0.12,
+    "language": "en",
+    "name": "English",
+    "y": 1520,
+    "stroke_width": 8,
+    "pop": [[0, 88], [0.07, 104], [0.13, 100]]
+  },
+  "mix": {
+    "limiter": false,
+    "limiter_ceiling_db": -6.5
+  },
+  "export": {
+    "preset": "YouTube Shorts 1080×1920",
+    "folder": "exports",
+    "loudness_lufs": null
+  },
+  "qc": {
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "channels": 2,
+    "loudness_lufs": -14.0,
+    "loudness_tolerance_lu": 1.0,
+    "true_peak_max_dbtp": -0.9,
+    "duration_tolerance_frames": 1,
+    "audio_overhang_s": 0.05,
+    "black_min_s": 0.1,
+    "black_pix_th": 0.10,
+    "silence_noise_db": -40,
+    "silence_min_s": 0.3,
+    "silence_slack_s": 0.25,
+    "silence_fail_s": 1.0,
+    "reference_ssim_min": 0.97,
+    "safe_top": 0.08,
+    "safe_bottom": 0.14,
+    "contact_sheet": {"columns": 6, "tile_width": 216, "max_tiles": 36}
+  }
+}

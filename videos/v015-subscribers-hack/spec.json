@@ -1,0 +1,277 @@
+{
+  "_comment": "v015 Get More Subscribers. Narration = Video 1's ORIGINAL voice (audio/original-voice.wav: a straight copy of the clip's audio, 0-7.867 s, 40 ms tail fade), laid at 0.0 so the talking shots stay lip-synced (talking-shot source time = timeline time). Speech is 7.76 s, so the Short is 7.87 s: 12-13 s is not possible without padding. Cuts sit on word boundaries from whisper.cpp word timings; the song is offset so its downbeat lands on the '100' cut (3.8 s).",
+  "id": "v015-get-more-subscribers",
+  "title": "Get More Subscribers",
+  "fps": 30,
+  "platforms": [
+    "yt",
+    "tiktok",
+    "ig"
+  ],
+  "music": {
+    "style": "kawaii-pop",
+    "nominal_bpm": 135,
+    "file": "videos/v015-subscribers-hack/Gnarly chan haiiiii #KATSEYE #KATSEYE_Daniela #KATSEYE_Yoonchae - KATSEYE.mp3",
+    "allow_unlisted": true,
+    "downbeat": 0.96,
+    "restart_after_silence": true,
+    "licence_note": "USER-PROVIDED, LICENCE UNKNOWN: KATSEYE 'Gnarly' (commercial, label-owned) fan edit, 14.2 s. Expect Content ID claims on YouTube; on TikTok/Reels add the official sound in-app. Not in shared/music/tracks.csv."
+  },
+  "sources": {
+    "talk": {
+      "file": "1. start here - more subscribers  Woman_speaking_to_camera.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Video 1: talks to camera; camera pushes from full body (0 s, face ~ (360, 170)) to a face close-up (from ~4 s). Speech 0.0-7.76 s (whisper.cpp word timings in production-timeline.md).",
+      "framings": {
+        "wide": "fill",
+        "hook": [
+          245,
+          360,
+          420,
+          270
+        ],
+        "close-high": [
+          165,
+          360,
+          760
+        ]
+      }
+    },
+    "dance": {
+      "file": "Woman_dancing_in_living_room_d7da360c.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Video 2: arm flexes 0-1.5, side sways 1.5-3.5, spin (back to camera) 3.8-4.8, hands at face, smiling 5.5-7.5. Face ~ (360, 257).",
+      "framings": {
+        "wide": "fill",
+        "mid": [
+          220,
+          360,
+          560
+        ],
+        "face": [
+          300,
+          360,
+          440
+        ]
+      }
+    },
+    "pose": {
+      "file": "Woman_dancing_in_living_room_f8fadb26.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Video 3: hands on hips facing camera 0-2.5, sways, turn ~5, side-on walk 6.5-7.9.",
+      "framings": {
+        "wide": "fill",
+        "mid": [
+          220,
+          360,
+          560
+        ],
+        "push": [
+          190,
+          400,
+          520,
+          205
+        ]
+      }
+    }
+  },
+  "structure": {
+    "beats_per_bar": 4,
+    "sections": [
+      {
+        "name": "intro",
+        "seconds": 0.5667,
+        "shots": {
+          "source": "talk",
+          "source_in": 0.0,
+          "framing": "hook"
+        }
+      },
+      {
+        "name": "creator",
+        "seconds": 1.3667,
+        "continues": true
+      },
+      {
+        "name": "flex",
+        "seconds": 1.8667,
+        "events": {
+          "cut": [
+            "start"
+          ]
+        },
+        "shots": {
+          "source": "dance",
+          "source_in": 0.2,
+          "framing": "mid"
+        }
+      },
+      {
+        "name": "hundred",
+        "seconds": 0.8333,
+        "events": {
+          "label": [
+            "start"
+          ]
+        },
+        "shots": {
+          "source": "dance",
+          "source_in": 5.9,
+          "framing": "face"
+        }
+      },
+      {
+        "name": "spin",
+        "seconds": 1.0333,
+        "shots": {
+          "source": "dance",
+          "source_in": 3.7,
+          "framing": "wide"
+        }
+      },
+      {
+        "name": "believe",
+        "seconds": 1.0667,
+        "shots": {
+          "source": "talk",
+          "framing": "close-high",
+          "align": {
+            "source_time": 5.6667,
+            "to": "start"
+          }
+        }
+      },
+      {
+        "name": "try",
+        "seconds": 1.1333,
+        "events": {
+          "cut": [
+            "start"
+          ]
+        },
+        "shots": {
+          "source": "pose",
+          "source_in": 0.9,
+          "framing": "push"
+        }
+      }
+    ]
+  },
+  "narration": [
+    {
+      "file": "videos/v015-subscribers-hack/audio/original-voice.wav",
+      "at": 0.0
+    }
+  ],
+  "subtitles": {
+    "mode": "track",
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 0.45,
+        "text": "IF YOU'RE A"
+      },
+      {
+        "start": 1.933,
+        "end": 2.7,
+        "text": "USE THIS SOUND"
+      },
+      {
+        "start": 2.72,
+        "end": 3.68,
+        "text": "TO GAIN AT LEAST"
+      },
+      {
+        "start": 5.667,
+        "end": 6.6,
+        "text": "DON'T BELIEVE ME?"
+      }
+    ],
+    "margin": 0.15
+  },
+  "style": {
+    "labels": {
+      "max_seconds": 2.0
+    }
+  },
+  "labels": {
+    "creator": [
+      {
+        "text": "SMALL CONTENT",
+        "fill": "#ffd23f",
+        "stroke": "#000000",
+        "y": 1390,
+        "size": 96,
+        "seconds": 1.3667
+      },
+      {
+        "text": "CREATOR?",
+        "fill": "#ffd23f",
+        "stroke": "#000000",
+        "y": 1500,
+        "size": 96,
+        "seconds": 1.3667
+      }
+    ],
+    "hundred": [
+      {
+        "text": "100",
+        "fill": "#ffd23f",
+        "stroke": "#000000",
+        "y": 1330,
+        "size": 210,
+        "seconds": 1.8667
+      },
+      {
+        "text": "NEW SUBSCRIBERS",
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "y": 1500,
+        "size": 84,
+        "seconds": 1.8667
+      }
+    ],
+    "try": [
+      {
+        "text": "TRY IT",
+        "fill": "#ff4f9a",
+        "stroke": "#000000",
+        "y": 1390,
+        "size": 110,
+        "seconds": 1.1333
+      },
+      {
+        "text": "YOURSELF! ♥",
+        "fill": "#ff4f9a",
+        "stroke": "#000000",
+        "y": 1505,
+        "size": 110,
+        "seconds": 1.1333
+      }
+    ]
+  },
+  "sfx": {
+    "on_cuts": false,
+    "section_whoosh": false,
+    "prefer": {
+      "cut": "whoosh-short-01",
+      "label": "pop-sparkle-01"
+    }
+  },
+  "effects": {
+    "punch": [
+      "hundred",
+      "believe"
+    ],
+    "transitions": []
+  }
+}

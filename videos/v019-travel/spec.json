@@ -1,0 +1,1432 @@
+{
+ "id": "v019-japan-korea-cruise",
+ "title": "Japan & South Korea: 8 Incredible Places to Discover by Cruise",
+ "fps": 30,
+ "platforms": [
+  "yt"
+ ],
+ "sources": {
+  "s52": {
+   "file": "Senso-ji Temple2.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s25": {
+   "file": "Drone_flying_over_coastal_cliffs_af6f1708.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s61": {
+   "file": "hd_video_with_nature_sounds_ceef94c3.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s50": {
+   "file": "Busan, Gamcheon Culture Village2.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "map": {
+   "file": "map/cruise-map-16x9.mp4",
+   "size": [
+    1920,
+    1080
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s6": {
+   "file": "Autumn Splendour at Senso-ji Temple.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s57": {
+   "file": "Senso-ji Temple.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s10": {
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_43 PM-2.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s9": {
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_42 PM-1.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s53": {
+   "file": "Senso-ji Temple3.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s12": {
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_46 PM-4.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s11": {
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_45 PM-3.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s23": {
+   "file": "Drone_filming_Cape_Chikyu_Lighth…_330aa39f.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s31": {
+   "file": "Lighthouse Above Turquoise Cliffs.png",
+   "still": true,
+   "size": [
+    1536,
+    1024
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s24": {
+   "file": "Drone_filming_Cape_Chikyu_Lighth…_fef22e9a.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s40": {
+   "file": "Sunlit Lighthouse Over Turquoise Cliffs.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s32": {
+   "file": "Lighthouse Over Rugged Coastal Cliffs.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s56": {
+   "file": "Sakata — Sankyo Warehouses & Somaro.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s38": {
+   "file": "Sankyo Soko Warehouse Walkway.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s35": {
+   "file": "Performer_dancing_in_historic_te…_687d2f77.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s36": {
+   "file": "Sakata_ Tradition, Art and Nature.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s44": {
+   "file": "Kanazawa — Kenrokuen Garden1.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s26": {
+   "file": "Fish_jumping_in_water_fce8f728.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": [
+     188,
+     640,
+     360
+    ]
+   }
+  },
+  "s29": {
+   "file": "Kanazawa_ Gardens, Heritage and Blossoms.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s2": {
+   "file": "Animate_image_into_video_0bcef2af.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": [
+     188,
+     640,
+     360
+    ]
+   }
+  },
+  "s19": {
+   "file": "Colourful Gamcheon Village Street Scene.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s45": {
+   "file": "Gamcheo.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s20": {
+   "file": "Colourful Gamcheon Village Vista.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s54": {
+   "file": "Busan, Gamcheon Culture Village3.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s51": {
+   "file": "Busan, Gamcheon Culture Village.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s27": {
+   "file": "Gamcheon Village_ Where Colours Climb-4.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s55": {
+   "file": "Busan, Gamcheon Culture Village5.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s59": {
+   "file": "Shohinken Garden.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s43": {
+   "file": "Tranquil Japanese Garden Tea House.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill",
+    "irises": [
+     200,
+     620,
+     660
+    ],
+    "house": [
+     195,
+     1150,
+     300
+    ]
+   }
+  },
+  "s60": {
+   "file": "castle2.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s39": {
+   "file": "Sunlit Japanese Castle Garden.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s22": {
+   "file": "castle.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s30": {
+   "file": "Kochi Castle Through the Seasons.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s33": {
+   "file": "Osaka Castle Park in Springtime.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s47": {
+   "file": "Travel_documentary_video_of_Doto…_6a88f764.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s46": {
+   "file": "Travel_documentary_video_of_Doto…_5a18b8ff.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s13": {
+   "file": "ChatGPT Image Nov 20, 2026, 10_56_18 PM-1.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s48": {
+   "file": "Travel_documentary_video_of_Doto…_aaa56c56.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s49": {
+   "file": "Travel_documentary_video_of_Doto…_ba066583.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s16": {
+   "file": "ChatGPT Image Nov 20, 2026, 10_56_36 PM-4.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  },
+  "s34": {
+   "file": "People_exploring_Dotonbori_distr…_ce075ff6.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s58": {
+   "file": "Harbour_video_nature_sounds_48034bec.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "s42": {
+   "file": "Tokyo Harbor arrival.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "still": "fill"
+   }
+  }
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "01-opening-vid",
+    "seconds": 3.3,
+    "shots": {
+     "source": "s52",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "02-opening-vid",
+    "seconds": 3.3,
+    "shots": {
+     "source": "s25",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "03-opening-vid",
+    "seconds": 3.3,
+    "shots": {
+     "source": "s61",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "04-opening-vid",
+    "seconds": 3.3,
+    "shots": {
+     "source": "s50",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "05-opening-map",
+    "seconds": 4.3,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 0.0
+    }
+   },
+   {
+    "name": "06-opening-ima",
+    "seconds": 3.96,
+    "shots": {
+     "source": "s6",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "07-tokyo-vid",
+    "seconds": 4.65,
+    "shots": {
+     "source": "s57",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "08-tokyo-ima",
+    "seconds": 3.88,
+    "shots": {
+     "source": "s10",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "09-tokyo-vid",
+    "seconds": 4.27,
+    "shots": {
+     "source": "s52",
+     "framing": "wide",
+     "source_in": 2.5
+    }
+   },
+   {
+    "name": "10-tokyo-ima",
+    "seconds": 3.88,
+    "shots": {
+     "source": "s9",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "11-tokyo-vid",
+    "seconds": 4.27,
+    "shots": {
+     "source": "s53",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "12-tokyo-ima",
+    "seconds": 3.88,
+    "shots": {
+     "source": "s12",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "13-tokyo-ima",
+    "seconds": 3.1,
+    "shots": {
+     "source": "s11",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "14-muroran-map",
+    "seconds": 5.0,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 4.0
+    }
+   },
+   {
+    "name": "15-muroran-vid",
+    "seconds": 4.02,
+    "shots": {
+     "source": "s23",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "16-muroran-ima",
+    "seconds": 3.02,
+    "shots": {
+     "source": "s31",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "17-muroran-vid",
+    "seconds": 4.02,
+    "shots": {
+     "source": "s24",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "18-muroran-ima",
+    "seconds": 3.02,
+    "shots": {
+     "source": "s40",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "19-muroran-vid",
+    "seconds": 3.69,
+    "shots": {
+     "source": "s25",
+     "framing": "wide",
+     "source_in": 2.5
+    }
+   },
+   {
+    "name": "20-muroran-ima",
+    "seconds": 3.02,
+    "shots": {
+     "source": "s32",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "21-sakata-map",
+    "seconds": 4.3,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 9.85
+    }
+   },
+   {
+    "name": "22-sakata-vid",
+    "seconds": 7.9,
+    "shots": {
+     "source": "s56",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "23-sakata-ima",
+    "seconds": 7.46,
+    "shots": {
+     "source": "s38",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "24-sakata-vid",
+    "seconds": 7.9,
+    "shots": {
+     "source": "s35",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "25-sakata-ima",
+    "seconds": 6.78,
+    "shots": {
+     "source": "s36",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "26-kanazawa-map",
+    "seconds": 4.3,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 15.0
+    }
+   },
+   {
+    "name": "27-kanazawa-vid",
+    "seconds": 7.9,
+    "shots": {
+     "source": "s44",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "28-kanazawa-vid",
+    "seconds": 7.77,
+    "shots": {
+     "source": "s26",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "29-kanazawa-ima",
+    "seconds": 7.06,
+    "shots": {
+     "source": "s29",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "30-kanazawa-vid",
+    "seconds": 7.77,
+    "shots": {
+     "source": "s2",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "31-busan-map",
+    "seconds": 4.85,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 20.15
+    }
+   },
+   {
+    "name": "32-busan-vid",
+    "seconds": 4.68,
+    "shots": {
+     "source": "s50",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "33-busan-ima",
+    "seconds": 3.83,
+    "shots": {
+     "source": "s19",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "34-busan-vid",
+    "seconds": 4.68,
+    "shots": {
+     "source": "s45",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "35-busan-ima",
+    "seconds": 3.83,
+    "shots": {
+     "source": "s20",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "36-busan-vid",
+    "seconds": 4.26,
+    "shots": {
+     "source": "s54",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "37-busan-vid",
+    "seconds": 3.41,
+    "shots": {
+     "source": "s51",
+     "framing": "wide",
+     "source_in": 3.5
+    }
+   },
+   {
+    "name": "38-busan-ima",
+    "seconds": 4.26,
+    "shots": {
+     "source": "s27",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "39-busan-vid",
+    "seconds": 4.68,
+    "shots": {
+     "source": "s55",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "40-yatsushiro-map",
+    "seconds": 4.25,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 28.25
+    }
+   },
+   {
+    "name": "41-yatsushiro-vid",
+    "seconds": 2.5,
+    "shots": {
+     "source": "s51",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "42-yatsushiro-vid",
+    "seconds": 4.0,
+    "shots": {
+     "source": "s59",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "43-yatsushiro-ima",
+    "seconds": 6.07,
+    "shots": {
+     "source": "s43",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "44-yatsushiro-ima",
+    "seconds": 6.07,
+    "shots": {
+     "source": "s43",
+     "framing": "irises"
+    }
+   },
+   {
+    "name": "45-yatsushiro-vid",
+    "seconds": 3.9,
+    "shots": {
+     "source": "s59",
+     "framing": "wide",
+     "source_in": 4.0
+    }
+   },
+   {
+    "name": "46-yatsushiro-ima",
+    "seconds": 6.07,
+    "shots": {
+     "source": "s43",
+     "framing": "house"
+    }
+   },
+   {
+    "name": "47-kochi-map",
+    "seconds": 4.6,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 33.4
+    }
+   },
+   {
+    "name": "48-kochi-vid",
+    "seconds": 6.12,
+    "shots": {
+     "source": "s60",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "49-kochi-ima",
+    "seconds": 4.71,
+    "shots": {
+     "source": "s39",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "50-kochi-vid",
+    "seconds": 5.1,
+    "shots": {
+     "source": "s22",
+     "framing": "wide",
+     "source_in": 2.8
+    }
+   },
+   {
+    "name": "51-kochi-ima",
+    "seconds": 4.71,
+    "shots": {
+     "source": "s30",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "52-osaka-map",
+    "seconds": 4.1,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 38.85
+    }
+   },
+   {
+    "name": "53-osaka-ima",
+    "seconds": 3.62,
+    "shots": {
+     "source": "s33",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "54-osaka-vid",
+    "seconds": 4.71,
+    "shots": {
+     "source": "s47",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "55-osaka-vid",
+    "seconds": 3.99,
+    "shots": {
+     "source": "s46",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "56-osaka-ima",
+    "seconds": 3.26,
+    "shots": {
+     "source": "s13",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "57-osaka-vid",
+    "seconds": 3.99,
+    "shots": {
+     "source": "s48",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "58-osaka-vid",
+    "seconds": 3.99,
+    "shots": {
+     "source": "s49",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "59-osaka-ima",
+    "seconds": 3.26,
+    "shots": {
+     "source": "s16",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "60-osaka-vid",
+    "seconds": 2.9,
+    "shots": {
+     "source": "s34",
+     "framing": "wide",
+     "source_in": 3.5
+    }
+   },
+   {
+    "name": "61-return-map",
+    "seconds": 4.75,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 43.85
+    }
+   },
+   {
+    "name": "62-return-vid",
+    "seconds": 2.5,
+    "shots": {
+     "source": "s34",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "63-return-vid",
+    "seconds": 6.8,
+    "shots": {
+     "source": "s58",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "64-return-map",
+    "seconds": 7.1,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "source_in": 48.6
+    }
+   },
+   {
+    "name": "65-return-ima",
+    "seconds": 5.23,
+    "shots": {
+     "source": "s42",
+     "framing": "still"
+    }
+   },
+   {
+    "name": "66-return-vid",
+    "seconds": 5.23,
+    "shots": {
+     "source": "s53",
+     "framing": "wide",
+     "source_in": 0
+    }
+   },
+   {
+    "name": "67-return-ima",
+    "seconds": 6.28,
+    "shots": {
+     "source": "s9",
+     "framing": "still"
+    }
+   }
+  ]
+ },
+ "effects": {
+  "transitions": [
+   {
+    "section": "05-opening-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "07-tokyo-vid",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "14-muroran-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "21-sakata-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "26-kanazawa-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "31-busan-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "40-yatsushiro-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "47-kochi-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "52-osaka-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "61-return-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   },
+   {
+    "section": "64-return-map",
+    "effect": "cross_dissolve",
+    "frames": 15
+   }
+  ]
+ },
+ "narration": {
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+   {
+    "text": "What if one journey could take us from ancient temples to breathtaking ocean cliffs, from peaceful Japanese gardens to the colorful streets of South Korea?",
+    "file": "audio/vo_01.wav",
+    "at": 0.6
+   },
+   {
+    "text": "Today, we're exploring eight unforgettable destinations along a virtual cruise route.",
+    "file": "audio/vo_02.wav",
+    "at": 10.17
+   },
+   {
+    "text": "Our adventure begins in Tokyo. And every stop has a different story to tell.",
+    "file": "audio/vo_03.wav",
+    "at": 15.71
+   },
+   {
+    "text": "Tokyo is a city of contrasts. Beyond its futuristic skyline, centuries of tradition are still part of everyday life.",
+    "file": "audio/vo_04.wav",
+    "at": 22.05
+   },
+   {
+    "text": "At Senso-ji Temple in Asakusa, the enormous red lantern, the five-story pagoda and the lively Nakamise shopping street create one of Japan's most recognizable scenes.",
+    "file": "audio/vo_05.wav",
+    "at": 30.3
+   },
+   {
+    "text": "As we leave Tokyo behind, the skyline slowly disappears, and the open sea welcomes us.",
+    "file": "audio/vo_06.wav",
+    "at": 41.91
+   },
+   {
+    "text": "Far to the north, Hokkaido reveals a completely different side of Japan.",
+    "file": "audio/vo_07.wav",
+    "at": 49.98
+   },
+   {
+    "text": "Near Muroran, Cape Chikyu rises above the Pacific Ocean, where steep cliffs meet an endless blue horizon.",
+    "file": "audio/vo_08.wav",
+    "at": 54.57
+   },
+   {
+    "text": "The white lighthouse stands over the rugged coastline, while powerful waves break against the rocks below.",
+    "file": "audio/vo_09.wav",
+    "at": 61.62
+   },
+   {
+    "text": "Sometimes, the most unforgettable view is simply the ocean stretching as far as you can see.",
+    "file": "audio/vo_10.wav",
+    "at": 67.91
+   },
+   {
+    "text": "Continuing along Japan's coast, we reach Sakata, a historic port city shaped by trade and tradition.",
+    "file": "audio/vo_11.wav",
+    "at": 75.75
+   },
+   {
+    "text": "The Sankyo Soko rice warehouses, built in 1893, remind us of a time when rice and coastal shipping helped the region prosper.",
+    "file": "audio/vo_12.wav",
+    "at": 82.68
+   },
+   {
+    "text": "Beneath the tall zelkova trees, their wooden walls preserve the character of an earlier Japan.",
+    "file": "audio/vo_13.wav",
+    "at": 92.27
+   },
+   {
+    "text": "Sakata is also home to Somaro, a former traditional restaurant that is now a registered cultural property, where Sakata's maiko still dance for visitors.",
+    "file": "audio/vo_14.wav",
+    "at": 98.09
+   },
+   {
+    "text": "Next is Kanazawa, where craftsmanship, history and nature seem to belong together.",
+    "file": "audio/vo_15.wav",
+    "at": 110.08
+   },
+   {
+    "text": "Kenrokuen is celebrated as one of Japan's three great landscape gardens.",
+    "file": "audio/vo_16.wav",
+    "at": 115.52
+   },
+   {
+    "text": "Its peaceful ponds, winding paths, carefully shaped trees and iconic stone lantern create a scene that transforms beautifully with the seasons.",
+    "file": "audio/vo_17.wav",
+    "at": 120.57
+   },
+   {
+    "text": "Nearby, the wooden streets of Higashi Chaya and the historic Kanazawa Castle grounds reveal more of the city's heritage.",
+    "file": "audio/vo_18.wav",
+    "at": 129.78
+   },
+   {
+    "text": "Nothing here needs to be rushed. Every view invites you to stop and look a little longer.",
+    "file": "audio/vo_19.wav",
+    "at": 137.48
+   },
+   {
+    "text": "Now we cross the sea and arrive in South Korea. Busan welcomes us with an entirely different kind of beauty.",
+    "file": "audio/vo_20.wav",
+    "at": 144.89
+   },
+   {
+    "text": "High above the city, Gamcheon Culture Village is a maze of narrow pathways, colorful houses, murals and rooftops.",
+    "file": "audio/vo_21.wav",
+    "at": 152.01
+   },
+   {
+    "text": "But behind its cheerful appearance lies a deeper history. The neighborhood grew as a home for refugees during the Korean War.",
+    "file": "audio/vo_22.wav",
+    "at": 159.77
+   },
+   {
+    "text": "Over time, community creativity and art projects helped transform it into the destination visitors know today.",
+    "file": "audio/vo_23.wav",
+    "at": 167.54
+   },
+   {
+    "text": "Here, the past and present meet, and every little alley leads to another unexpected view.",
+    "file": "audio/vo_24.wav",
+    "at": 175.09
+   },
+   {
+    "text": "Our journey returns to Japan, this time to Yatsushiro on the island of Kyushu. Here, the atmosphere becomes quieter again.",
+    "file": "audio/vo_25.wav",
+    "at": 183.38
+   },
+   {
+    "text": "Shohinken Garden offers a glimpse into traditional Japanese landscape design, where water, plants and architecture work together in harmony.",
+    "file": "audio/vo_26.wav",
+    "at": 191.63
+   },
+   {
+    "text": "In late May and early June, its famous Higo irises bring delicate shades of purple and white to the garden.",
+    "file": "audio/vo_27.wav",
+    "at": 200.72
+   },
+   {
+    "text": "Not every beautiful destination needs noise or crowds. Some are best enjoyed in silence.",
+    "file": "audio/vo_28.wav",
+    "at": 207.56
+   },
+   {
+    "text": "Further along Japan's southern coast, Kochi invites us into the country's castle history.",
+    "file": "audio/vo_29.wav",
+    "at": 216.23
+   },
+   {
+    "text": "Kochi Castle is remarkable because both its keep and its main palace, rebuilt in the seventeen hundreds, still stand today. That's a rare combination in Japan.",
+    "file": "audio/vo_30.wav",
+    "at": 221.79
+   },
+   {
+    "text": "Its white walls, dark tiled roofs and imposing stone foundations reveal the craftsmanship of another era.",
+    "file": "audio/vo_31.wav",
+    "at": 232.56
+   },
+   {
+    "text": "Then comes Osaka, a city that knows how to surprise you.",
+    "file": "audio/vo_32.wav",
+    "at": 241.48
+   },
+   {
+    "text": "During the day, Osaka Castle Park offers a peaceful escape, with historic architecture rising above the trees.",
+    "file": "audio/vo_33.wav",
+    "at": 245.22
+   },
+   {
+    "text": "But after sunset, the city reveals another personality.",
+    "file": "audio/vo_34.wav",
+    "at": 252.58
+   },
+   {
+    "text": "In Dotonbori, giant illuminated signs light up the streets, sightseeing boats glide along the canal, and crowds gather around restaurants and food stalls.",
+    "file": "audio/vo_35.wav",
+    "at": 256.39
+   },
+   {
+    "text": "From the peaceful gardens of Kanazawa to the glowing streets of Osaka, Japan never seems to run out of contrasts.",
+    "file": "audio/vo_36.wav",
+    "at": 266.41
+   },
+   {
+    "text": "And finally, our journey brings us back to Tokyo. The skyline appears across the water, with Rainbow Bridge welcoming us into the bay.",
+    "file": "audio/vo_37.wav",
+    "at": 275.3
+   },
+   {
+    "text": "Along our illustrative route, that's about four thousand nine hundred kilometers of ancient temples, spectacular coastlines, historic towns, colorful neighborhoods and extraordinary gardens.",
+    "file": "audio/vo_38.wav",
+    "at": 284.04
+   },
+   {
+    "text": "Together, they tell a story of culture, history and discovery.",
+    "file": "audio/vo_39.wav",
+    "at": 296.03
+   },
+   {
+    "text": "Now I have one question for you. If you could choose just one of these places to visit, which would it be?",
+    "file": "audio/vo_40.wav",
+    "at": 299.95
+   },
+   {
+    "text": "Tell me in the comments, and join me for our next virtual journey.",
+    "file": "audio/vo_41.wav",
+    "at": 306.12
+   }
+  ]
+ },
+ "music": {
+  "style": "chill-lofi",
+  "file": "videos/v019-travel/🔥 Copyright Free Ambient Music - Fragments.mp3",
+  "allow_unlisted": true,
+  "gain_db": -8.0,
+  "duck_db": -7.0,
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 312.6,
+    "at": 0.0,
+    "fade_in": 1.0,
+    "fade_out": 3.0
+   }
+  ]
+ },
+ "subtitles": true,
+ "sfx": {
+  "enabled": false
+ },
+ "style": {
+  "frame": {
+   "width": 1920,
+   "height": 1080
+  },
+  "subtitles": {
+   "size": 48,
+   "max_chars_per_line": 60,
+   "max_lines": 2,
+   "margin": 0.07,
+   "y": 960,
+   "outline": 5
+  },
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -1.5
+  },
+  "narration": {
+   "gain_db": 7.0
+  },
+  "qc": {
+   "safe_bottom": 0.05,
+   "safe_top": 0.04
+  },
+  "export": {
+   "preset": "High Quality 1080p HD"
+  }
+ },
+ "_notes": "Generated by scripts/v019-spec.py from storyboard.json. Music not chosen yet; placeholders P-* until the owner supplies clips."
+}

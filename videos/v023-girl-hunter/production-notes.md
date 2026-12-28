@@ -1,0 +1,9 @@
+# v023 girl-hunter — production notes
+
+- Project: `v023-girl-hunter.fcproj` (FilmCraft, built from `spec.json` with shortkit). Export: `exports/v023-girl-hunter.mp4`, 1080×1920, 30 fps, H.264/AAC, 53.6 s.
+- Narration: Kokoro `am_michael` (male, brief asks for a male voice), whole sentences, unprocessed, `audio/vo_01..11.wav`. Pronunciation via `spoken`: nanpa → "nahn-pah", gyakunan → "gyah-koo-nahn", gaijin → "guy-jin", LINE → "Line". Captions use the approved wording.
+- Captions: Impact, uppercase, white with black outline, pop-in text clips, explicit cues in spec (1–5 word chunks), SRT `v023-girl-hunter.srt`. Keyword labels: NANPA, SHE APPROACHES FIRST, GYAKUNAN, REVERSE PICKUP, LINE OR INSTAGRAM?, WHAT WOULD YOU SAY? (yellow); GAIJIN HUNTER, PAY ATTENTION! (red); hook title white/yellow/red; ending "WOULD YOU GIVE HER / YOUR NUMBER?".
+- Music: owner-supplied "Stylish Vlog Event Trap" / Detune by Infraction (this folder). Gain −20 dB, ducking −3 dB under speech (owner said −32/−38 were inaudible). Music alone ≈ −21 dB mean vs speech ≈ −12 dB (~9 dB under VO). Credit in description.
+- Mix: −14.1 LUFS integrated, true peak −0.6 dBTP (QC limit −0.9). The peak comes from the Shorts preset's own normalisation; the mix limiter ceiling (−1.5 to −6.5 dB) did not change it.
+- Clip use (all supplied Flow clips, 720×1280 24 fps, no audio): no food-offering clip and no separate arcade clip were supplied. The arcade girl comes from the teddy clip after its morph (bear floats back to her ~1.8–3.3 s, skipped); teddy POV used 0–1.75 s only. Pointing clip used 0.4–1.7 and 4.6–7.9 s. Ending uses the pointing clip instead of food.
+- Not done: no red arrows, no SFX, no word-by-word karaoke (captions pop in per chunk). No reference screenshot was in the folder; styling follows the brief's description.

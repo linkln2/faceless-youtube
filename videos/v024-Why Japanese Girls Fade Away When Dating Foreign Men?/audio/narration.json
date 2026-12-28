@@ -1,0 +1,104 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "A lot of foreign men dating in Japan run into the same thing.",
+   "spoken": "A lot of foreign men dating in Japan run into the same thing.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "e1bf0e726a983866",
+   "duration": 3.956
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "She seems sweet and interested at first… then slowly drifts away.",
+   "spoken": "She seems sweet and interested at first, then slowly drifts away.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "5077df323471f9c2",
+   "duration": 4.083
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "Most of the time, that's culture, not rejection.",
+   "spoken": "Most of the time, that's culture, not rejection.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "4504f006192a5916",
+   "duration": 3.005
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "Japanese people often show tatemae, a polite public face that keeps things smooth and avoids hurting anyone.",
+   "spoken": "Japanese people often show tah-teh-mah-eh, a polite public face that keeps things smooth and avoids hurting anyone.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "2587f68606b90cb8",
+   "duration": 7.601
+  },
+  "vo_05.wav": {
+   "line": 5,
+   "text": "So early on, her kindness can feel like interest, and to an outsider, that looks like mixed signals.",
+   "spoken": "So early on, her kindness can feel like interest, and to an outsider, that looks like mixed signals.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "49ce75ab449f4a6a",
+   "duration": 6.504
+  },
+  "vo_06.wav": {
+   "line": 6,
+   "text": "What she really thinks is called honne, her true feelings.",
+   "spoken": "What she really thinks is called hohn-neh, her true feelings.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "8b1752afd6eac6e6",
+   "duration": 3.505
+  },
+  "vo_07.wav": {
+   "line": 7,
+   "text": "And honne only comes out once she trusts you.",
+   "spoken": "And hohn-neh only comes out once she trusts you.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "3929692c4da9f795",
+   "duration": 2.715
+  },
+  "vo_08.wav": {
+   "line": 8,
+   "text": "When she starts being direct with you, or even teasing you, that's a good sign. You're getting closer.",
+   "spoken": "When she starts being direct with you, or even teasing you, that's a good sign. You're getting closer.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "17469376d8d3dac1",
+   "duration": 5.807
+  },
+  "vo_09.wav": {
+   "line": 9,
+   "text": "So if she goes quiet, don't guess. Communicate clearly and ask what she really thinks.",
+   "spoken": "So if she goes quiet, don't guess. Communicate clearly and ask what she really thinks.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "b91f349a04c9d054",
+   "duration": 5.254
+  },
+  "vo_10.wav": {
+   "line": 10,
+   "text": "Have you ever been confused by mixed signals like this?",
+   "spoken": "Have you ever been confused by mixed signals like this?",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "6cca8c4afbc286bd",
+   "duration": 3.148
+  }
+ }
+}

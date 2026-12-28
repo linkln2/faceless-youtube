@@ -1,0 +1,310 @@
+{
+ "_note": "Manifest number -> current file. Scripts resolve by size if a file is renamed again.",
+ "media": {
+  "1": {
+   "file": "Aerial Lighthouse on Rocky Green Cliffs.png",
+   "size": 3541842,
+   "manifest_name": "Aerial Lighthouse on Rocky Green Cliffs.png"
+  },
+  "2": {
+   "file": "Animate_image_into_video_0bcef2af.mp4",
+   "size": 9830379,
+   "manifest_name": "Animate_image_into_video_0bcef2af.mp4"
+  },
+  "3": {
+   "file": "Autumn Canal Boat in Traditional Japan.png",
+   "size": 3727873,
+   "manifest_name": "Autumn Canal Boat in Traditional Japan.png"
+  },
+  "4": {
+   "file": "Autumn Reflections on a Japanese Canal-1.png",
+   "size": 3821704,
+   "manifest_name": "Autumn Reflections on a Japanese Canal-1.png"
+  },
+  "5": {
+   "file": "Autumn Serenity on Sakata Canal-2.png",
+   "size": 3662132,
+   "manifest_name": "Autumn Serenity on Sakata Canal-2.png"
+  },
+  "6": {
+   "file": "Autumn Splendour at Senso-ji Temple.png",
+   "size": 3508549,
+   "manifest_name": "Autumn Splendour at Senso-ji Temple.png"
+  },
+  "7": {
+   "file": "Boat_navigating_Japanese_canal_5ddcb284.mp4",
+   "size": 13680512,
+   "manifest_name": "Boat_navigating_Japanese_canal_5ddcb284.mp4"
+  },
+  "8": {
+   "file": "Boat_navigating_autumn_canal_3fc98dcb.mp4",
+   "size": 17724767,
+   "manifest_name": "Boat_navigating_autumn_canal_3fc98dcb.mp4"
+  },
+  "9": {
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_42 PM-1.png",
+   "size": 3378693,
+   "manifest_name": "ChatGPT Image Nov 20, 2026, 09_47_42 PM-1.png"
+  },
+  "10": {
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_43 PM-2.png",
+   "size": 3320019,
+   "manifest_name": "ChatGPT Image Nov 20, 2026, 09_47_43 PM-2.png"
+  },
+  "11": {
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_45 PM-3.png",
+   "size": 2899962,
+   "manifest_name": "ChatGPT Image Nov 20, 2026, 09_47_45 PM-3.png"
+  },
+  "12": {
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_46 PM-4.png",
+   "size": 2468181,
+   "manifest_name": "ChatGPT Image Nov 20, 2026, 09_47_46 PM-4.png"
+  },
+  "13": {
+   "file": "ChatGPT Image Nov 20, 2026, 10_56_18 PM-1.png",
+   "size": 3345238,
+   "manifest_name": "ChatGPT Image Nov 20, 2026, 10_56_18 PM-1.png"
+  },
+  "14": {
+   "file": "ChatGPT Image Nov 20, 2026, 10_56_19 PM-2.png",
+   "size": 3148757,
+   "manifest_name": "ChatGPT Image Nov 20, 2026, 10_56_19 PM-2.png"
+  },
+  "15": {
+   "file": "ChatGPT Image Nov 20, 2026, 10_56_21 PM-3.png",
+   "size": 3493351,
+   "manifest_name": "ChatGPT Image Nov 20, 2026, 10_56_21 PM-3.png"
+  },
+  "16": {
+   "file": "ChatGPT Image Nov 20, 2026, 10_56_36 PM-4.png",
+   "size": 3381960,
+   "manifest_name": "ChatGPT Image Nov 20, 2026, 10_56_36 PM-4.png"
+  },
+  "17": {
+   "file": "ChatGPT Image Nov 20, 2026, 10_56_45 PM.png",
+   "size": 3381960,
+   "manifest_name": "ChatGPT Image Nov 20, 2026, 10_56_45 PM.png"
+  },
+  "18": {
+   "file": "Colourful Coastal Hillside Village-1.png",
+   "size": 3126530,
+   "manifest_name": "Colourful Coastal Hillside Village-1.png"
+  },
+  "19": {
+   "file": "Colourful Gamcheon Village Street Scene.png",
+   "size": 3094906,
+   "manifest_name": "Colourful Gamcheon Village Street Scene.png"
+  },
+  "20": {
+   "file": "Colourful Gamcheon Village Vista.png",
+   "size": 3037929,
+   "manifest_name": "Colourful Gamcheon Village Vista.png"
+  },
+  "21": {
+   "file": "Colourful Hillside Village Walk-2.png",
+   "size": 3372077,
+   "manifest_name": "Colourful Hillside Village Walk-2.png"
+  },
+  "22": {
+   "file": "castle.mp4",
+   "size": 12059780,
+   "manifest_name": "Creating_Gamcheon_Culture_Villag…_90ca23d4.mp4"
+  },
+  "23": {
+   "file": "Drone_filming_Cape_Chikyu_Lighth…_330aa39f.mp4",
+   "size": 12076195,
+   "manifest_name": "Drone_filming_Cape_Chikyu_Lighth…_330aa39f.mp4"
+  },
+  "24": {
+   "file": "Drone_filming_Cape_Chikyu_Lighth…_fef22e9a.mp4",
+   "size": 10880060,
+   "manifest_name": "Drone_filming_Cape_Chikyu_Lighth…_fef22e9a.mp4"
+  },
+  "25": {
+   "file": "Drone_flying_over_coastal_cliffs_af6f1708.mp4",
+   "size": 12341791,
+   "manifest_name": "Drone_flying_over_coastal_cliffs_af6f1708.mp4"
+  },
+  "26": {
+   "file": "Fish_jumping_in_water_fce8f728.mp4",
+   "size": 6107818,
+   "manifest_name": "Fish_jumping_in_water_fce8f728.mp4"
+  },
+  "27": {
+   "file": "Gamcheon Village_ Where Colours Climb-4.png",
+   "size": 3133459,
+   "manifest_name": "Gamcheon Village_ Where Colours Climb-4.png"
+  },
+  "28": {
+   "file": "Japanese Castle Tower Vista.png",
+   "size": 2696618,
+   "manifest_name": "Japanese Castle Tower Vista.png"
+  },
+  "29": {
+   "file": "Kanazawa_ Gardens, Heritage and Blossoms.png",
+   "size": 3558977,
+   "manifest_name": "Kanazawa_ Gardens, Heritage and Blossoms.png"
+  },
+  "30": {
+   "file": "Kochi Castle Through the Seasons.png",
+   "size": 3883751,
+   "manifest_name": "Kochi Castle Through the Seasons.png"
+  },
+  "31": {
+   "file": "Lighthouse Above Turquoise Cliffs.png",
+   "size": 3606065,
+   "manifest_name": "Lighthouse Above Turquoise Cliffs.png"
+  },
+  "32": {
+   "file": "Lighthouse Over Rugged Coastal Cliffs.png",
+   "size": 2951689,
+   "manifest_name": "Lighthouse Over Rugged Coastal Cliffs.png"
+  },
+  "33": {
+   "file": "Osaka Castle Park in Springtime.png",
+   "size": 3669629,
+   "manifest_name": "Osaka Castle Park in Springtime.png"
+  },
+  "34": {
+   "file": "People_exploring_Dotonbori_distr…_ce075ff6.mp4",
+   "size": 8935615,
+   "manifest_name": "People_exploring_Dotonbori_distr…_ce075ff6.mp4"
+  },
+  "35": {
+   "file": "Performer_dancing_in_historic_te…_687d2f77.mp4",
+   "size": 3261417,
+   "manifest_name": "Performer_dancing_in_historic_te…_687d2f77.mp4"
+  },
+  "36": {
+   "file": "Sakata_ Tradition, Art and Nature.png",
+   "size": 3287692,
+   "manifest_name": "Sakata_ Tradition, Art and Nature.png"
+  },
+  "37": {
+   "file": "Sakura Canal Boat Ride in Sakata.png",
+   "size": 3594104,
+   "manifest_name": "Sakura Canal Boat Ride in Sakata.png"
+  },
+  "38": {
+   "file": "Sankyo Soko Warehouse Walkway.png",
+   "size": 3391449,
+   "manifest_name": "Sankyo Soko Warehouse Walkway.png"
+  },
+  "39": {
+   "file": "Sunlit Japanese Castle Garden.png",
+   "size": 3647267,
+   "manifest_name": "Sunlit Japanese Castle Garden.png"
+  },
+  "40": {
+   "file": "Sunlit Lighthouse Over Turquoise Cliffs.png",
+   "size": 3095559,
+   "manifest_name": "Sunlit Lighthouse Over Turquoise Cliffs.png"
+  },
+  "41": {
+   "file": "Sunset Over Gamcheon Village-3.png",
+   "size": 2935074,
+   "manifest_name": "Sunset Over Gamcheon Village-3.png"
+  },
+  "42": {
+   "file": "Tokyo Harbor arrival.png",
+   "size": 2530976,
+   "manifest_name": "Tokyo Harbor Sunset with Rainbow Bridge.png"
+  },
+  "43": {
+   "file": "Tranquil Japanese Garden Tea House.png",
+   "size": 3619958,
+   "manifest_name": "Tranquil Japanese Garden Tea House.png"
+  },
+  "44": {
+   "file": "Kanazawa — Kenrokuen Garden1.mp4",
+   "size": 6284138,
+   "manifest_name": "Travel_documentary_footage_movin…_072e5631.mp4"
+  },
+  "45": {
+   "file": "Gamcheo.mp4",
+   "size": 13896740,
+   "manifest_name": "Travel_documentary_of_Gamcheon_C…_bf24889b.mp4"
+  },
+  "46": {
+   "file": "Travel_documentary_video_of_Doto…_5a18b8ff.mp4",
+   "size": 11556335,
+   "manifest_name": "Travel_documentary_video_of_Doto…_5a18b8ff.mp4"
+  },
+  "47": {
+   "file": "Travel_documentary_video_of_Doto…_6a88f764.mp4",
+   "size": 10649798,
+   "manifest_name": "Travel_documentary_video_of_Doto…_6a88f764.mp4"
+  },
+  "48": {
+   "file": "Travel_documentary_video_of_Doto…_aaa56c56.mp4",
+   "size": 13689928,
+   "manifest_name": "Travel_documentary_video_of_Doto…_aaa56c56.mp4"
+  },
+  "49": {
+   "file": "Travel_documentary_video_of_Doto…_ba066583.mp4",
+   "size": 11031025,
+   "manifest_name": "Travel_documentary_video_of_Doto…_ba066583.mp4"
+  },
+  "50": {
+   "file": "Busan, Gamcheon Culture Village2.mp4",
+   "size": 10857740,
+   "manifest_name": "Travel_video_of_Gamcheon_Village_b6640fd3.mp4"
+  },
+  "51": {
+   "file": "Busan, Gamcheon Culture Village.mp4",
+   "size": 12075354,
+   "manifest_name": "Visitors_exploring_Gamcheon_Cult…_f7408409.mp4"
+  },
+  "52": {
+   "file": "Senso-ji Temple2.mp4",
+   "size": 10983005,
+   "manifest_name": "Visitors_walking_at_Senso-ji_Temple_48004c0d.mp4"
+  },
+  "53": {
+   "file": "Senso-ji Temple3.mp4",
+   "size": 9514776,
+   "manifest_name": "Visitors_walking_at_Senso-ji_Temple_b98c3d6c.mp4"
+  },
+  "54": {
+   "file": "Busan, Gamcheon Culture Village3.mp4",
+   "size": 11019954,
+   "manifest_name": "Visitors_walking_in_Gamcheon_vil…_ed68f66f.mp4"
+  },
+  "55": {
+   "file": "Busan, Gamcheon Culture Village5.mp4",
+   "size": 10546837,
+   "manifest_name": "Visitors_walking_through_Gamcheo…_5804c21f.mp4"
+  },
+  "56": {
+   "file": "Sakata — Sankyo Warehouses & Somaro.mp4",
+   "size": 15025166,
+   "manifest_name": "Visitors_walking_through_histori…_8d248334.mp4"
+  },
+  "57": {
+   "file": "Senso-ji Temple.mp4",
+   "size": 12550228,
+   "manifest_name": "Visitors_walking_through_temple_…_00970c4a.mp4"
+  },
+  "58": {
+   "file": "Harbour_video_nature_sounds_48034bec.mp4",
+   "size": 10075961,
+   "manifest_name": "(added 2026-11-20) Harbour_video_nature_sounds_48034bec.mp4"
+  },
+  "59": {
+   "file": "Shohinken Garden.mp4",
+   "size": 13391163,
+   "manifest_name": "(added 2026-11-20) Shohinken Garden.mp4"
+  },
+  "60": {
+   "file": "castle2.mp4",
+   "size": 12905983,
+   "manifest_name": "(added 2026-11-20) castle2.mp4"
+  },
+  "61": {
+   "file": "hd_video_with_nature_sounds_ceef94c3.mp4",
+   "size": 13883377,
+   "manifest_name": "(added 2026-11-21) hd_video_with_nature_sounds_ceef94c3.mp4"
+  }
+ }
+}

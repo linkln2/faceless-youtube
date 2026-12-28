@@ -1,0 +1,1104 @@
+{
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "duration": 312.6,
+ "narration": [
+  {
+   "file": "audio/vo_01.wav",
+   "start": 0.6,
+   "end": 9.77,
+   "section": "Opening",
+   "text": "What if one journey could take us from ancient temples to breathtaking ocean cliffs, from peaceful Japanese gardens to the colorful streets of South Korea?"
+  },
+  {
+   "file": "audio/vo_02.wav",
+   "start": 10.17,
+   "end": 15.31,
+   "section": "Opening",
+   "text": "Today, we're exploring eight unforgettable destinations along a virtual cruise route."
+  },
+  {
+   "file": "audio/vo_03.wav",
+   "start": 15.71,
+   "end": 20.25,
+   "section": "Opening",
+   "text": "Our adventure begins in Tokyo. And every stop has a different story to tell."
+  },
+  {
+   "file": "audio/vo_04.wav",
+   "start": 22.05,
+   "end": 29.91,
+   "section": "Tokyo",
+   "text": "Tokyo is a city of contrasts. Beyond its futuristic skyline, centuries of tradition are still part of everyday life."
+  },
+  {
+   "file": "audio/vo_05.wav",
+   "start": 30.3,
+   "end": 41.5,
+   "section": "Tokyo",
+   "text": "At Senso-ji Temple in Asakusa, the enormous red lantern, the five-story pagoda and the lively Nakamise shopping street create one of Japan's most recognizable scenes."
+  },
+  {
+   "file": "audio/vo_06.wav",
+   "start": 41.91,
+   "end": 47.58,
+   "section": "Tokyo",
+   "text": "As we leave Tokyo behind, the skyline slowly disappears, and the open sea welcomes us."
+  },
+  {
+   "file": "audio/vo_07.wav",
+   "start": 49.98,
+   "end": 54.17,
+   "section": "Muroran",
+   "text": "Far to the north, Hokkaido reveals a completely different side of Japan."
+  },
+  {
+   "file": "audio/vo_08.wav",
+   "start": 54.57,
+   "end": 61.22,
+   "section": "Muroran",
+   "text": "Near Muroran, Cape Chikyu rises above the Pacific Ocean, where steep cliffs meet an endless blue horizon."
+  },
+  {
+   "file": "audio/vo_09.wav",
+   "start": 61.62,
+   "end": 67.51,
+   "section": "Muroran",
+   "text": "The white lighthouse stands over the rugged coastline, while powerful waves break against the rocks below."
+  },
+  {
+   "file": "audio/vo_10.wav",
+   "start": 67.91,
+   "end": 73.35,
+   "section": "Muroran",
+   "text": "Sometimes, the most unforgettable view is simply the ocean stretching as far as you can see."
+  },
+  {
+   "file": "audio/vo_11.wav",
+   "start": 75.75,
+   "end": 82.28,
+   "section": "Sakata",
+   "text": "Continuing along Japan's coast, we reach Sakata, a historic port city shaped by trade and tradition."
+  },
+  {
+   "file": "audio/vo_12.wav",
+   "start": 82.68,
+   "end": 91.87,
+   "section": "Sakata",
+   "text": "The Sankyo Soko rice warehouses, built in 1893, remind us of a time when rice and coastal shipping helped the region prosper."
+  },
+  {
+   "file": "audio/vo_13.wav",
+   "start": 92.27,
+   "end": 97.69,
+   "section": "Sakata",
+   "text": "Beneath the tall zelkova trees, their wooden walls preserve the character of an earlier Japan."
+  },
+  {
+   "file": "audio/vo_14.wav",
+   "start": 98.09,
+   "end": 107.88,
+   "section": "Sakata",
+   "text": "Sakata is also home to Somaro, a former traditional restaurant that is now a registered cultural property, where Sakata's maiko still dance for visitors."
+  },
+  {
+   "file": "audio/vo_15.wav",
+   "start": 110.08,
+   "end": 115.12,
+   "section": "Kanazawa",
+   "text": "Next is Kanazawa, where craftsmanship, history and nature seem to belong together."
+  },
+  {
+   "file": "audio/vo_16.wav",
+   "start": 115.52,
+   "end": 120.17,
+   "section": "Kanazawa",
+   "text": "Kenrokuen is celebrated as one of Japan's three great landscape gardens."
+  },
+  {
+   "file": "audio/vo_17.wav",
+   "start": 120.57,
+   "end": 129.38,
+   "section": "Kanazawa",
+   "text": "Its peaceful ponds, winding paths, carefully shaped trees and iconic stone lantern create a scene that transforms beautifully with the seasons."
+  },
+  {
+   "file": "audio/vo_18.wav",
+   "start": 129.78,
+   "end": 137.08,
+   "section": "Kanazawa",
+   "text": "Nearby, the wooden streets of Higashi Chaya and the historic Kanazawa Castle grounds reveal more of the city's heritage."
+  },
+  {
+   "file": "audio/vo_19.wav",
+   "start": 137.48,
+   "end": 142.49,
+   "section": "Kanazawa",
+   "text": "Nothing here needs to be rushed. Every view invites you to stop and look a little longer."
+  },
+  {
+   "file": "audio/vo_20.wav",
+   "start": 144.89,
+   "end": 151.61,
+   "section": "Busan",
+   "text": "Now we cross the sea and arrive in South Korea. Busan welcomes us with an entirely different kind of beauty."
+  },
+  {
+   "file": "audio/vo_21.wav",
+   "start": 152.01,
+   "end": 159.37,
+   "section": "Busan",
+   "text": "High above the city, Gamcheon Culture Village is a maze of narrow pathways, colorful houses, murals and rooftops."
+  },
+  {
+   "file": "audio/vo_22.wav",
+   "start": 159.77,
+   "end": 167.14,
+   "section": "Busan",
+   "text": "But behind its cheerful appearance lies a deeper history. The neighborhood grew as a home for refugees during the Korean War."
+  },
+  {
+   "file": "audio/vo_23.wav",
+   "start": 167.54,
+   "end": 174.69,
+   "section": "Busan",
+   "text": "Over time, community creativity and art projects helped transform it into the destination visitors know today."
+  },
+  {
+   "file": "audio/vo_24.wav",
+   "start": 175.09,
+   "end": 180.38,
+   "section": "Busan",
+   "text": "Here, the past and present meet, and every little alley leads to another unexpected view."
+  },
+  {
+   "file": "audio/vo_25.wav",
+   "start": 183.38,
+   "end": 191.23,
+   "section": "Yatsushiro",
+   "text": "Our journey returns to Japan, this time to Yatsushiro on the island of Kyushu. Here, the atmosphere becomes quieter again."
+  },
+  {
+   "file": "audio/vo_26.wav",
+   "start": 191.63,
+   "end": 200.32,
+   "section": "Yatsushiro",
+   "text": "Shohinken Garden offers a glimpse into traditional Japanese landscape design, where water, plants and architecture work together in harmony."
+  },
+  {
+   "file": "audio/vo_27.wav",
+   "start": 200.72,
+   "end": 207.16,
+   "section": "Yatsushiro",
+   "text": "In late May and early June, its famous Higo irises bring delicate shades of purple and white to the garden."
+  },
+  {
+   "file": "audio/vo_28.wav",
+   "start": 207.56,
+   "end": 213.23,
+   "section": "Yatsushiro",
+   "text": "Not every beautiful destination needs noise or crowds. Some are best enjoyed in silence."
+  },
+  {
+   "file": "audio/vo_29.wav",
+   "start": 216.23,
+   "end": 221.39,
+   "section": "Kochi",
+   "text": "Further along Japan's southern coast, Kochi invites us into the country's castle history."
+  },
+  {
+   "file": "audio/vo_30.wav",
+   "start": 221.79,
+   "end": 232.16,
+   "section": "Kochi",
+   "text": "Kochi Castle is remarkable because both its keep and its main palace, rebuilt in the seventeen hundreds, still stand today. That's a rare combination in Japan."
+  },
+  {
+   "file": "audio/vo_31.wav",
+   "start": 232.56,
+   "end": 239.28,
+   "section": "Kochi",
+   "text": "Its white walls, dark tiled roofs and imposing stone foundations reveal the craftsmanship of another era."
+  },
+  {
+   "file": "audio/vo_32.wav",
+   "start": 241.48,
+   "end": 244.82,
+   "section": "Osaka",
+   "text": "Then comes Osaka, a city that knows how to surprise you."
+  },
+  {
+   "file": "audio/vo_33.wav",
+   "start": 245.22,
+   "end": 252.18,
+   "section": "Osaka",
+   "text": "During the day, Osaka Castle Park offers a peaceful escape, with historic architecture rising above the trees."
+  },
+  {
+   "file": "audio/vo_34.wav",
+   "start": 252.58,
+   "end": 255.99,
+   "section": "Osaka",
+   "text": "But after sunset, the city reveals another personality."
+  },
+  {
+   "file": "audio/vo_35.wav",
+   "start": 256.39,
+   "end": 266.01,
+   "section": "Osaka",
+   "text": "In Dotonbori, giant illuminated signs light up the streets, sightseeing boats glide along the canal, and crowds gather around restaurants and food stalls."
+  },
+  {
+   "file": "audio/vo_36.wav",
+   "start": 266.41,
+   "end": 273.1,
+   "section": "Osaka",
+   "text": "From the peaceful gardens of Kanazawa to the glowing streets of Osaka, Japan never seems to run out of contrasts."
+  },
+  {
+   "file": "audio/vo_37.wav",
+   "start": 275.3,
+   "end": 283.64,
+   "section": "Return to Tokyo",
+   "text": "And finally, our journey brings us back to Tokyo. The skyline appears across the water, with Rainbow Bridge welcoming us into the bay."
+  },
+  {
+   "file": "audio/vo_38.wav",
+   "start": 284.04,
+   "end": 295.63,
+   "section": "Return to Tokyo",
+   "text": "Along our illustrative route, that's about four thousand nine hundred kilometers of ancient temples, spectacular coastlines, historic towns, colorful neighborhoods and extraordinary gardens."
+  },
+  {
+   "file": "audio/vo_39.wav",
+   "start": 296.03,
+   "end": 299.55,
+   "section": "Return to Tokyo",
+   "text": "Together, they tell a story of culture, history and discovery."
+  },
+  {
+   "file": "audio/vo_40.wav",
+   "start": 299.95,
+   "end": 305.72,
+   "section": "Return to Tokyo",
+   "text": "Now I have one question for you. If you could choose just one of these places to visit, which would it be?"
+  },
+  {
+   "file": "audio/vo_41.wav",
+   "start": 306.12,
+   "end": 309.6,
+   "section": "Return to Tokyo",
+   "text": "Tell me in the comments, and join me for our next virtual journey."
+  }
+ ],
+ "shots": [
+  {
+   "section": "Opening",
+   "start": 0.0,
+   "end": 3.3,
+   "dur": 3.3,
+   "kind": "video",
+   "ref": 52,
+   "file": "Senso-ji Temple2.mp4",
+   "src_in": 0,
+   "src_out": 3.3,
+   "note": "Senso-ji at sunset"
+  },
+  {
+   "section": "Opening",
+   "start": 3.3,
+   "end": 6.6,
+   "dur": 3.3,
+   "kind": "video",
+   "ref": 25,
+   "file": "Drone_flying_over_coastal_cliffs_af6f1708.mp4",
+   "src_in": 0,
+   "src_out": 3.3,
+   "note": "cliffs and surf (Muroran)"
+  },
+  {
+   "section": "Opening",
+   "start": 6.6,
+   "end": 9.9,
+   "dur": 3.3,
+   "kind": "video",
+   "ref": 61,
+   "file": "hd_video_with_nature_sounds_ceef94c3.mp4",
+   "src_in": 0,
+   "src_out": 3.3,
+   "note": "peaceful garden: pond, stepping stones, irises, tea house"
+  },
+  {
+   "section": "Opening",
+   "start": 9.9,
+   "end": 13.2,
+   "dur": 3.3,
+   "kind": "video",
+   "ref": 50,
+   "file": "Busan, Gamcheon Culture Village2.mp4",
+   "src_in": 0,
+   "src_out": 3.3,
+   "note": "Gamcheon overview"
+  },
+  {
+   "section": "Opening",
+   "start": 13.2,
+   "end": 17.5,
+   "dur": 4.3,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 0.0,
+   "src_out": 4.3,
+   "note": "map overview to Tokyo label"
+  },
+  {
+   "section": "Opening",
+   "start": 17.5,
+   "end": 21.45,
+   "dur": 3.96,
+   "kind": "image",
+   "ref": 6,
+   "file": "Autumn Splendour at Senso-ji Temple.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "Kaminarimon in autumn"
+  },
+  {
+   "section": "Tokyo",
+   "start": 21.45,
+   "end": 26.11,
+   "dur": 4.65,
+   "kind": "video",
+   "ref": 57,
+   "file": "Senso-ji Temple.mp4",
+   "src_in": 0,
+   "src_out": 4.65,
+   "note": "Kaminarimon gate, crowds"
+  },
+  {
+   "section": "Tokyo",
+   "start": 26.11,
+   "end": 29.99,
+   "dur": 3.88,
+   "kind": "image",
+   "ref": 10,
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_43 PM-2.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "Nakamise street"
+  },
+  {
+   "section": "Tokyo",
+   "start": 29.99,
+   "end": 34.25,
+   "dur": 4.27,
+   "kind": "video",
+   "ref": 52,
+   "file": "Senso-ji Temple2.mp4",
+   "src_in": 2.5,
+   "src_out": 6.77,
+   "note": "main hall and pagoda"
+  },
+  {
+   "section": "Tokyo",
+   "start": 34.25,
+   "end": 38.13,
+   "dur": 3.88,
+   "kind": "image",
+   "ref": 9,
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_42 PM-1.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "hall and pagoda, blossom"
+  },
+  {
+   "section": "Tokyo",
+   "start": 38.13,
+   "end": 42.4,
+   "dur": 4.27,
+   "kind": "video",
+   "ref": 53,
+   "file": "Senso-ji Temple3.mp4",
+   "src_in": 0,
+   "src_out": 4.27,
+   "note": "Senso-ji at night"
+  },
+  {
+   "section": "Tokyo",
+   "start": 42.4,
+   "end": 46.28,
+   "dur": 3.88,
+   "kind": "image",
+   "ref": 12,
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_46 PM-4.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "QUOTE CARD in the pause"
+  },
+  {
+   "section": "Tokyo",
+   "start": 46.28,
+   "end": 49.38,
+   "dur": 3.1,
+   "kind": "image",
+   "ref": 11,
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_45 PM-3.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "night; skyline-leaving line"
+  },
+  {
+   "section": "Muroran",
+   "start": 49.38,
+   "end": 54.38,
+   "dur": 5.0,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 4.0,
+   "src_out": 9.0,
+   "note": "map: Tokyo -> Muroran"
+  },
+  {
+   "section": "Muroran",
+   "start": 54.38,
+   "end": 58.4,
+   "dur": 4.02,
+   "kind": "video",
+   "ref": 23,
+   "file": "Drone_filming_Cape_Chikyu_Lighth…_330aa39f.mp4",
+   "src_in": 0,
+   "src_out": 4.02,
+   "note": "drone, lighthouse and hydrangeas"
+  },
+  {
+   "section": "Muroran",
+   "start": 58.4,
+   "end": 61.42,
+   "dur": 3.02,
+   "kind": "image",
+   "ref": 31,
+   "file": "Lighthouse Above Turquoise Cliffs.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "lighthouse (3:2, crop)"
+  },
+  {
+   "section": "Muroran",
+   "start": 61.42,
+   "end": 65.44,
+   "dur": 4.02,
+   "kind": "video",
+   "ref": 24,
+   "file": "Drone_filming_Cape_Chikyu_Lighth…_fef22e9a.mp4",
+   "src_in": 0,
+   "src_out": 4.02,
+   "note": "lighthouse from the sea"
+  },
+  {
+   "section": "Muroran",
+   "start": 65.44,
+   "end": 68.45,
+   "dur": 3.02,
+   "kind": "image",
+   "ref": 40,
+   "file": "Sunlit Lighthouse Over Turquoise Cliffs.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "lighthouse, turquoise cliffs"
+  },
+  {
+   "section": "Muroran",
+   "start": 68.45,
+   "end": 72.14,
+   "dur": 3.69,
+   "kind": "video",
+   "ref": 25,
+   "file": "Drone_flying_over_coastal_cliffs_af6f1708.mp4",
+   "src_in": 2.5,
+   "src_out": 6.19,
+   "note": "cliffs and surf, ocean horizon"
+  },
+  {
+   "section": "Muroran",
+   "start": 72.14,
+   "end": 75.15,
+   "dur": 3.02,
+   "kind": "image",
+   "ref": 32,
+   "file": "Lighthouse Over Rugged Coastal Cliffs.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "lighthouse over rugged cliffs"
+  },
+  {
+   "section": "Sakata",
+   "start": 75.15,
+   "end": 79.45,
+   "dur": 4.3,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 9.85,
+   "src_out": 14.15,
+   "note": "map: Muroran -> Sakata"
+  },
+  {
+   "section": "Sakata",
+   "start": 79.45,
+   "end": 87.35,
+   "dur": 7.9,
+   "kind": "video",
+   "ref": 56,
+   "file": "Sakata — Sankyo Warehouses & Somaro.mp4",
+   "src_in": 0,
+   "src_out": 7.9,
+   "note": "Sankyo Soko warehouses, zelkova"
+  },
+  {
+   "section": "Sakata",
+   "start": 87.35,
+   "end": 94.81,
+   "dur": 7.46,
+   "kind": "image",
+   "ref": 38,
+   "file": "Sankyo Soko Warehouse Walkway.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "warehouse walkway"
+  },
+  {
+   "section": "Sakata",
+   "start": 94.81,
+   "end": 102.71,
+   "dur": 7.9,
+   "kind": "video",
+   "ref": 35,
+   "file": "Performer_dancing_in_historic_te…_687d2f77.mp4",
+   "src_in": 0,
+   "src_out": 7.9,
+   "note": "maiko dancing (Somaro line)"
+  },
+  {
+   "section": "Sakata",
+   "start": 102.71,
+   "end": 109.48,
+   "dur": 6.78,
+   "kind": "image",
+   "ref": 36,
+   "file": "Sakata_ Tradition, Art and Nature.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "Sakata collage card (canal panel is illustrative)"
+  },
+  {
+   "section": "Kanazawa",
+   "start": 109.48,
+   "end": 113.78,
+   "dur": 4.3,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 15.0,
+   "src_out": 19.3,
+   "note": "map: Sakata -> Kanazawa"
+  },
+  {
+   "section": "Kanazawa",
+   "start": 113.78,
+   "end": 121.68,
+   "dur": 7.9,
+   "kind": "video",
+   "ref": 44,
+   "file": "Kanazawa — Kenrokuen Garden1.mp4",
+   "src_in": 0,
+   "src_out": 7.9,
+   "note": "Kenrokuen in snow, stone lantern"
+  },
+  {
+   "section": "Kanazawa",
+   "start": 121.68,
+   "end": 129.46,
+   "dur": 7.77,
+   "kind": "video",
+   "ref": 26,
+   "file": "Fish_jumping_in_water_fce8f728.mp4",
+   "src_in": 0,
+   "src_out": 7.77,
+   "note": "Kotoji-style lantern, pond (fill ~125%)"
+  },
+  {
+   "section": "Kanazawa",
+   "start": 129.46,
+   "end": 136.52,
+   "dur": 7.06,
+   "kind": "image",
+   "ref": 29,
+   "file": "Kanazawa_ Gardens, Heritage and Blossoms.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "Kanazawa collage: garden, Higashi Chaya, castle (Higashi Chaya / castle line)"
+  },
+  {
+   "section": "Kanazawa",
+   "start": 136.52,
+   "end": 144.29,
+   "dur": 7.77,
+   "kind": "video",
+   "ref": 2,
+   "file": "Animate_image_into_video_0bcef2af.mp4",
+   "src_in": 0,
+   "src_out": 7.77,
+   "note": "pond and stone bridge (fill ~125%)"
+  },
+  {
+   "section": "Busan",
+   "start": 144.29,
+   "end": 149.14,
+   "dur": 4.85,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 20.15,
+   "src_out": 25.0,
+   "note": "map: Kanazawa -> Busan"
+  },
+  {
+   "section": "Busan",
+   "start": 149.14,
+   "end": 153.83,
+   "dur": 4.68,
+   "kind": "video",
+   "ref": 50,
+   "file": "Busan, Gamcheon Culture Village2.mp4",
+   "src_in": 0,
+   "src_out": 4.68,
+   "note": "Gamcheon hillside overview"
+  },
+  {
+   "section": "Busan",
+   "start": 153.83,
+   "end": 157.66,
+   "dur": 3.83,
+   "kind": "image",
+   "ref": 19,
+   "file": "Colourful Gamcheon Village Street Scene.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "street scene"
+  },
+  {
+   "section": "Busan",
+   "start": 157.66,
+   "end": 162.34,
+   "dur": 4.68,
+   "kind": "video",
+   "ref": 45,
+   "file": "Gamcheo.mp4",
+   "src_in": 0,
+   "src_out": 4.68,
+   "note": "alley murals"
+  },
+  {
+   "section": "Busan",
+   "start": 162.34,
+   "end": 166.17,
+   "dur": 3.83,
+   "kind": "image",
+   "ref": 20,
+   "file": "Colourful Gamcheon Village Vista.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "village vista"
+  },
+  {
+   "section": "Busan",
+   "start": 166.17,
+   "end": 170.43,
+   "dur": 4.26,
+   "kind": "video",
+   "ref": 54,
+   "file": "Busan, Gamcheon Culture Village3.mp4",
+   "src_in": 0,
+   "src_out": 4.26,
+   "note": "terrace, flowers, harbour"
+  },
+  {
+   "section": "Busan",
+   "start": 170.43,
+   "end": 173.84,
+   "dur": 3.41,
+   "kind": "video",
+   "ref": 51,
+   "file": "Busan, Gamcheon Culture Village.mp4",
+   "src_in": 3.5,
+   "src_out": 6.91,
+   "note": "Gamcheon (after the morph)"
+  },
+  {
+   "section": "Busan",
+   "start": 173.84,
+   "end": 178.1,
+   "dur": 4.26,
+   "kind": "image",
+   "ref": 27,
+   "file": "Gamcheon Village_ Where Colours Climb-4.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "QUOTE CARD"
+  },
+  {
+   "section": "Busan",
+   "start": 178.1,
+   "end": 182.78,
+   "dur": 4.68,
+   "kind": "video",
+   "ref": 55,
+   "file": "Busan, Gamcheon Culture Village5.mp4",
+   "src_in": 0,
+   "src_out": 4.68,
+   "note": "Gamcheon sunset over the sea"
+  },
+  {
+   "section": "Yatsushiro",
+   "start": 182.78,
+   "end": 187.03,
+   "dur": 4.25,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 28.25,
+   "src_out": 32.5,
+   "note": "map: Busan -> Yatsushiro"
+  },
+  {
+   "section": "Yatsushiro",
+   "start": 187.03,
+   "end": 189.53,
+   "dur": 2.5,
+   "kind": "video",
+   "ref": 51,
+   "file": "Busan, Gamcheon Culture Village.mp4",
+   "src_in": 0,
+   "src_out": 2.5,
+   "note": "garden, tea house, irises (before the morph)"
+  },
+  {
+   "section": "Yatsushiro",
+   "start": 189.53,
+   "end": 193.53,
+   "dur": 4.0,
+   "kind": "video",
+   "ref": 59,
+   "file": "Shohinken Garden.mp4",
+   "src_in": 0,
+   "src_out": 4.0,
+   "note": "Shohinken: pond and tea house"
+  },
+  {
+   "section": "Yatsushiro",
+   "start": 193.53,
+   "end": 199.6,
+   "dur": 6.07,
+   "kind": "image",
+   "ref": 43,
+   "file": "Tranquil Japanese Garden Tea House.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "tea house, pond, irises"
+  },
+  {
+   "section": "Yatsushiro",
+   "start": 199.6,
+   "end": 205.67,
+   "dur": 6.07,
+   "kind": "image",
+   "ref": "43:irises",
+   "file": "Tranquil Japanese Garden Tea House.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "tea house picture, close on the Higo irises (iris line)"
+  },
+  {
+   "section": "Yatsushiro",
+   "start": 205.67,
+   "end": 209.57,
+   "dur": 3.9,
+   "kind": "video",
+   "ref": 59,
+   "file": "Shohinken Garden.mp4",
+   "src_in": 4.0,
+   "src_out": 7.9,
+   "note": "Shohinken: irises in the foreground"
+  },
+  {
+   "section": "Yatsushiro",
+   "start": 209.57,
+   "end": 215.63,
+   "dur": 6.07,
+   "kind": "image",
+   "ref": "43:house",
+   "file": "Tranquil Japanese Garden Tea House.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "tea house picture, close on the tea house (silence line)"
+  },
+  {
+   "section": "Kochi",
+   "start": 215.63,
+   "end": 220.23,
+   "dur": 4.6,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 33.4,
+   "src_out": 38.0,
+   "note": "map: Yatsushiro -> Kochi"
+  },
+  {
+   "section": "Kochi",
+   "start": 220.23,
+   "end": 226.36,
+   "dur": 6.12,
+   "kind": "video",
+   "ref": 60,
+   "file": "castle2.mp4",
+   "src_in": 0,
+   "src_out": 6.12,
+   "note": "Kochi Castle: gate, stone walls, stairway"
+  },
+  {
+   "section": "Kochi",
+   "start": 226.36,
+   "end": 231.07,
+   "dur": 4.71,
+   "kind": "image",
+   "ref": 39,
+   "file": "Sunlit Japanese Castle Garden.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "white castle on stone walls"
+  },
+  {
+   "section": "Kochi",
+   "start": 231.07,
+   "end": 236.17,
+   "dur": 5.1,
+   "kind": "video",
+   "ref": 22,
+   "file": "castle.mp4",
+   "src_in": 2.8,
+   "src_out": 7.9,
+   "note": "Kochi Castle (after the collage morph)"
+  },
+  {
+   "section": "Kochi",
+   "start": 236.17,
+   "end": 240.88,
+   "dur": 4.71,
+   "kind": "image",
+   "ref": 30,
+   "file": "Kochi Castle Through the Seasons.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "four-seasons collage"
+  },
+  {
+   "section": "Osaka",
+   "start": 240.88,
+   "end": 244.98,
+   "dur": 4.1,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 38.85,
+   "src_out": 42.95,
+   "note": "map: Kochi -> Osaka"
+  },
+  {
+   "section": "Osaka",
+   "start": 244.98,
+   "end": 248.6,
+   "dur": 3.62,
+   "kind": "image",
+   "ref": 33,
+   "file": "Osaka Castle Park in Springtime.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "Osaka Castle Park by day"
+  },
+  {
+   "section": "Osaka",
+   "start": 248.6,
+   "end": 253.31,
+   "dur": 4.71,
+   "kind": "video",
+   "ref": 47,
+   "file": "Travel_documentary_video_of_Doto…_6a88f764.mp4",
+   "src_in": 0,
+   "src_out": 4.71,
+   "note": "park by day to Dotonbori at night (check the morph; else 0-1.5 + 2.5-7.9)"
+  },
+  {
+   "section": "Osaka",
+   "start": 253.31,
+   "end": 257.3,
+   "dur": 3.99,
+   "kind": "video",
+   "ref": 46,
+   "file": "Travel_documentary_video_of_Doto…_5a18b8ff.mp4",
+   "src_in": 0,
+   "src_out": 3.99,
+   "note": "Dotonbori canal, neon"
+  },
+  {
+   "section": "Osaka",
+   "start": 257.3,
+   "end": 260.56,
+   "dur": 3.26,
+   "kind": "image",
+   "ref": 13,
+   "file": "ChatGPT Image Nov 20, 2026, 10_56_18 PM-1.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "Dotonbori night"
+  },
+  {
+   "section": "Osaka",
+   "start": 260.56,
+   "end": 264.55,
+   "dur": 3.99,
+   "kind": "video",
+   "ref": 48,
+   "file": "Travel_documentary_video_of_Doto…_aaa56c56.mp4",
+   "src_in": 0,
+   "src_out": 3.99,
+   "note": "bridge and canal, crowds"
+  },
+  {
+   "section": "Osaka",
+   "start": 264.55,
+   "end": 268.54,
+   "dur": 3.99,
+   "kind": "video",
+   "ref": 49,
+   "file": "Travel_documentary_video_of_Doto…_ba066583.mp4",
+   "src_in": 0,
+   "src_out": 3.99,
+   "note": "street food, crowds"
+  },
+  {
+   "section": "Osaka",
+   "start": 268.54,
+   "end": 271.8,
+   "dur": 3.26,
+   "kind": "image",
+   "ref": 16,
+   "file": "ChatGPT Image Nov 20, 2026, 10_56_36 PM-4.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "Dotonbori collage"
+  },
+  {
+   "section": "Osaka",
+   "start": 271.8,
+   "end": 274.7,
+   "dur": 2.9,
+   "kind": "video",
+   "ref": 34,
+   "file": "People_exploring_Dotonbori_distr…_ce075ff6.mp4",
+   "src_in": 3.5,
+   "src_out": 6.4,
+   "note": "Dotonbori (after the morph)"
+  },
+  {
+   "section": "Return to Tokyo",
+   "start": 274.7,
+   "end": 279.45,
+   "dur": 4.75,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 43.85,
+   "src_out": 48.6,
+   "note": "map: Osaka -> Return to Tokyo"
+  },
+  {
+   "section": "Return to Tokyo",
+   "start": 279.45,
+   "end": 281.95,
+   "dur": 2.5,
+   "kind": "video",
+   "ref": 34,
+   "file": "People_exploring_Dotonbori_distr…_ce075ff6.mp4",
+   "src_in": 0,
+   "src_out": 2.5,
+   "note": "Tokyo Bay, Rainbow Bridge (before the morph)"
+  },
+  {
+   "section": "Return to Tokyo",
+   "start": 281.95,
+   "end": 288.75,
+   "dur": 6.8,
+   "kind": "video",
+   "ref": 58,
+   "file": "Harbour_video_nature_sounds_48034bec.mp4",
+   "src_in": 0,
+   "src_out": 6.8,
+   "note": "Tokyo Bay, Rainbow Bridge, skyline (harbour sound)"
+  },
+  {
+   "section": "Return to Tokyo",
+   "start": 288.75,
+   "end": 295.85,
+   "dur": 7.1,
+   "kind": "map",
+   "ref": "map",
+   "file": "map/cruise-map-16x9.mp4",
+   "src_in": 48.6,
+   "src_out": 55.7,
+   "note": "map pull-back: whole route, 4,906 km"
+  },
+  {
+   "section": "Return to Tokyo",
+   "start": 295.85,
+   "end": 301.09,
+   "dur": 5.23,
+   "kind": "image",
+   "ref": 42,
+   "file": "Tokyo Harbor arrival.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "Tokyo Harbor sunset, Rainbow Bridge"
+  },
+  {
+   "section": "Return to Tokyo",
+   "start": 301.09,
+   "end": 306.32,
+   "dur": 5.23,
+   "kind": "video",
+   "ref": 53,
+   "file": "Senso-ji Temple3.mp4",
+   "src_in": 0,
+   "src_out": 5.23,
+   "note": "Senso-ji at night (closing question)"
+  },
+  {
+   "section": "Return to Tokyo",
+   "start": 306.32,
+   "end": 312.6,
+   "dur": 6.28,
+   "kind": "image",
+   "ref": 9,
+   "file": "ChatGPT Image Nov 20, 2026, 09_47_42 PM-1.png",
+   "src_in": null,
+   "src_out": null,
+   "note": "end frame: hall and pagoda"
+  }
+ ],
+ "warnings": []
+}

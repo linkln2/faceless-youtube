@@ -1,0 +1,40 @@
+{
+  "_comment": "Audio-only test spec for v011 'Housewife vs Club Girls' (Short 9x16 VO). Timings copied from scripts/v011-build-vo.py and scripts/v011-synth-phonk.py; the v011 project and its exports are not touched. Used by scripts/shortkit-v011-audio-test.py.",
+  "id": "v011-club-girls-vs-housewife",
+  "duration": 24.25,
+  "fps": 30,
+  "platforms": ["yt", "tiktok", "ig", "fb"],
+  "narration": [
+    {"file": "videos/v011-club-girls-vs-housewife/audio/vo_N1.wav", "at": 0.05},
+    {"file": "videos/v011-club-girls-vs-housewife/audio/vo_N2.wav", "at": 3.8},
+    {"file": "videos/v011-club-girls-vs-housewife/audio/vo_N3.wav", "at": 7.85},
+    {"file": "videos/v011-club-girls-vs-housewife/audio/vo_N4.wav", "at": 13.68},
+    {"file": "videos/v011-club-girls-vs-housewife/audio/vo_N5.wav", "at": 20.05}
+  ],
+  "music": {
+    "style": "energetic-phonk",
+    "segments": [
+      {"start": 0.0, "end": 7.75, "at": 0.0, "use_track_drop": true, "fade_out": 0.4},
+      {"start": 20.0, "end": 24.25, "at": 20.0, "drop_s": 40.0, "fade_out": 0.2}
+    ]
+  },
+  "cuts": [0.85, 1.6, 2.3, 3.05, 3.8, 4.5, 5.1, 6.0, 6.6, 7.2, 7.75, 10.45, 12.6, 14.2, 15.8, 18.4, 20.0, 20.5, 21.0],
+  "lock": [3.8, 7.75, 20.0, 21.0],
+  "sfx": {
+    "events": {
+      "section": [0.0, 7.75, 20.0, 21.0],
+      "build": [20.0],
+      "stop": [7.35],
+      "end": [23.95],
+      "label": [0.15, 3.1, 7.0, 7.9, 12.95, 16.5, 19.05, 20.1, 21.0, 21.75]
+    },
+    "prefer": {"end": "end-hit", "section": "snap"}
+  },
+  "picture_audio": [
+    {"_comment": "housewife clips' original audio under the narration, as in v011-build-vo.py HOME_AUDIO",
+     "file": "videos/v011-club-girls-vs-housewife/Create_an_8-second_photorealistic_vertical_6f6e2166.mp4",
+     "start": 7.75, "end": 14.05, "source_in": 0.1, "gain_db": -13.0},
+    {"file": "videos/v011-club-girls-vs-housewife/Woman_dancing_in_living_room_340d1bc5.mp4",
+     "start": 14.05, "end": 20.0, "source_in": 0.1, "gain_db": -13.0}
+  ]
+}

@@ -1,0 +1,13 @@
+Most developers start with the wrong question.
+
+Not "what can I build with AI?"
+
+Ask what people already pay to fix.
+
+Watch how they work. Find the step where everything waits.
+
+Then build the smallest thing that removes it.
+
+AI isn't your business idea.
+
+It's how you execute it.

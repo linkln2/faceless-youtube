@@ -1,0 +1,186 @@
+[
+ {
+  "scene": 1,
+  "start": 0.0,
+  "end": 2.683,
+  "duration": 2.68,
+  "narration": "3 cursed gifts you should never give in Japan.",
+  "visual": "Girl in apron holding a black gift box (red arrow), kitchen"
+ },
+ {
+  "scene": 2,
+  "start": 2.683,
+  "end": 3.25,
+  "duration": 0.57,
+  "narration": "First,",
+  "visual": "Girl in glasses, grey cardigan, posing in bright room"
+ },
+ {
+  "scene": 3,
+  "start": 3.25,
+  "end": 5.167,
+  "duration": 1.92,
+  "narration": "knives or sharp scissors.",
+  "visual": "Selfie close-up, girl holding a big kitchen knife"
+ },
+ {
+  "scene": 4,
+  "start": 5.167,
+  "end": 8.317,
+  "duration": 3.15,
+  "narration": "While a high-quality chef's knife seems like a premium gift,",
+  "visual": "Gloved hand slicing tuna with a chef's knife"
+ },
+ {
+  "scene": 5,
+  "start": 8.317,
+  "end": 9.6,
+  "duration": 1.28,
+  "narration": "in Japanese culture,",
+  "visual": "Fushimi Inari torii-gate tunnel"
+ },
+ {
+  "scene": 6,
+  "start": 9.6,
+  "end": 11.983,
+  "duration": 2.38,
+  "narration": "sharp objects symbolize cutting off a relationship",
+  "visual": "Hand wiping a knife blade with a white cloth (red arrow)"
+ },
+ {
+  "scene": 7,
+  "start": 11.983,
+  "end": 13.767,
+  "duration": 1.78,
+  "narration": "or severing your bond with that person.",
+  "visual": "Girl hiding her face behind long hair, holding hair"
+ },
+ {
+  "scene": 8,
+  "start": 13.767,
+  "end": 14.317,
+  "duration": 0.55,
+  "narration": "Second,",
+  "visual": "Girl in white knit sweater, hand on head, smiling selfie"
+ },
+ {
+  "scene": 9,
+  "start": 14.317,
+  "end": 15.7,
+  "duration": 1.38,
+  "narration": "a white handkerchief.",
+  "visual": "Girl holding a printed handkerchief"
+ },
+ {
+  "scene": 10,
+  "start": 15.7,
+  "end": 18.35,
+  "duration": 2.65,
+  "narration": "While it seems like a harmless practical gift, a…",
+  "visual": "Hands folding white towels/handkerchief (red arrow)"
+ },
+ {
+  "scene": 11,
+  "start": 18.35,
+  "end": 19.817,
+  "duration": 1.47,
+  "narration": "…white cloth in Japan",
+  "visual": "Girl unfolding a white cloth"
+ },
+ {
+  "scene": 12,
+  "start": 19.817,
+  "end": 22.466,
+  "duration": 2.65,
+  "narration": "is traditionally used to cover the face of a deceased person.",
+  "visual": "Hands holding a white handkerchief, plant background (red arrow)"
+ },
+ {
+  "scene": 13,
+  "start": 22.466,
+  "end": 27.933,
+  "duration": 5.47,
+  "narration": "Gifting one heavily implies a permanent farewell or that you are cutting ties with them forever.",
+  "visual": "Stack of white handkerchiefs with green tag, dark background (red arrows)"
+ },
+ {
+  "scene": 14,
+  "start": 27.933,
+  "end": 28.717,
+  "duration": 0.78,
+  "narration": "And lastly,",
+  "visual": "Blonde girl, navy top, hand under chin"
+ },
+ {
+  "scene": 15,
+  "start": 28.717,
+  "end": 30.667,
+  "duration": 1.95,
+  "narration": "giving a clock or wristwatch.",
+  "visual": "Hand holding a steel wristwatch"
+ },
+ {
+  "scene": 16,
+  "start": 30.667,
+  "end": 33.317,
+  "duration": 2.65,
+  "narration": "While a luxury watch seems perfect in the West,",
+  "visual": "Watch on a wrist, close-up"
+ },
+ {
+  "scene": 17,
+  "start": 33.317,
+  "end": 34.15,
+  "duration": 0.83,
+  "narration": "in Japan,",
+  "visual": "Girl at a table, hands under chin, big smile"
+ },
+ {
+  "scene": 18,
+  "start": 34.15,
+  "end": 36.167,
+  "duration": 2.02,
+  "narration": "gifting a timekeeper to an elder or boss",
+  "visual": "Girl in track jacket pointing at her watch (red arrow)"
+ },
+ {
+  "scene": 19,
+  "start": 36.167,
+  "end": 38.583,
+  "duration": 2.42,
+  "narration": "heavily implies that their time is running out",
+  "visual": "Hand holding a white square wall clock"
+ },
+ {
+  "scene": 20,
+  "start": 38.583,
+  "end": 40.05,
+  "duration": 1.47,
+  "narration": "and you are counting down their lifespan.",
+  "visual": "Girl hanging a clock on the wall"
+ },
+ {
+  "scene": 21,
+  "start": 40.05,
+  "end": 42.167,
+  "duration": 2.12,
+  "narration": "You must follow these strict cultural rules",
+  "visual": "Girl in glasses and black ripped top posing"
+ },
+ {
+  "scene": 22,
+  "start": 42.167,
+  "end": 43.433,
+  "duration": 1.27,
+  "narration": "to avoid offending anyone,",
+  "visual": "Same girl, close, dancing"
+ },
+ {
+  "scene": 23,
+  "start": 43.433,
+  "end": 44.344,
+  "duration": 0.91,
+  "narration": "and these are… (loops back to the start)",
+  "visual": "Girl in apron holding the black gift box (same as scene 1, loop)"
+ }
+]

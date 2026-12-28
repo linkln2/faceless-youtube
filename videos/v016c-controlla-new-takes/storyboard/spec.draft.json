@@ -1,0 +1,148 @@
+{
+  "id": "v016b-storyboard-draft",
+  "title": "v016b-storyboard-draft",
+  "fps": 30,
+  "platforms": [
+    "yt",
+    "tiktok",
+    "ig"
+  ],
+  "sources": {
+    "dance1": {
+      "file": "dance1.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "framings": {
+        "wide": "fill"
+      }
+    },
+    "doc": {
+      "file": "Woman_dances_in_doctor_dress_shoes-change.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "framings": {
+        "wide": "fill"
+      }
+    },
+    "take_s02": {
+      "file": null,
+      "expected_duration": 8.0,
+      "optional": true,
+      "notes": "Flow take for: Di way you does control bumpa, uh (sing 1.0 s -> 2.78 s)"
+    },
+    "take_s04": {
+      "file": null,
+      "expected_duration": 8.0,
+      "optional": true,
+      "notes": "Flow take for: Féséy brap on di anaconda (sing 1.0 s -> 2.65 s)"
+    },
+    "take_s06": {
+      "file": null,
+      "expected_duration": 8.0,
+      "optional": true,
+      "notes": "Flow take for: I want to see you control bumpa, uh (sing 1.0 s -> 3.13 s)"
+    },
+    "take_s08": {
+      "file": null,
+      "expected_duration": 8.0,
+      "optional": true,
+      "notes": "Flow take for: Féséy brap, uh, féséy brap now (sing 1.0 s -> 2.80 s)"
+    }
+  },
+  "structure": {
+    "beats_per_bar": 4,
+    "sections": [
+      {
+        "name": "s01",
+        "seconds": 1.955,
+        "shots": {
+          "source": "dance1",
+          "source_in": 0.5,
+          "framing": "wide"
+        }
+      },
+      {
+        "name": "s02",
+        "seconds": 1.94,
+        "shots": {
+          "source": "take_s02",
+          "source_in": 0.945,
+          "framing": "fill"
+        }
+      },
+      {
+        "name": "s03",
+        "seconds": 1.905,
+        "shots": {
+          "source": "doc",
+          "source_in": 1.4,
+          "framing": "wide"
+        }
+      },
+      {
+        "name": "s04",
+        "seconds": 1.85,
+        "shots": {
+          "source": "take_s04",
+          "source_in": 0.92,
+          "framing": "fill"
+        }
+      },
+      {
+        "name": "s05",
+        "seconds": 1.45,
+        "shots": {
+          "source": "dance1",
+          "source_in": 2.3,
+          "framing": "wide"
+        }
+      },
+      {
+        "name": "s06",
+        "seconds": 2.3,
+        "shots": {
+          "source": "take_s06",
+          "source_in": 0.94,
+          "framing": "fill"
+        }
+      },
+      {
+        "name": "s07",
+        "seconds": 1.875,
+        "shots": {
+          "source": "doc",
+          "source_in": 3.2,
+          "framing": "wide"
+        }
+      },
+      {
+        "name": "s08",
+        "seconds": 1.915,
+        "shots": {
+          "source": "take_s08",
+          "source_in": 0.895,
+          "framing": "fill"
+        }
+      }
+    ]
+  },
+  "narration": [],
+  "subtitles": false,
+  "sfx": {
+    "on_cuts": false,
+    "section_whoosh": false
+  },
+  "music": {
+    "style": "upbeat-dance",
+    "nominal_bpm": 128,
+    "file": "videos/v016b-controlla-align-test/Controlla - Tera Kòrá.mp3",
+    "allow_unlisted": true,
+    "downbeat": 2.12,
+    "restart_after_silence": true,
+    "gain_db": 0.0
+  }
+}

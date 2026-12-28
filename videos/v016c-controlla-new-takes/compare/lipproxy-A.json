@@ -1,0 +1,54 @@
+{
+ "video": "videos/v016c-controlla-new-takes/compare/A-segment-song15-30.mp4",
+ "experimental": "mouth-aperture vs vocal-level proxy, not a lip-sync accuracy",
+ "shots": {
+  "diway": {
+   "span_video_s": [
+    14.88,
+    16.63
+   ],
+   "frames": 53,
+   "frames_with_face": 52,
+   "best_lag_ms": -40,
+   "corr_at_best_lag": 0.297,
+   "corr_at_zero_lag": 0.243,
+   "aperture_mean": 0.117,
+   "aperture_p5_p95": [
+    0.014,
+    0.218
+   ]
+  },
+  "fesey": {
+   "span_video_s": [
+    18.74,
+    20.42
+   ],
+   "frames": 51,
+   "frames_with_face": 26,
+   "best_lag_ms": -300,
+   "corr_at_best_lag": 0.421,
+   "corr_at_zero_lag": 0.145,
+   "aperture_mean": 0.117,
+   "aperture_p5_p95": [
+    0.111,
+    0.123
+   ]
+  },
+  "brap": {
+   "span_video_s": [
+    26.22,
+    28.14
+   ],
+   "frames": 56,
+   "frames_with_face": 41,
+   "best_lag_ms": -80,
+   "corr_at_best_lag": 0.06,
+   "corr_at_zero_lag": -0.092,
+   "aperture_mean": 0.128,
+   "aperture_p5_p95": [
+    0.112,
+    0.152
+   ]
+  }
+ }
+}

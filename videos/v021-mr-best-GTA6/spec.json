@@ -1,0 +1,606 @@
+{
+ "id": "v021-mr-best-gta6",
+ "title": "Mr Best Robbed Me in GTA 6... Then the Cops Arrived!",
+ "fps": 30,
+ "platforms": [
+  "yt"
+ ],
+ "sources": {
+  "rob": {
+   "file": "A_robbery_scene_7776fdb3.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     175,
+     640,
+     290
+    ],
+    "push": [
+     150,
+     640,
+     330,
+     162
+    ]
+   }
+  },
+  "wallet": {
+   "file": "Man_trading_wallet.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill",
+    "push": [
+     150,
+     640,
+     330,
+     160
+    ]
+   }
+  },
+  "police": {
+   "file": "Police_officers_approaching.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill",
+    "push": [
+     150,
+     640,
+     340,
+     158
+    ]
+   }
+  },
+  "bench1": {
+   "file": "scene-1.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill",
+    "push": [
+     150,
+     640,
+     400,
+     160
+    ]
+   }
+  },
+  "bench2": {
+   "file": "Man_reading_book_on_bench_f4a1ca7a.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "walk": {
+   "file": "Character_walking_in_park_.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "choc": {
+   "file": "Chocolate Offer in Vice City.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "push": [
+     115,
+     836,
+     470,
+     124
+    ],
+    "close": [
+     175,
+     700,
+     260,
+     185
+    ]
+   }
+  },
+  "chase": {
+   "file": "Vice City Police Chase.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "push": [
+     115,
+     836,
+     470,
+     125
+    ]
+   }
+  },
+  "arrest": {
+   "file": "Vice City Arrest on a Tropical Street.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "push": [
+     115,
+     836,
+     440,
+     125
+    ]
+   }
+  },
+  "jail": {
+   "file": "Robbery Leads to Jail.png",
+   "still": true,
+   "size": [
+    1672,
+    941
+   ],
+   "framings": {
+    "close": [
+     205,
+     488,
+     300,
+     218
+    ],
+    "pull": [
+     140,
+     836,
+     470,
+     115
+    ]
+   }
+  }
+ },
+ "music": null,
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "01-hook-line",
+    "seconds": 2.2,
+    "shots": {
+     "source": "rob",
+     "framing": "close",
+     "source_in": 0.0
+    }
+   },
+   {
+    "name": "02-hook-flash",
+    "seconds": 5.0,
+    "shots": {
+     "source": "police",
+     "framing": "push",
+     "source_in": 2.9
+    }
+   },
+   {
+    "name": "03-bench-a",
+    "seconds": 7.9,
+    "shots": {
+     "source": "bench2",
+     "framing": "wide",
+     "source_in": 0.0
+    }
+   },
+   {
+    "name": "04-bench-b",
+    "seconds": 5.4,
+    "shots": {
+     "source": "bench1",
+     "framing": "wide",
+     "source_in": 0.0
+    }
+   },
+   {
+    "name": "05-approach",
+    "seconds": 4.9,
+    "shots": {
+     "source": "walk",
+     "framing": "wide",
+     "source_in": 3.0
+    }
+   },
+   {
+    "name": "06-robbery",
+    "seconds": 5.7,
+    "cuts_at_s": [
+     2.6
+    ],
+    "shots": {
+     "source": "rob",
+     "framings": [
+      "wide",
+      "push"
+     ],
+     "source_in": 2.2
+    }
+   },
+   {
+    "name": "07-wallet-a",
+    "seconds": 3.8,
+    "shots": {
+     "source": "wallet",
+     "framing": "wide",
+     "source_in": 0.0
+    }
+   },
+   {
+    "name": "08-wallet-b",
+    "seconds": 4.1,
+    "shots": {
+     "source": "wallet",
+     "framing": "push",
+     "source_in": 3.8
+    }
+   },
+   {
+    "name": "09-choc",
+    "seconds": 3.6,
+    "shots": {
+     "source": "choc",
+     "framing": "push"
+    }
+   },
+   {
+    "name": "10-sirens",
+    "seconds": 4.0,
+    "shots": {
+     "source": "choc",
+     "framing": "close"
+    }
+   },
+   {
+    "name": "11-police",
+    "seconds": 2.9,
+    "shots": {
+     "source": "police",
+     "framing": "wide",
+     "source_in": 0.0
+    }
+   },
+   {
+    "name": "12-escape",
+    "seconds": 7.1,
+    "shots": {
+     "source": "chase",
+     "framing": "push"
+    }
+   },
+   {
+    "name": "13-arrest",
+    "seconds": 4.0,
+    "shots": {
+     "source": "arrest",
+     "framing": "push"
+    }
+   },
+   {
+    "name": "14-jail",
+    "seconds": 6.3,
+    "shots": {
+     "source": "jail",
+     "framing": "close"
+    }
+   },
+   {
+    "name": "15-lesson",
+    "seconds": 7.6,
+    "shots": {
+     "source": "jail",
+     "framing": "pull"
+    }
+   },
+   {
+    "name": "16-outro",
+    "seconds": 2.5,
+    "shots": {
+     "source": "bench1",
+     "framing": "push",
+     "source_in": 5.4
+    }
+   }
+  ]
+ },
+ "labels": {
+  "01-hook-line": [
+   {
+    "text": "A FICTIONAL GTA-INSPIRED AI PARODY",
+    "fill": "#ffffff",
+    "stroke": "#000000",
+    "y": 90,
+    "size": 44,
+    "stroke_width": 7,
+    "seconds": 2.2
+   },
+   {
+    "text": "\"GIVE ME ALL YOU GOT!\"",
+    "fill": "#ffffff",
+    "stroke": "#000000",
+    "y": 960,
+    "size": 64,
+    "seconds": 1.8
+   }
+  ],
+  "03-bench-a": [
+   {
+    "text": "JUST ANOTHER DAY IN VICE CITY...",
+    "fill": "#ff5fb4",
+    "stroke": "#14000a",
+    "y": 150,
+    "size": 74,
+    "seconds": 2.6
+   }
+  ],
+  "06-robbery": [
+   {
+    "text": "NEW MISSION: SURVIVE THE ROBBERY",
+    "fill": "#ffd23f",
+    "stroke": "#000000",
+    "y": 150,
+    "size": 74,
+    "seconds": 2.6
+   }
+  ],
+  "08-wallet-b": [
+   {
+    "text": "WALLET STOLEN!",
+    "fill": "#ff3b3b",
+    "stroke": "#000000",
+    "y": 150,
+    "size": 92,
+    "seconds": 2.2
+   }
+  ],
+  "10-sirens": [
+   {
+    "text": "POLICE DISPATCHED",
+    "fill": "#4fa8ff",
+    "stroke": "#000000",
+    "y": 150,
+    "size": 84,
+    "seconds": 2.6
+   }
+  ],
+  "12-escape": [
+   {
+    "text": "SUSPECT ATTEMPTING ESCAPE",
+    "fill": "#ffd23f",
+    "stroke": "#000000",
+    "y": 150,
+    "size": 74,
+    "seconds": 2.6
+   }
+  ],
+  "13-arrest": [
+   {
+    "text": "SUSPECT APPREHENDED",
+    "fill": "#7dff6b",
+    "stroke": "#000000",
+    "y": 150,
+    "size": 80,
+    "seconds": 2.6
+   }
+  ],
+  "14-jail": [
+   {
+    "text": "MISSION PASSED!",
+    "fill": "#ffd23f",
+    "stroke": "#000000",
+    "y": 150,
+    "size": 120,
+    "stroke_width": 12,
+    "seconds": 2.8
+   }
+  ],
+  "16-outro": [
+   {
+    "text": "FICTIONAL AI PARODY - NOT A REAL EVENT",
+    "fill": "#ffffff",
+    "stroke": "#000000",
+    "y": 90,
+    "size": 40,
+    "stroke_width": 6,
+    "seconds": 2.5
+   }
+  ]
+ },
+ "effects": {
+  "transitions": [
+   {
+    "section": "03-bench-a",
+    "effect": "dip",
+    "color": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "frames": 8
+   },
+   {
+    "section": "14-jail",
+    "effect": "dip",
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "frames": 12
+   },
+   {
+    "section": "16-outro",
+    "effect": "cross_dissolve",
+    "frames": 12
+   }
+  ]
+ },
+ "narration": {
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lines": [
+   {
+    "text": "Yep. That's me, getting robbed in Vice City.",
+    "section": "02-hook-flash",
+    "offset": 0.15
+   },
+   {
+    "text": "By Mr Best."
+   },
+   {
+    "text": "Let me rewind.",
+    "section": "03-bench-a",
+    "offset": 0.1
+   },
+   {
+    "text": "I thought I was having a normal day."
+   },
+   {
+    "text": "Just me, a park bench and a good book."
+   },
+   {
+    "text": "Sun's out, birds are singing, and nobody's trying to sell me a timeshare.",
+    "section": "04-bench-b",
+    "offset": 0.1
+   },
+   {
+    "text": "But apparently, even reading isn't safe in this city.",
+    "section": "05-approach",
+    "offset": 0.1
+   },
+   {
+    "text": "Because out of nowhere..."
+   },
+   {
+    "text": "Mr Best showed up. And he wasn't here to give away a million dollars.",
+    "section": "06-robbery",
+    "offset": 0.15
+   },
+   {
+    "text": "He wanted MY money!",
+    "spoken": "He wanted my money!",
+    "section": "07-wallet-a",
+    "offset": 0.1
+   },
+   {
+    "text": "I couldn't believe it. This guy was robbing me... while eating chocolate!"
+   },
+   {
+    "text": "So I handed over my wallet."
+   },
+   {
+    "text": "And honestly, I thought that was the end of it.",
+    "section": "09-choc",
+    "offset": 0.3
+   },
+   {
+    "text": "But then, I heard something in the distance.",
+    "section": "10-sirens",
+    "offset": 0.1
+   },
+   {
+    "text": "Police sirens."
+   },
+   {
+    "text": "Two officers were running straight toward us.",
+    "section": "11-police",
+    "offset": 0.05
+   },
+   {
+    "text": "Mr Best suddenly realized he had a serious problem.",
+    "section": "12-escape",
+    "offset": 0.1
+   },
+   {
+    "text": "He tried to get away. But the officers weren't having it."
+   },
+   {
+    "text": "A few moments later, he was in handcuffs.",
+    "section": "13-arrest",
+    "offset": 0.3
+   },
+   {
+    "text": "And his next stop? Vice City jail.",
+    "section": "14-jail",
+    "offset": 1.0
+   },
+   {
+    "text": "Man... this wasn't worth it.",
+    "voice": "am_onyx",
+    "section": "14-jail",
+    "offset": 4.1
+   },
+   {
+    "text": "I guess taking someone's wallet wasn't such a great idea after all.",
+    "section": "15-lesson",
+    "offset": 0.3
+   },
+   {
+    "text": "Remember: robbery can take you to jail."
+   },
+   {
+    "text": "Anyway... back to my book.",
+    "section": "16-outro",
+    "offset": 0.4
+   }
+  ]
+ },
+ "subtitles": true,
+ "sfx": {
+  "enabled": false
+ },
+ "style": {
+  "frame": {
+   "width": 1920,
+   "height": 1080
+  },
+  "subtitles": {
+   "size": 56,
+   "max_chars_per_line": 48,
+   "max_lines": 2,
+   "margin": 0.07,
+   "y": 960,
+   "outline": 5
+  },
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -1.5
+  },
+  "narration": {
+   "gain_db": 4.0
+  },
+  "qc": {
+   "safe_bottom": 0.05,
+   "safe_top": 0.04
+  },
+  "export": {
+   "preset": "YouTube 1080p Full HD",
+   "loudness_lufs": -14.0
+  },
+  "labels": {
+   "x": 960
+  }
+ },
+ "_notes": "Native clip audio (dialogue/ambience) and SFX are added after the skeleton build with single FilmCraft commands (spec cannot place source audio). No music: none licensed/suitable in shared/music."
+}

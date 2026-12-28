@@ -1,0 +1,193 @@
+{
+ "window": [
+  15.0,
+  30.2
+ ],
+ "song_offset": 2.12,
+ "shots": [
+  {
+   "id": "s01",
+   "type": "dance",
+   "song": [
+    15.0,
+    16.955
+   ],
+   "video": [
+    12.88,
+    14.835
+   ],
+   "duration": 1.955,
+   "reason": "6.3 syllables/s (> 5.5): faster than Veo sings a line",
+   "lyric": "I wonder if you have controlla, uh",
+   "expression": "n/a",
+   "head_move": "n/a",
+   "gesture": "spin and hair flip",
+   "camera": "full body, wide"
+  },
+  {
+   "id": "s02",
+   "type": "singing",
+   "song": [
+    16.955,
+    18.895
+   ],
+   "video": [
+    14.835,
+    16.775
+   ],
+   "duration": 1.94,
+   "reason": "",
+   "lyric": "Di way you does control bumpa, uh",
+   "line_index": 8,
+   "syllables": 9,
+   "phrase": [
+    17.01,
+    18.79
+   ],
+   "syllables_per_s": 5.06,
+   "expression": "playful, teasing",
+   "head_move": "small rhythmic head nod on each stressed syllable",
+   "gesture": "hands on hips, hip bounce on 'bumpa'",
+   "camera": "medium close-up, slight push-in",
+   "flow_prompt": "A young Caribbean woman in her 20s with long dark wavy hair, warm brown skin and a bright confident smile. She wears the same outfit in every take: a fitted red satin top and high-waisted black trousers, gold hoop earrings. Vertical 9:16 video, medium close-up, slight push-in, bright dancehall-style studio with warm coloured lights. She sings exactly ONE lyric phrase, a cappella, in her own natural voice, no background music: \"Di way you does control bumpa, uh\". Until 1.0 s she is silent and moving gently to a beat she hears (mouth closed). She starts singing at exactly 1.0 s and the last syllable ends at 2.78 s; the phrase lasts 1.78 s with 9 syllables, a steady pace of 5.1 syllables per second (do not stretch or slow the words). Word onsets (seconds from the clip start): \"Di\" at 1.00 s, \"way\" at 1.19 s, \"you\" at 1.37 s, \"does\" at 1.61 s, \"control\" at 1.81 s, \"bumpa\" at 2.15 s, \"uh\" at 2.56 s. After 2.78 s she closes her mouth, holds a smile and keeps the groove until 8 s. Mouth shapes must clearly follow each syllable. Expression: playful, teasing. Head: small rhythmic head nod on each stressed syllable. Gesture: hands on hips, hip bounce on 'bumpa'. Same face, hair and outfit throughout. No on-screen text, no subtitles, no captions, no watermark."
+  },
+  {
+   "id": "s03",
+   "type": "dance",
+   "song": [
+    18.895,
+    20.8
+   ],
+   "video": [
+    16.775,
+    18.68
+   ],
+   "duration": 1.905,
+   "reason": "5.8 syllables/s (> 5.5): faster than Veo sings a line",
+   "lyric": "Whine down, come down anlé sa, uh",
+   "expression": "n/a",
+   "head_move": "n/a",
+   "gesture": "slow wine, hands on thighs",
+   "camera": "full body, wide"
+  },
+  {
+   "id": "s04",
+   "type": "singing",
+   "song": [
+    20.8,
+    22.65
+   ],
+   "video": [
+    18.68,
+    20.53
+   ],
+   "duration": 1.85,
+   "reason": "",
+   "lyric": "Féséy brap on di anaconda",
+   "line_index": 10,
+   "syllables": 9,
+   "phrase": [
+    20.88,
+    22.53
+   ],
+   "syllables_per_s": 5.45,
+   "expression": "playful smirk, one eyebrow raised",
+   "head_move": "head tilts side to side on the beat",
+   "gesture": "both hands rolling at hip height to the beat",
+   "camera": "close-up on the face, locked off",
+   "flow_prompt": "A young Caribbean woman in her 20s with long dark wavy hair, warm brown skin and a bright confident smile. She wears the same outfit in every take: a fitted red satin top and high-waisted black trousers, gold hoop earrings. Vertical 9:16 video, close-up on the face, locked off, bright dancehall-style studio with warm coloured lights. She sings exactly ONE lyric phrase, a cappella, in her own natural voice, no background music: \"Féséy brap on di anaconda\". Until 1.0 s she is silent and moving gently to a beat she hears (mouth closed). She starts singing at exactly 1.0 s and the last syllable ends at 2.65 s; the phrase lasts 1.65 s with 9 syllables, a steady pace of 5.5 syllables per second (do not stretch or slow the words). Word onsets (seconds from the clip start): \"Féséy\" at 1.00 s, \"brap\" at 1.28 s, \"on\" at 1.73 s, \"di\" at 1.84 s, \"anaconda\" at 1.97 s. After 2.65 s she closes her mouth, holds a smile and keeps the groove until 8 s. Mouth shapes must clearly follow each syllable. Expression: playful smirk, one eyebrow raised. Head: head tilts side to side on the beat. Gesture: both hands rolling at hip height to the beat. Same face, hair and outfit throughout. No on-screen text, no subtitles, no captions, no watermark."
+  },
+  {
+   "id": "s05",
+   "type": "dance",
+   "song": [
+    22.65,
+    24.1
+   ],
+   "video": [
+    20.53,
+    21.98
+   ],
+   "duration": 1.45,
+   "reason": "10.2 syllables/s (> 5.5): faster than Veo sings a line",
+   "lyric": "Coulda, coulda carnival di club or a bar, uh",
+   "expression": "n/a",
+   "head_move": "n/a",
+   "gesture": "spin and hair flip",
+   "camera": "full body, wide"
+  },
+  {
+   "id": "s06",
+   "type": "singing",
+   "song": [
+    24.1,
+    26.4
+   ],
+   "video": [
+    21.98,
+    24.28
+   ],
+   "duration": 2.3,
+   "reason": "",
+   "lyric": "I want to see you control bumpa, uh",
+   "line_index": 12,
+   "syllables": 10,
+   "phrase": [
+    24.16,
+    26.29
+   ],
+   "syllables_per_s": 4.69,
+   "expression": "playful, teasing",
+   "head_move": "one head turn over the shoulder then back to camera",
+   "gesture": "hands on hips, hip bounce on 'bumpa'",
+   "camera": "medium shot, slight handheld sway",
+   "flow_prompt": "A young Caribbean woman in her 20s with long dark wavy hair, warm brown skin and a bright confident smile. She wears the same outfit in every take: a fitted red satin top and high-waisted black trousers, gold hoop earrings. Vertical 9:16 video, medium shot, slight handheld sway, bright dancehall-style studio with warm coloured lights. She sings exactly ONE lyric phrase, a cappella, in her own natural voice, no background music: \"I want to see you control bumpa, uh\". Until 1.0 s she is silent and moving gently to a beat she hears (mouth closed). She starts singing at exactly 1.0 s and the last syllable ends at 3.13 s; the phrase lasts 2.13 s with 10 syllables, a steady pace of 4.7 syllables per second (do not stretch or slow the words). Word onsets (seconds from the clip start): \"I\" at 1.00 s, \"want\" at 1.10 s, \"to\" at 1.52 s, \"see\" at 1.75 s, \"you\" at 1.99 s, \"control\" at 2.15 s, \"bumpa\" at 2.52 s, \"uh\" at 2.89 s. After 3.13 s she closes her mouth, holds a smile and keeps the groove until 8 s. Mouth shapes must clearly follow each syllable. Expression: playful, teasing. Head: one head turn over the shoulder then back to camera. Gesture: hands on hips, hip bounce on 'bumpa'. Same face, hair and outfit throughout. No on-screen text, no subtitles, no captions, no watermark."
+  },
+  {
+   "id": "s07",
+   "type": "dance",
+   "song": [
+    26.4,
+    28.275
+   ],
+   "video": [
+    24.28,
+    26.155
+   ],
+   "duration": 1.875,
+   "reason": "6.0 syllables/s (> 5.5): faster than Veo sings a line",
+   "lyric": "Whine down, come down anlé sa, uh",
+   "expression": "n/a",
+   "head_move": "n/a",
+   "gesture": "slow wine, hands on thighs",
+   "camera": "full body, wide"
+  },
+  {
+   "id": "s08",
+   "type": "singing",
+   "song": [
+    28.275,
+    30.19
+   ],
+   "video": [
+    26.155,
+    28.07
+   ],
+   "duration": 1.915,
+   "reason": "",
+   "lyric": "Féséy brap, uh, féséy brap now",
+   "line_index": 14,
+   "syllables": 8,
+   "phrase": [
+    28.38,
+    30.18
+   ],
+   "syllables_per_s": 4.44,
+   "expression": "joyful, wide smile between words",
+   "head_move": "chin lifts on the long vowel, then drops on the beat",
+   "gesture": "one hand sweeps from chest outward",
+   "camera": "waist-up, slow push-in",
+   "flow_prompt": "A young Caribbean woman in her 20s with long dark wavy hair, warm brown skin and a bright confident smile. She wears the same outfit in every take: a fitted red satin top and high-waisted black trousers, gold hoop earrings. Vertical 9:16 video, waist-up, slow push-in, bright dancehall-style studio with warm coloured lights. She sings exactly ONE lyric phrase, a cappella, in her own natural voice, no background music: \"Féséy brap, uh, féséy brap now\". Until 1.0 s she is silent and moving gently to a beat she hears (mouth closed). She starts singing at exactly 1.0 s and the last syllable ends at 2.80 s; the phrase lasts 1.80 s with 8 syllables, a steady pace of 4.4 syllables per second (do not stretch or slow the words). Word onsets (seconds from the clip start): \"Féséy\" at 1.00 s, \"brap\" at 1.26 s, \"uh\" at 1.48 s, \"féséy\" at 1.94 s, \"brap\" at 2.19 s, \"now\" at 2.41 s. After 2.80 s she closes her mouth, holds a smile and keeps the groove until 8 s. Mouth shapes must clearly follow each syllable. Expression: joyful, wide smile between words. Head: chin lifts on the long vowel, then drops on the beat. Gesture: one hand sweeps from chest outward. Same face, hair and outfit throughout. No on-screen text, no subtitles, no captions, no watermark."
+  }
+ ]
+}

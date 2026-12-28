@@ -1,0 +1,644 @@
+{
+ "version": 1,
+ "song": "Controlla - Tera Kòrá.mp3",
+ "section": [
+  0.0,
+  34.0
+ ],
+ "note": "Edit start/end and set source to 'manual' (or locked: true). Re-runs keep those entries.",
+ "lines": [
+  {
+   "index": 0,
+   "text": "Madrass",
+   "start": 5.37,
+   "end": 6.37,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Madrass",
+     "start": 5.37,
+     "end": 6.37,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Freezy deh",
+   "start": 6.76,
+   "end": 7.53,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Freezy",
+     "start": 6.76,
+     "end": 7.176,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "deh",
+     "start": 7.176,
+     "end": 7.53,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Ladies",
+   "start": 8.66,
+   "end": 9.37,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Ladies",
+     "start": 8.66,
+     "end": 9.37,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Yuh ready?",
+   "start": 10.47,
+   "end": 11.04,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Yuh",
+     "start": 10.47,
+     "end": 10.626,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "ready?",
+     "start": 10.626,
+     "end": 11.04,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Bad songs",
+   "start": 12.42,
+   "end": 13.03,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Bad",
+     "start": 12.42,
+     "end": 12.676,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "songs",
+     "start": 12.676,
+     "end": 13.03,
+     "source": "whisper",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Turn around gyal",
+   "start": 13.14,
+   "end": 14.156,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Turn",
+     "start": 13.14,
+     "end": 13.386,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "around",
+     "start": 13.386,
+     "end": 13.836,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "gyal",
+     "start": 13.836,
+     "end": 14.156,
+     "source": "whisper",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Turn around",
+   "start": 14.156,
+   "end": 15.02,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Turn",
+     "start": 14.156,
+     "end": 14.456,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "around",
+     "start": 14.456,
+     "end": 15.02,
+     "source": "whisper",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "I wonder if you have controlla, uh",
+   "start": 15.15,
+   "end": 16.9,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "I",
+     "start": 15.15,
+     "end": 15.296,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "wonder",
+     "start": 15.296,
+     "end": 15.516,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "if",
+     "start": 15.516,
+     "end": 15.626,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "you",
+     "start": 15.626,
+     "end": 15.736,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "have",
+     "start": 15.736,
+     "end": 16.176,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "controlla,",
+     "start": 16.176,
+     "end": 16.726,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "uh",
+     "start": 16.726,
+     "end": 16.9,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Di way you does control bumpa, uh",
+   "start": 17.01,
+   "end": 18.79,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Di",
+     "start": 17.01,
+     "end": 17.196,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "way",
+     "start": 17.196,
+     "end": 17.376,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "you",
+     "start": 17.376,
+     "end": 17.616,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "does",
+     "start": 17.616,
+     "end": 17.816,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "control",
+     "start": 17.816,
+     "end": 18.156,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "bumpa,",
+     "start": 18.156,
+     "end": 18.566,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "uh",
+     "start": 18.566,
+     "end": 18.79,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Whine down, come down anlé sa, uh",
+   "start": 18.99,
+   "end": 20.016,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Whine",
+     "start": 18.99,
+     "end": 19.185,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "down,",
+     "start": 19.185,
+     "end": 19.266,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "come",
+     "start": 19.266,
+     "end": 19.496,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "down",
+     "start": 19.496,
+     "end": 19.586,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "anlé",
+     "start": 19.586,
+     "end": 19.786,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "sa,",
+     "start": 19.786,
+     "end": 19.966,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "uh",
+     "start": 19.966,
+     "end": 20.016,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Féséy brap on di anaconda",
+   "start": 19.966,
+   "end": 20.73,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Féséy",
+     "start": 19.966,
+     "end": 20.086,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "brap",
+     "start": 20.086,
+     "end": 20.216,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "on",
+     "start": 20.216,
+     "end": 20.276,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "di",
+     "start": 20.276,
+     "end": 20.446,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "anaconda",
+     "start": 20.446,
+     "end": 20.73,
+     "source": "whisper",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Coulda, coulda carnival di club or a bar, uh",
+   "start": 21.34,
+   "end": 23.59,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Coulda,",
+     "start": 21.34,
+     "end": 21.606,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "coulda",
+     "start": 21.606,
+     "end": 21.906,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "carnival",
+     "start": 21.906,
+     "end": 22.406,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "di",
+     "start": 22.406,
+     "end": 22.786,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "club",
+     "start": 22.786,
+     "end": 23.016,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "or",
+     "start": 23.016,
+     "end": 23.126,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "a",
+     "start": 23.126,
+     "end": 23.276,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "bar,",
+     "start": 23.276,
+     "end": 23.356,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "uh",
+     "start": 23.356,
+     "end": 23.59,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "I want to see you control bumpa, uh",
+   "start": 23.69,
+   "end": 26.29,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "I",
+     "start": 23.69,
+     "end": 23.956,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "want",
+     "start": 23.956,
+     "end": 24.256,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "to",
+     "start": 24.256,
+     "end": 24.546,
+     "source": "whisper",
+     "locked": false
+    },
+    {
+     "text": "see",
+     "start": 24.546,
+     "end": 24.906,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "you",
+     "start": 24.906,
+     "end": 25.146,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "control",
+     "start": 25.146,
+     "end": 25.576,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "bumpa,",
+     "start": 25.576,
+     "end": 26.046,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "uh",
+     "start": 26.046,
+     "end": 26.29,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Whine down, come down anlé sa, uh",
+   "start": 26.5,
+   "end": 29.08,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Whine",
+     "start": 26.5,
+     "end": 27.006,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "down,",
+     "start": 27.006,
+     "end": 27.226,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "come",
+     "start": 27.226,
+     "end": 27.716,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "down",
+     "start": 27.716,
+     "end": 27.956,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "anlé",
+     "start": 27.956,
+     "end": 28.506,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "sa,",
+     "start": 28.506,
+     "end": 28.856,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "uh",
+     "start": 28.856,
+     "end": 29.08,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Féséy brap, uh, féséy brap now",
+   "start": 29.29,
+   "end": 31.52,
+   "source": "derived",
+   "locked": false,
+   "words": [
+    {
+     "text": "Féséy",
+     "start": 29.29,
+     "end": 29.866,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "brap,",
+     "start": 29.866,
+     "end": 30.306,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "uh,",
+     "start": 30.306,
+     "end": 30.516,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "féséy",
+     "start": 30.516,
+     "end": 30.996,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "brap",
+     "start": 30.996,
+     "end": 31.226,
+     "source": "interpolated",
+     "locked": false
+    },
+    {
+     "text": "now",
+     "start": 31.226,
+     "end": 31.52,
+     "source": "interpolated",
+     "locked": false
+    }
+   ]
+  }
+ ]
+}

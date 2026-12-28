@@ -1,0 +1,154 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "What happens when Aries takes Taurus on a first date?",
+   "spoken": "What happens when Aries takes Taurus on a first date?",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "3b569187126086a3",
+   "duration": 2.845
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "Someone is getting dragged.",
+   "spoken": "Someone is getting dragged.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "bc3a769d73efd55d",
+   "duration": 1.379
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "Aries shows up twenty minutes early and is already texting, \"I'm outside.\"",
+   "spoken": "Aries shows up twenty minutes early and is already texting, \"I'm outside.\"",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "3a55f4fb6ba3ea51",
+   "duration": 4.021
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "Taurus is still at home, choosing an outfit. Very slowly.",
+   "spoken": "Taurus is still at home, choosing an outfit. Very slowly.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "c8afa73ed937c138",
+   "duration": 3.417
+  },
+  "vo_05.wav": {
+   "line": 5,
+   "text": "Aries has planned go-karts, rock climbing and a rooftop bar. All in one night.",
+   "spoken": "Aries has planned go-karts, rock climbing and a rooftop bar. All in one night.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "16ab58794c7091f3",
+   "duration": 4.638
+  },
+  "vo_06.wav": {
+   "line": 6,
+   "text": "Taurus has just one question. \"Where are we eating?\"",
+   "spoken": "Taurus has just one question. \"Where are we eating?\"",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "47b1162de10aed68",
+   "duration": 2.845
+  },
+  "vo_07.wav": {
+   "line": 7,
+   "text": "On the track, Aries goes full speed. Taurus drives like it's a lazy Sunday.",
+   "spoken": "On the track, Aries goes full speed. Taurus drives like it's a lazy Sunday.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "14c59b620e1216d9",
+   "duration": 4.622
+  },
+  "vo_08.wav": {
+   "line": 8,
+   "text": "At dinner, Aries orders in five seconds. Taurus reads the whole menu. Twice.",
+   "spoken": "At dinner, Aries orders in five seconds. Taurus reads the whole menu. Twice.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "6fe1d65c02979492",
+   "duration": 5.054
+  },
+  "vo_09.wav": {
+   "line": 9,
+   "text": "Then the food arrives, and Taurus finally smiles.",
+   "spoken": "Then the food arrives, and Taurus finally smiles.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "0ece2c2cec695cc6",
+   "duration": 2.826
+  },
+  "vo_10.wav": {
+   "line": 10,
+   "text": "Aries learns the secret: the way to this heart is dinner.",
+   "spoken": "Aries learns the secret: the way to this heart is dinner.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "0ebdf2dd86c65350",
+   "duration": 3.147
+  },
+  "vo_11.wav": {
+   "line": 11,
+   "text": "Aries asks, \"So, same time tomorrow?\" Taurus just says, \"We'll see.\"",
+   "spoken": "Aries asks, \"So, same time tomorrow?\" Taurus just says, \"We'll see.\"",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "c1389c7841a8e166",
+   "duration": 4.269
+  },
+  "vo_12.wav": {
+   "line": 12,
+   "text": "Three days later, Taurus texts first.",
+   "spoken": "Three days later, Taurus texts first.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "42ce22d33952dd1e",
+   "duration": 2.139
+  },
+  "vo_13.wav": {
+   "line": 13,
+   "text": "\"Same place?\"",
+   "spoken": "\"Same place?\"",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "2c24874f2e587403",
+   "duration": 0.903
+  },
+  "vo_14.wav": {
+   "line": 14,
+   "text": "Fire and earth. Slow, but real.",
+   "spoken": "Fire and earth. Slow, but real.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "ad8556979885d65d",
+   "duration": 2.034
+  },
+  "vo_15.wav": {
+   "line": 15,
+   "text": "Are you the Aries or the Taurus? Tell me below.",
+   "spoken": "Are you the Aries or the Taurus? Tell me below.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "ad9fab5fa8eaf750",
+   "duration": 2.741
+  }
+ }
+}

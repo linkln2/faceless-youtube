@@ -1,0 +1,86 @@
+{
+ "instrument": "salamander",
+ "target_a4": 432.0,
+ "target_offset_cents": -31.766653633429282,
+ "bend_value": -1301,
+ "bend_cents": -31.7626953125,
+ "notes": [
+  {
+   "midi": 45,
+   "et_440": 110.0,
+   "et_target": 108.0,
+   "measured_no_bend": 109.32328232628754,
+   "sample_dev_cents": -10.683411115726171,
+   "measured_bend": 107.33548185775622,
+   "abs_dev_cents": -10.685095425172587,
+   "shift_cents": -31.768337942875505,
+   "shift_error_cents": -0.0016843094462224428
+  },
+  {
+   "midi": 57,
+   "et_440": 220.0,
+   "et_target": 216.0,
+   "measured_no_bend": 219.75100213301496,
+   "sample_dev_cents": -1.9605350730183384,
+   "measured_bend": 215.7518614406615,
+   "abs_dev_cents": -1.9899669624049143,
+   "shift_cents": -31.796085522815776,
+   "shift_error_cents": -0.029431889386493992
+  },
+  {
+   "midi": 61,
+   "et_440": 277.1826309768721,
+   "et_target": 272.1429467772926,
+   "measured_no_bend": 276.18390982491394,
+   "sample_dev_cents": -6.249101865195119,
+   "measured_bend": 271.17928746535983,
+   "abs_dev_cents": -6.141186414913266,
+   "shift_cents": -31.658738183147367,
+   "shift_error_cents": 0.10791545028191507
+  },
+  {
+   "midi": 65,
+   "et_440": 349.2282314330039,
+   "et_target": 342.8786272251311,
+   "measured_no_bend": 348.54024359229294,
+   "sample_dev_cents": -3.413935721616771,
+   "measured_bend": 342.20167823202917,
+   "abs_dev_cents": -3.4213727016766584,
+   "shift_cents": -31.774090613489136,
+   "shift_error_cents": -0.007436980059853937
+  },
+  {
+   "midi": 69,
+   "et_440": 440.0,
+   "et_target": 432.0,
+   "measured_no_bend": 439.18030312551247,
+   "sample_dev_cents": -3.228205966780311,
+   "measured_bend": 431.19228048869206,
+   "abs_dev_cents": -3.23995466551875,
+   "shift_cents": -31.778402332167634,
+   "shift_error_cents": -0.011748698738351493
+  },
+  {
+   "midi": 73,
+   "et_440": 554.3652619537442,
+   "et_target": 544.2858935545852,
+   "measured_no_bend": 553.0068207255456,
+   "sample_dev_cents": -4.247498965153519,
+   "measured_bend": 542.9549284134746,
+   "abs_dev_cents": -4.238643867808916,
+   "shift_cents": -31.75779853608469,
+   "shift_error_cents": 0.008855097344593332
+  },
+  {
+   "midi": 81,
+   "et_440": 880.0,
+   "et_target": 864.0,
+   "measured_no_bend": 878.4502243967366,
+   "sample_dev_cents": -3.0515791123707947,
+   "measured_bend": 862.4640173969831,
+   "abs_dev_cents": -3.0804535233910477,
+   "shift_cents": -31.79552804444957,
+   "shift_error_cents": -0.028874411020286317
+  }
+ ]
+}

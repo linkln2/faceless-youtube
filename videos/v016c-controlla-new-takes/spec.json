@@ -1,0 +1,480 @@
+{
+  "_comment": "COPY of v016b-controlla-align-test with the owner's new Flow takes (Clip 1 'better', Clip 2 'best', Clip 5) fitted by scripts/shortkit-align.py for lines 8, 10, 14; dance-fill-3 covers 'carnival'. Everything before song 15 s and lines 7, 9, 11a, 12, 13 equal v016b.",
+  "id": "v016c-controlla-new-takes",
+  "title": "Controlla new takes",
+  "fps": 30,
+  "platforms": [
+    "yt",
+    "tiktok",
+    "ig"
+  ],
+  "music": {
+    "style": "upbeat-dance",
+    "nominal_bpm": 128,
+    "file": "videos/v016c-controlla-new-takes/Controlla - Tera Kòrá.mp3",
+    "allow_unlisted": true,
+    "downbeat": 2.12,
+    "restart_after_silence": true,
+    "gain_db": 0.0,
+    "licence_note": "COMMERCIAL TRACK, LICENCE UNKNOWN: 'Controlla' by Tera Kòrá (320 kbps file supplied by the user). Expect Content ID claims on YouTube; on TikTok/Reels add the official sound in-app."
+  },
+  "sources": {
+    "hype": {
+      "file": "1.Woman_hyping_up_dancehall_song_c3b07679.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Blue satin cami. Veo-burned captions at source y~800 and ~1200: framed above them. Madras 0.0, Freezy deh 2.77, Ladies 4.81, yuh ready 5.86-6.61 (plus Veo 'Foo' ad-libs 1.28-2.6, 4.5).",
+      "framings": {
+        "face": [
+          270,
+          360,
+          400
+        ]
+      }
+    },
+    "shirt": {
+      "file": "2.bad-songs2.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Blue satin button shirt. Bad songs 0.16, turn around gal 1.96, turn around 2.97, I wonder if you have controlla 4.33-6.03, uh 6.03-6.84.",
+      "framings": {
+        "mid": [
+          200,
+          360,
+          560
+        ],
+        "face": [
+          255,
+          360,
+          430
+        ]
+      }
+    },
+    "nurse": {
+      "file": "i wanda-if-you want controlla.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Red nurse outfit + cap. Veo-burned captions along the bottom (source y>=1120): framed above them. control boom-pa 4.03-5.39, why don't come down 5.39-7.46.",
+      "framings": {
+        "mid": [
+          200,
+          360,
+          540
+        ],
+        "close": [
+          250,
+          360,
+          470
+        ]
+      }
+    },
+    "hat": {
+      "file": "kuda-kuda.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Green top + green hat. coulda coulda 0.45-1.24, I want to see you control bumpa 3.76-6.15, whine down come down 6.16-7.84 (offset to song 20.39 s). Re-timed 2026-11-19: 'I want to see you control bumpa, uh' is 2.44 s in the clip vs 1.98 s in the song -> 1.23x anchored on 'I' (clip 3.72 = song 24.16) and 'uh' (6.16 = 26.14); 'whine down, come down' 1.17x anchored on 'whine' (6.15 = 26.51).",
+      "framings": {
+        "wide": "fill",
+        "close": [
+          190,
+          360,
+          520
+        ]
+      }
+    },
+    "dance1": {
+      "file": "dance1.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Red doctor dress, red heels, full body. Spin 4.5-5.6, freeze pose 6.4-7.9.",
+      "framings": {
+        "wide": "fill",
+        "mid": [
+          200,
+          360,
+          560
+        ]
+      }
+    },
+    "doc": {
+      "file": "Woman_dances_in_doctor_dress_shoes-change.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Red doctor dress, white sneakers, full body. Bounce 0-2.4, jump 3.0-3.8, spin 3.9-5.0, hair flip 4.6-5.2, poses 5.6-7.9.",
+      "framings": {
+        "wide": "fill",
+        "mid": [
+          200,
+          360,
+          560
+        ]
+      }
+    },
+    "pinkcat": {
+      "file": "Clip 1 -- Di way you does control bumpa, uh - better.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Pink cat-ears fleece hoodie. Sings 'Di way you does control, bumpa' 0.46-2.94 s (clip is ~1.4x slower than the song). No burned-in text seen.",
+      "framings": {
+        "mid": [
+          200,
+          360,
+          510
+        ],
+        "close": [
+          250,
+          360,
+          480
+        ]
+      }
+    },
+    "nurse2": {
+      "file": "Clip 2 — Féséy brap on di anaconda-reggaeton-best.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Red nurse cap. Sings 'Féséy brap on di anaconda' 0.03-2.93 s. The non-best Clip 2 has burned captions at source y~1230; the 'best' file shows none.",
+      "framings": {
+        "mid": [
+          200,
+          360,
+          540
+        ],
+        "close": [
+          250,
+          360,
+          500
+        ]
+      }
+    },
+    "street": {
+      "file": "Clip 5 — Féséy brap, uh, féséy brap now!.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Black NY cap, gold chains, Osaka street at night (OSAKA is background signage at source y~120, kept out by the framings). Sings 'Féséy brap' 0.24-1.15, 'uh' 1.5, 'féséy brap now' 2.43-4.14 s. Framings raised (top edge y>=330) to keep the OSAKA sign out.",
+      "framings": {
+        "mid": [
+          250,
+          360,
+          570
+        ],
+        "close": [
+          300,
+          360,
+          540
+        ]
+      }
+    },
+    "fill3": {
+      "file": "dance-fill-3.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "notes": "Green crop top and shorts, green bucket hat, full body, no singing (matches the green hat of 'coulda' / 'I want to see you').",
+      "framings": {
+        "wide": "fill",
+        "mid": [
+          200,
+          360,
+          560
+        ]
+      }
+    }
+  },
+  "structure": {
+    "beats_per_bar": 4,
+    "sections": [
+      {
+        "name": "intro_a",
+        "seconds": 0.94,
+        "shots": {
+          "source": "dance1",
+          "source_in": 1.4,
+          "framing": "wide"
+        }
+      },
+      {
+        "name": "intro_b",
+        "seconds": 0.94,
+        "shots": {
+          "source": "doc",
+          "source_in": 2.9,
+          "framing": "wide"
+        }
+      },
+      {
+        "name": "intro_c",
+        "seconds": 1.38,
+        "shots": {
+          "source": "dance1",
+          "source_in": 4.3,
+          "framing": "wide"
+        }
+      },
+      {
+        "name": "madrass",
+        "seconds": 1.32,
+        "shots": {
+          "source": "hype",
+          "source_in": 0.0,
+          "framing": "face"
+        }
+      },
+      {
+        "name": "freezy",
+        "seconds": 0.9,
+        "shots": {
+          "source": "hype",
+          "source_in": 2.69,
+          "framing": "face"
+        }
+      },
+      {
+        "name": "gap_a",
+        "seconds": 1.0,
+        "shots": {
+          "source": "doc",
+          "source_in": 4.6,
+          "framing": "mid"
+        }
+      },
+      {
+        "name": "ladies",
+        "seconds": 0.85,
+        "shots": {
+          "source": "hype",
+          "source_in": 4.74,
+          "framing": "face"
+        }
+      },
+      {
+        "name": "gap_b",
+        "seconds": 0.95,
+        "shots": {
+          "source": "dance1",
+          "source_in": 2.2,
+          "framing": "mid"
+        }
+      },
+      {
+        "name": "ready",
+        "seconds": 1.1,
+        "shots": {
+          "source": "hype",
+          "source_in": 5.78,
+          "framing": "face"
+        }
+      },
+      {
+        "name": "gap_c",
+        "seconds": 0.9,
+        "shots": {
+          "source": "doc",
+          "source_in": 0.5,
+          "framing": "wide"
+        }
+      },
+      {
+        "name": "badsongs",
+        "seconds": 0.7,
+        "shots": {
+          "source": "shirt",
+          "source_in": 0.106,
+          "framing": "mid",
+          "speed": 1.8
+        }
+      },
+      {
+        "name": "turn",
+        "seconds": 2.0,
+        "shots": {
+          "source": "shirt",
+          "source_in": 1.77,
+          "framing": "face"
+        }
+      },
+      {
+        "name": "wonder",
+        "seconds": 1.85,
+        "shots": {
+          "source": "shirt",
+          "source_in": 4.3212,
+          "framing": "mid",
+          "speed": 1.0652
+        }
+      },
+      {
+        "name": "diway",
+        "seconds": 2.05,
+        "shots": {
+          "source": "pinkcat",
+          "source_in": 0.6954,
+          "framing": "mid",
+          "speed": 1.182
+        }
+      },
+      {
+        "name": "whine",
+        "seconds": 0.9,
+        "shots": {
+          "source": "nurse",
+          "source_in": 5.7881,
+          "framing": "mid",
+          "speed": 1.25
+        }
+      },
+      {
+        "name": "whine_2",
+        "seconds": 0.85,
+        "shots": {
+          "source": "nurse",
+          "source_in": 6.9032,
+          "framing": "close",
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "fesey",
+        "seconds": 0.5667,
+        "shots": {
+          "source": "nurse2",
+          "source_in": 0.3235,
+          "framing": "mid",
+          "speed": 1.25
+        }
+      },
+      {
+        "name": "fesey_2",
+        "seconds": 0.5667,
+        "shots": {
+          "source": "nurse2",
+          "source_in": 1.2535,
+          "framing": "close",
+          "speed": 1.25
+        }
+      },
+      {
+        "name": "fesey_3",
+        "seconds": 0.8666,
+        "shots": {
+          "source": "nurse2",
+          "source_in": 2.073,
+          "framing": "mid",
+          "speed": 1.1955
+        }
+      },
+      {
+        "name": "coulda",
+        "seconds": 0.7,
+        "shots": {
+          "source": "hat",
+          "source_in": 0.4693,
+          "framing": "wide",
+          "speed": 1.25
+        }
+      },
+      {
+        "name": "carnival",
+        "seconds": 0.65,
+        "shots": {
+          "source": "fill3",
+          "source_in": 1.0,
+          "framing": "mid"
+        }
+      },
+      {
+        "name": "iwant",
+        "seconds": 2.2,
+        "shots": {
+          "source": "hat",
+          "source_in": 3.646,
+          "framing": "wide",
+          "speed": 1.23
+        }
+      },
+      {
+        "name": "whine2",
+        "seconds": 1.7,
+        "shots": {
+          "source": "hat",
+          "source_in": 5.885,
+          "framing": "close",
+          "speed": 1.17
+        }
+      },
+      {
+        "name": "brap",
+        "seconds": 0.6,
+        "shots": {
+          "source": "street",
+          "source_in": 0.2169,
+          "framing": "close",
+          "speed": 1.25
+        }
+      },
+      {
+        "name": "brap_2",
+        "seconds": 0.5333,
+        "shots": {
+          "source": "street",
+          "source_in": 1.1068,
+          "framing": "mid",
+          "speed": 1.25
+        }
+      },
+      {
+        "name": "brap_3",
+        "seconds": 0.5667,
+        "shots": {
+          "source": "street",
+          "source_in": 2.3035,
+          "framing": "close",
+          "speed": 1.25
+        }
+      },
+      {
+        "name": "brap_4",
+        "seconds": 0.5333,
+        "shots": {
+          "source": "street",
+          "source_in": 3.2013,
+          "framing": "mid",
+          "speed": 0.9375
+        }
+      }
+    ]
+  },
+  "narration": [],
+  "subtitles": false,
+  "sfx": {
+    "on_cuts": false,
+    "section_whoosh": false
+  },
+  "effects": {
+    "punch": [
+      "madrass",
+      "ladies",
+      "ready",
+      "diway"
+    ],
+    "transitions": []
+  }
+}

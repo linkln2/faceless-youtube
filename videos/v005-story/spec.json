@@ -1,0 +1,536 @@
+{
+ "id": "v005-story-the-wish",
+ "title": "The Wish We Never Spoke",
+ "fps": 30,
+ "platforms": [
+  "yt"
+ ],
+ "sources": {
+  "p01": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_08 PM-1.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "wide": [
+     115,
+     470,
+     836,
+     124
+    ],
+    "aiko": [
+     150,
+     360,
+     700,
+     156
+    ],
+    "ren": [
+     150,
+     590,
+     700,
+     156
+    ],
+    "pair": [
+     124,
+     470,
+     700,
+     150
+    ]
+   }
+  },
+  "p02": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_10 PM-2.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     420,
+     836,
+     130
+    ],
+    "b": [
+     150,
+     380,
+     950,
+     140
+    ]
+   }
+  },
+  "p03": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_11 PM-3.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     470,
+     836,
+     128
+    ]
+   }
+  },
+  "p04": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_13 PM-4.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     460,
+     800,
+     135
+    ]
+   }
+  },
+  "p05": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_14 PM-5.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     430,
+     836,
+     128
+    ]
+   }
+  },
+  "p06": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_15 PM-6.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     135,
+     330,
+     760,
+     115
+    ]
+   }
+  },
+  "p07": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_16 PM-7.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     470,
+     836,
+     125
+    ],
+    "b": [
+     160,
+     440,
+     660,
+     166
+    ]
+   }
+  },
+  "p08": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_18 PM-8.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     450,
+     836,
+     130
+    ]
+   }
+  },
+  "p09": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_19 PM-9.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     115,
+     420,
+     836,
+     125
+    ],
+    "b": [
+     145,
+     400,
+     720,
+     155
+    ]
+   }
+  },
+  "p10": {
+   "file": "ChatGPT Image Nov 23, 2026, 11_37_20 PM-10.png",
+   "still": true,
+   "size": [
+    941,
+    1672
+   ],
+   "framings": {
+    "a": [
+     135,
+     470,
+     700,
+     115
+    ],
+    "b": [
+     150,
+     460,
+     700,
+     160
+    ]
+   }
+  },
+  "sA": {
+   "file": "Sunset Station Paper Catch.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     768,
+     136
+    ]
+   }
+  },
+  "sD": {
+   "file": "Moonlit Reflections at Ren’s Desk.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     768,
+     140
+    ]
+   }
+  }
+ },
+ "music": {
+  "file": "videos/v005-story/audio/music_romantic_piano.wav",
+  "allow_unlisted": true,
+  "style": "chill-lofi",
+  "gain_db": -20.0,
+  "duck_db": -3.0
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "01-station",
+    "seconds": 10.4,
+    "shots": {
+     "source": "p01",
+     "framings": [
+      "wide",
+      "aiko",
+      "ren"
+     ]
+    },
+    "cuts_at_s": [
+     6.3,
+     7.85
+    ]
+   },
+   {
+    "name": "02-poem",
+    "seconds": 6.86,
+    "shots": {
+     "source": "sA",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "03-returned",
+    "seconds": 7.18,
+    "shots": {
+     "source": "p01",
+     "framing": "pair"
+    }
+   },
+   {
+    "name": "04-nook",
+    "seconds": 6.78,
+    "shots": {
+     "source": "p02",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "05-train",
+    "seconds": 7.21,
+    "shots": {
+     "source": "p03",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "06-umbrella",
+    "seconds": 5.39,
+    "shots": {
+     "source": "p04",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "07-tanabata",
+    "seconds": 8.61,
+    "shots": {
+     "source": "p05",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "08-waiting",
+    "seconds": 6.15,
+    "shots": {
+     "source": "p06",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "09-ren-desk",
+    "seconds": 7.51,
+    "shots": {
+     "source": "sD",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "10-days",
+    "seconds": 6.52,
+    "shots": {
+     "source": "p02",
+     "framing": "b"
+    }
+   },
+   {
+    "name": "11-message",
+    "seconds": 8.25,
+    "shots": {
+     "source": "p07",
+     "framings": [
+      "a",
+      "b"
+     ]
+    },
+    "cuts_at_s": [
+     2.5
+    ]
+   },
+   {
+    "name": "12-festival",
+    "seconds": 4.83,
+    "shots": {
+     "source": "p08",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "13-letter",
+    "seconds": 7.96,
+    "shots": {
+     "source": "p09",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "14-poem",
+    "seconds": 7.4,
+    "shots": {
+     "source": "p09",
+     "framing": "b"
+    }
+   },
+   {
+    "name": "15-fireworks",
+    "seconds": 6.25,
+    "shots": {
+     "source": "p10",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "16-ending",
+    "seconds": 12.84,
+    "shots": {
+     "source": "p10",
+     "framing": "b"
+    }
+   }
+  ]
+ },
+ "narration": {
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lines": [
+   {
+    "text": "In a small town in Japan, two strangers kept missing the same train. Her name was Aiko. His name was Ren.",
+    "at": 2.0
+   },
+   {
+    "text": "One evening, the wind carried a little piece of paper into his hands. It was a poem.",
+    "at": 11.0
+   },
+   {
+    "text": "He returned it without reading a word. And somehow, that was enough for her to remember him.",
+    "at": 17.86
+   },
+   {
+    "text": "That night, she kept thinking about the boy who never read her poem.",
+    "at": 25.04
+   },
+   {
+    "text": "After that, they started noticing each other everywhere. On the morning train. At the station.",
+    "at": 31.82
+   },
+   {
+    "text": "And once, beneath an umbrella, when the rain refused to stop.",
+    "at": 39.03
+   },
+   {
+    "text": "Neither of them said what they felt. But sometimes, the quietest moments say the most.",
+    "at": 44.42
+   },
+   {
+    "text": "Then one evening, he didn't come. She waited until the last train had gone.",
+    "at": 53.03
+   },
+   {
+    "text": "Across town, Ren sat with an unfinished letter, and a message he couldn't bring himself to send.",
+    "at": 59.18
+   },
+   {
+    "text": "Days passed. She began to wonder if their story had ended before it ever began.",
+    "at": 66.69
+   },
+   {
+    "text": "Until one night, her phone lit up. A simple message. \"Will you meet me at the festival?\"",
+    "at": 73.21
+   },
+   {
+    "text": "Under the Tanabata lights, they found each other again.",
+    "at": 81.46
+   },
+   {
+    "text": "Later, by the river, he handed her a little folded poem. This time, she opened it. It said...",
+    "at": 86.29
+   },
+   {
+    "text": "\"If I could make one wish beneath a thousand stars, it would be for one more ordinary day with you.\"",
+    "at": 94.25
+   },
+   {
+    "text": "And as the fireworks lit up the sky, Aiko finally understood.",
+    "at": 101.65
+   },
+   {
+    "text": "Some love stories don't begin with a confession. Sometimes, they begin with someone choosing to come back.",
+    "at": 107.9
+   }
+  ]
+ },
+ "subtitles": {
+  "mode": "track",
+  "max_chars_per_line": 26,
+  "max_lines": 2
+ },
+ "effects": {
+  "transitions": [
+   {
+    "section": "05-train",
+    "effect": "dip",
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "frames": 12
+   },
+   {
+    "section": "08-waiting",
+    "effect": "dip",
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "frames": 12
+   },
+   {
+    "section": "12-festival",
+    "effect": "dip",
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "frames": 12
+   }
+  ]
+ },
+ "sfx": {
+  "on_cuts": false,
+  "section_whoosh": false
+ },
+ "style": {
+  "subtitles": {
+   "font": "Avenir Next",
+   "font_style": "Demi Bold",
+   "size": 50,
+   "outline": 5,
+   "stroke_width": 6
+  },
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -6.5
+  }
+ },
+ "export": {
+  "file": "the-wish-we-never-spoke.mp4"
+ },
+ "qc": {
+  "allow_black": [
+   "09-ren-desk"
+  ]
+ },
+ "_notes": "12 owner stills (10 originals + A, D) animated with camera push/pull only, no paid I2V. Music generated locally by audio/make_music.py. Sentence-case captions."
+}

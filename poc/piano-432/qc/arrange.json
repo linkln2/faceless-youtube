@@ -1,0 +1,49 @@
+{
+ "bend": -1301,
+ "bend_cents": -31.7626953125,
+ "level_shift_db": 0.0,
+ "mixes": [
+  {
+   "name": "C2_osiris_reverb-only",
+   "lufs": -22.000000000000004,
+   "true_peak": -3.380216261479878,
+   "duration_s": 126.6,
+   "stem_lufs": {
+    "piano": -22.000000000000004
+   }
+  },
+  {
+   "name": "D_osiris_soft-noise",
+   "lufs": -22.0,
+   "true_peak": -3.3853696826362873,
+   "duration_s": 126.6,
+   "stem_lufs": {
+    "piano": -22.00130044689663,
+    "noise": -52.001300446896636
+   }
+  },
+  {
+   "name": "E_osiris_warm-brass",
+   "lufs": -21.999999999999996,
+   "true_peak": -3.053626479832942,
+   "duration_s": 126.6,
+   "stem_lufs": {
+    "piano": -22.200861786198804,
+    "brass": -33.20619549530299
+   }
+  },
+  {
+   "name": "F_osiris_brass-noise",
+   "lufs": -22.0,
+   "true_peak": -3.056002459966241,
+   "duration_s": 126.6,
+   "stem_lufs": {
+    "piano": -22.198596731979126,
+    "brass": -33.20393044108331,
+    "noise": -52.19859673197914
+   }
+  }
+ ],
+ "piano_lufs_raw": -27.30270137176448,
+ "horn_notes": 37
+}

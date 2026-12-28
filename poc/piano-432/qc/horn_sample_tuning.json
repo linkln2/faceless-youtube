@@ -1,0 +1,263 @@
+[
+ {
+  "sample": "MOHorn_sus_A#1_v1_1.wav",
+  "key": 46,
+  "dev_cents": -1.2617951820511666,
+  "spread_cents": 0.11956790333693301,
+  "lovel": 0,
+  "hivel": 41,
+  "tune": 1.2617951820511666
+ },
+ {
+  "sample": "MOHorn_sus_A0_v1_1.wav",
+  "key": 33,
+  "dev_cents": 0.06060518696959891,
+  "spread_cents": 7.526309503018193,
+  "lovel": 0,
+  "hivel": 127,
+  "tune": -0.06060518696959891
+ },
+ {
+  "sample": "MOHorn_sus_A2_v1_1.wav",
+  "key": 57,
+  "dev_cents": -1.1067783676853875,
+  "spread_cents": 1.5063897837901952,
+  "lovel": 0,
+  "hivel": 41,
+  "tune": 1.1067783676853875
+ },
+ {
+  "sample": "MOHorn_sus_C1_v1_1.wav",
+  "key": 36,
+  "dev_cents": 0.3436495189521049,
+  "spread_cents": 1.5457166630797081,
+  "lovel": 0,
+  "hivel": 41,
+  "tune": -0.3436495189521049
+ },
+ {
+  "sample": "MOHorn_sus_C3_v1_1.wav",
+  "key": 60,
+  "dev_cents": 2.341689818149678,
+  "spread_cents": 0.7840600891063803,
+  "lovel": 0,
+  "hivel": 30,
+  "tune": -2.341689818149678
+ },
+ {
+  "sample": "MOHorn_sus_D#1_v1_1.wav",
+  "key": 39,
+  "dev_cents": 1.0663113069236159,
+  "spread_cents": 0.04844349091206546,
+  "lovel": 0,
+  "hivel": 41,
+  "tune": -1.0663113069236159
+ },
+ {
+  "sample": "MOHorn_sus_D2_v1_1.wav",
+  "key": 50,
+  "dev_cents": -0.7657218165404747,
+  "spread_cents": 1.507691620306261,
+  "lovel": 0,
+  "hivel": 30,
+  "tune": 0.7657218165404747
+ },
+ {
+  "sample": "MOHorn_sus_D4_v1_1.wav",
+  "key": 74,
+  "dev_cents": -0.9427371035701754,
+  "spread_cents": 0.3166373033660588,
+  "lovel": 0,
+  "hivel": 127,
+  "tune": 0.9427371035701754
+ },
+ {
+  "sample": "MOHorn_sus_F2_v1_1.wav",
+  "key": 53,
+  "dev_cents": 0.2307099273014464,
+  "spread_cents": 0.04525504476229533,
+  "lovel": 0,
+  "hivel": 41,
+  "tune": -0.2307099273014464
+ },
+ {
+  "sample": "MOHorn_sus_F4_v1_1.wav",
+  "key": 77,
+  "dev_cents": 0.28414287186965265,
+  "spread_cents": 0.03986026192780026,
+  "lovel": 0,
+  "hivel": 127,
+  "tune": -0.28414287186965265
+ },
+ {
+  "sample": "MOHorn_sus_G1_v1_1.wav",
+  "key": 43,
+  "dev_cents": -0.5066884296780215,
+  "spread_cents": 3.3413349735742126,
+  "lovel": 0,
+  "hivel": 41,
+  "tune": 0.5066884296780215
+ },
+ {
+  "sample": "MOHorn_sus_A#1_v2_1.wav",
+  "key": 46,
+  "dev_cents": -5.67351688410771,
+  "spread_cents": 1.7534074545840186,
+  "lovel": 42,
+  "hivel": 83,
+  "tune": 5.67351688410771
+ },
+ {
+  "sample": "MOHorn_sus_A2_v2_1.wav",
+  "key": 57,
+  "dev_cents": -1.9486683258641901,
+  "spread_cents": 0.14361273304340805,
+  "lovel": 42,
+  "hivel": 83,
+  "tune": 1.9486683258641901
+ },
+ {
+  "sample": "MOHorn_sus_C1_v2_1.wav",
+  "key": 36,
+  "dev_cents": 4.385527587813481,
+  "spread_cents": 0.8093564681794776,
+  "lovel": 42,
+  "hivel": 83,
+  "tune": -4.385527587813481
+ },
+ {
+  "sample": "MOHorn_sus_C3_v2_1.wav",
+  "key": 60,
+  "dev_cents": 2.883832163526995,
+  "spread_cents": 0.6583996519094582,
+  "lovel": 31,
+  "hivel": 62,
+  "tune": -2.883832163526995
+ },
+ {
+  "sample": "MOHorn_sus_D#1_v2_1.wav",
+  "key": 39,
+  "dev_cents": 1.2228655489184999,
+  "spread_cents": 0.4619979975613093,
+  "lovel": 42,
+  "hivel": 83,
+  "tune": -1.2228655489184999
+ },
+ {
+  "sample": "MOHorn_sus_D2_v2_1.wav",
+  "key": 50,
+  "dev_cents": -1.0021777563384857,
+  "spread_cents": 0.43777672672252355,
+  "lovel": 31,
+  "hivel": 62,
+  "tune": 1.0021777563384857
+ },
+ {
+  "sample": "MOHorn_sus_F2_v2_1.wav",
+  "key": 53,
+  "dev_cents": -2.196674663460643,
+  "spread_cents": 2.7915952110740587,
+  "lovel": 42,
+  "hivel": 83,
+  "tune": 2.196674663460643
+ },
+ {
+  "sample": "MOHorn_sus_G1_v2_1.wav",
+  "key": 43,
+  "dev_cents": -3.358430663572979,
+  "spread_cents": 0.709760080323377,
+  "lovel": 42,
+  "hivel": 83,
+  "tune": 3.358430663572979
+ },
+ {
+  "sample": "MOHorn_sus_A#1_v3_1.wav",
+  "key": 46,
+  "dev_cents": 0.2602940103914941,
+  "spread_cents": 0.4928246383392166,
+  "lovel": 84,
+  "hivel": 127,
+  "tune": -0.2602940103914941
+ },
+ {
+  "sample": "MOHorn_sus_A2_v3_1.wav",
+  "key": 57,
+  "dev_cents": 1.2087421693616371,
+  "spread_cents": 0.049797897421980375,
+  "lovel": 84,
+  "hivel": 127,
+  "tune": -1.2087421693616371
+ },
+ {
+  "sample": "MOHorn_sus_C1_v3_1.wav",
+  "key": 36,
+  "dev_cents": 5.229927574957133,
+  "spread_cents": 2.9517084462414798,
+  "lovel": 84,
+  "hivel": 127,
+  "tune": -5.229927574957133
+ },
+ {
+  "sample": "MOHorn_sus_C3_v3_1.wav",
+  "key": 60,
+  "dev_cents": -0.33934189933123665,
+  "spread_cents": 0.48957532559072736,
+  "lovel": 63,
+  "hivel": 94,
+  "tune": 0.33934189933123665
+ },
+ {
+  "sample": "MOHorn_sus_D#1_v3_1.wav",
+  "key": 39,
+  "dev_cents": 1.697819650669637,
+  "spread_cents": 0.3647188616245405,
+  "lovel": 84,
+  "hivel": 127,
+  "tune": -1.697819650669637
+ },
+ {
+  "sample": "MOHorn_sus_D2_v3_1.wav",
+  "key": 50,
+  "dev_cents": 3.14518342300469,
+  "spread_cents": 0.8408674624810026,
+  "lovel": 63,
+  "hivel": 94,
+  "tune": -3.14518342300469
+ },
+ {
+  "sample": "MOHorn_sus_F2_v3_1.wav",
+  "key": 53,
+  "dev_cents": 1.6585784023409649,
+  "spread_cents": 0.2361367555783387,
+  "lovel": 84,
+  "hivel": 127,
+  "tune": -1.6585784023409649
+ },
+ {
+  "sample": "MOHorn_sus_G1_v3_1.wav",
+  "key": 43,
+  "dev_cents": -1.7776354717900487,
+  "spread_cents": 13.686928158259393,
+  "lovel": 84,
+  "hivel": 127,
+  "tune": 1.7776354717900487
+ },
+ {
+  "sample": "MOHorn_sus_C3_v4_1.wav",
+  "key": 60,
+  "dev_cents": 1.454331664587017,
+  "spread_cents": 1.0729748067419695,
+  "lovel": 95,
+  "hivel": 127,
+  "tune": -1.454331664587017
+ },
+ {
+  "sample": "MOHorn_sus_D2_v4_1.wav",
+  "key": 50,
+  "dev_cents": -0.23417504001165548,
+  "spread_cents": 0.23577745230548317,
+  "lovel": 95,
+  "hivel": 127,
+  "tune": 0.23417504001165548
+ }
+]

@@ -1,0 +1,804 @@
+{
+ "id": "v023-girl-hunter",
+ "title": "If a Japanese Girl Approaches You First… Here's What It Means!",
+ "fps": 30,
+ "platforms": [
+  "yt"
+ ],
+ "sources": {
+  "walk": {
+   "file": "Woman_walking_in_street_e6eb78b8.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "push": [
+     160,
+     360,
+     560,
+     180
+    ],
+    "close": [
+     195,
+     360,
+     470
+    ]
+   }
+  },
+  "yellow": {
+   "file": "Woman_dancing_on_street_1db27c11.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     640
+    ]
+   }
+  },
+  "cafe": {
+   "file": "Woman_sharing_contact_information_6a73f185.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     200,
+     360,
+     560
+    ],
+    "push": [
+     165,
+     360,
+     620,
+     185
+    ]
+   }
+  },
+  "cross": {
+   "file": "Woman_dancing_on_city_street_6b2661d6.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     190,
+     360,
+     600
+    ]
+   }
+  },
+  "street": {
+   "file": "Woman_dancing_on_city_street_93cc9a01.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     180,
+     360,
+     640
+    ]
+   }
+  },
+  "dress": {
+   "file": "Woman_walking_toward_camera_48ece1b5.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     195,
+     360,
+     500
+    ],
+    "push": [
+     160,
+     360,
+     600,
+     180
+    ]
+   }
+  },
+  "arcade": {
+   "file": "Woman_offering_teddy_bear_d704d468.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     195,
+     360,
+     520
+    ]
+   }
+  },
+  "point": {
+   "file": "Woman_pointing_at_camera_b03e3714.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     175,
+     360,
+     560
+    ],
+    "push": [
+     155,
+     360,
+     600,
+     175
+    ]
+   }
+  },
+  "contact": {
+   "file": "Woman_asking_for_contact_informa…_98d6bd2f.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     185,
+     360,
+     560
+    ]
+   }
+  }
+ },
+ "music": {
+  "file": "videos/v023-girl-hunter/Stylish Vlog Event Trap by Infraction [Copyright Free Music].mp3",
+  "allow_unlisted": true,
+  "style": "upbeat-dance",
+  "gain_db": -20.0,
+  "duck_db": -3.0
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "01-hook-walk",
+    "seconds": 2.5,
+    "shots": {
+     "source": "walk",
+     "source_in": 1.0,
+     "framing": "push"
+    }
+   },
+   {
+    "name": "02-hook-yellow",
+    "seconds": 2.6,
+    "shots": {
+     "source": "yellow",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "03-nanpa-cafe",
+    "seconds": 4.4,
+    "shots": {
+     "source": "cafe",
+     "source_in": 0.0,
+     "framings": [
+      "wide",
+      "close"
+     ]
+    },
+    "cuts_at_s": [
+     2.0
+    ]
+   },
+   {
+    "name": "04-nanpa-word",
+    "seconds": 0.9,
+    "shots": {
+     "source": "cross",
+     "source_in": 6.0,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "05-first-move",
+    "seconds": 2.6,
+    "shots": {
+     "source": "dress",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "06-gyakunan",
+    "seconds": 1.3,
+    "shots": {
+     "source": "dress",
+     "source_in": 2.6,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "07-reverse",
+    "seconds": 1.3,
+    "shots": {
+     "source": "dress",
+     "source_in": 3.9,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "08-interesting",
+    "seconds": 2.0,
+    "shots": {
+     "source": "street",
+     "source_in": 0.5,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "09-strangers",
+    "seconds": 4.1,
+    "shots": {
+     "source": "cross",
+     "source_in": 0.0,
+     "framings": [
+      "wide",
+      "close"
+     ]
+    },
+    "cuts_at_s": [
+     2.0
+    ]
+   },
+   {
+    "name": "10-unexpected",
+    "seconds": 4.1,
+    "shots": {
+     "source": "arcade",
+     "source_in": 3.4,
+     "framings": [
+      "wide",
+      "close"
+     ]
+    },
+    "cuts_at_s": [
+     2.2
+    ]
+   },
+   {
+    "name": "11-cute",
+    "seconds": 1.9,
+    "shots": {
+     "source": "dress",
+     "source_in": 6.0,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "12-curious",
+    "seconds": 2.2,
+    "shots": {
+     "source": "yellow",
+     "source_in": 5.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "13-foreigners",
+    "seconds": 3.6,
+    "shots": {
+     "source": "street",
+     "source_in": 4.3,
+     "framings": [
+      "wide",
+      "close"
+     ]
+    },
+    "cuts_at_s": [
+     1.8
+    ]
+   },
+   {
+    "name": "14-slang",
+    "seconds": 2.4,
+    "shots": {
+     "source": "yellow",
+     "source_in": 2.6,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "15-gaijin",
+    "seconds": 1.3,
+    "shots": {
+     "source": "point",
+     "source_in": 0.4,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "16-conclusions",
+    "seconds": 3.8,
+    "shots": {
+     "source": "cafe",
+     "source_in": 4.1,
+     "framing": "push"
+    }
+   },
+   {
+    "name": "17-line",
+    "seconds": 1.6,
+    "shots": {
+     "source": "contact",
+     "source_in": 3.0,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "18-know-you",
+    "seconds": 2.15,
+    "shots": {
+     "source": "contact",
+     "source_in": 4.6,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "19-question",
+    "seconds": 1.75,
+    "shots": {
+     "source": "arcade",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "20-final-walk",
+    "seconds": 3.8,
+    "shots": {
+     "source": "walk",
+     "source_in": 4.1,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "21-final-point",
+    "seconds": 1.5,
+    "shots": {
+     "source": "point",
+     "source_in": 4.6,
+     "framing": "push"
+    }
+   },
+   {
+    "name": "22-ending",
+    "seconds": 1.8,
+    "shots": {
+     "source": "point",
+     "source_in": 6.1,
+     "framing": "push"
+    }
+   }
+  ]
+ },
+ "narration": {
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lines": [
+   {
+    "text": "If a Japanese girl walks up to you first, something interesting might be happening.",
+    "at": 0.1
+   },
+   {
+    "text": "In Japan, when a guy approaches a girl to flirt, there's a word for it: nanpa.",
+    "spoken": "In Japan, when a guy approaches a girl to flirt, there's a word for it: nahn-pah."
+   },
+   {
+    "text": "But when a girl makes the first move? That's called gyakunan, or reverse pickup.",
+    "spoken": "But when a girl makes the first move? That's called gyah-koo-nahn, or reverse pickup."
+   },
+   {
+    "text": "And here's what makes it interesting."
+   },
+   {
+    "text": "Approaching complete strangers isn't always the norm in Japan, so getting approached out of nowhere can feel pretty unexpected."
+   },
+   {
+    "text": "Maybe she thinks you're cute. Maybe she's curious about you. Or maybe she's especially interested in dating foreigners."
+   },
+   {
+    "text": "There's even a slang expression for that: gaijin hunter.",
+    "spoken": "There's even a slang expression for that: guy-jin hunter."
+   },
+   {
+    "text": "But don't jump to conclusions just because someone asks for your LINE or Instagram.",
+    "spoken": "But don't jump to conclusions just because someone asks for your Line or Instagram."
+   },
+   {
+    "text": "She might simply want to get to know you."
+   },
+   {
+    "text": "So here's the real question…",
+    "spoken": "So here's the real question."
+   },
+   {
+    "text": "If a Japanese girl approached you on the street and asked for your number, what would you say?"
+   }
+  ]
+ },
+ "subtitles": {
+  "mode": "text",
+  "uppercase": true,
+  "max_chars_per_line": 18,
+  "max_lines": 2,
+  "size": 78,
+  "cues": [
+   {
+    "start": 0.1,
+    "end": 1.55,
+    "text": "IF A JAPANESE GIRL\nWALKS UP"
+   },
+   {
+    "start": 1.59,
+    "end": 2.94,
+    "text": "TO YOU FIRST,"
+   },
+   {
+    "start": 2.98,
+    "end": 4.12,
+    "text": "SOMETHING\nINTERESTING"
+   },
+   {
+    "start": 4.15,
+    "end": 5.18,
+    "text": "MIGHT BE HAPPENING."
+   },
+   {
+    "start": 5.22,
+    "end": 5.91,
+    "text": "IN JAPAN,"
+   },
+   {
+    "start": 5.95,
+    "end": 7.3,
+    "text": "WHEN A GUY\nAPPROACHES A GIRL"
+   },
+   {
+    "start": 7.33,
+    "end": 8.24,
+    "text": "TO FLIRT,"
+   },
+   {
+    "start": 8.27,
+    "end": 9.53,
+    "text": "THERE'S A\nWORD FOR IT:"
+   },
+   {
+    "start": 9.56,
+    "end": 10.4,
+    "text": "NANPA."
+   },
+   {
+    "start": 10.44,
+    "end": 11.55,
+    "text": "BUT WHEN A GIRL"
+   },
+   {
+    "start": 11.58,
+    "end": 12.69,
+    "text": "MAKES THE\nFIRST MOVE?"
+   },
+   {
+    "start": 12.73,
+    "end": 14.27,
+    "text": "THAT'S CALLED\nGYAKUNAN,"
+   },
+   {
+    "start": 14.3,
+    "end": 15.68,
+    "text": "OR REVERSE\nPICKUP."
+   },
+   {
+    "start": 15.71,
+    "end": 16.73,
+    "text": "AND HERE'S\nWHAT MAKES IT"
+   },
+   {
+    "start": 16.76,
+    "end": 17.62,
+    "text": "INTERESTING."
+   },
+   {
+    "start": 17.65,
+    "end": 19.72,
+    "text": "APPROACHING\nCOMPLETE STRANGERS"
+   },
+   {
+    "start": 19.75,
+    "end": 22.22,
+    "text": "ISN'T ALWAYS THE\nNORM IN JAPAN,"
+   },
+   {
+    "start": 22.25,
+    "end": 23.28,
+    "text": "SO GETTING\nAPPROACHED"
+   },
+   {
+    "start": 23.32,
+    "end": 24.72,
+    "text": "OUT OF NOWHERE\nCAN FEEL PRETTY"
+   },
+   {
+    "start": 24.75,
+    "end": 25.77,
+    "text": "UNEXPECTED."
+   },
+   {
+    "start": 25.8,
+    "end": 27.63,
+    "text": "MAYBE SHE THINKS\nYOU'RE CUTE."
+   },
+   {
+    "start": 27.66,
+    "end": 29.81,
+    "text": "MAYBE SHE'S\nCURIOUS ABOUT YOU."
+   },
+   {
+    "start": 29.84,
+    "end": 31.13,
+    "text": "OR MAYBE SHE'S\nESPECIALLY"
+   },
+   {
+    "start": 31.16,
+    "end": 33.5,
+    "text": "INTERESTED IN\nDATING FOREIGNERS."
+   },
+   {
+    "start": 33.53,
+    "end": 34.61,
+    "text": "THERE'S EVEN\nA SLANG"
+   },
+   {
+    "start": 34.64,
+    "end": 35.85,
+    "text": "EXPRESSION\nFOR THAT:"
+   },
+   {
+    "start": 35.89,
+    "end": 37.17,
+    "text": "GAIJIN HUNTER."
+   },
+   {
+    "start": 37.2,
+    "end": 38.96,
+    "text": "BUT DON'T JUMP\nTO CONCLUSIONS"
+   },
+   {
+    "start": 38.99,
+    "end": 40.84,
+    "text": "JUST BECAUSE\nSOMEONE ASKS FOR"
+   },
+   {
+    "start": 40.87,
+    "end": 42.61,
+    "text": "YOUR LINE OR\nINSTAGRAM."
+   },
+   {
+    "start": 42.64,
+    "end": 43.72,
+    "text": "SHE MIGHT\nSIMPLY WANT TO"
+   },
+   {
+    "start": 43.75,
+    "end": 44.67,
+    "text": "GET TO KNOW YOU."
+   },
+   {
+    "start": 44.7,
+    "end": 46.52,
+    "text": "SO HERE'S THE\nREAL QUESTION…"
+   },
+   {
+    "start": 46.55,
+    "end": 48.09,
+    "text": "IF A JAPANESE GIRL\nAPPROACHED YOU"
+   },
+   {
+    "start": 48.12,
+    "end": 49.46,
+    "text": "ON THE STREET\nAND ASKED"
+   },
+   {
+    "start": 49.5,
+    "end": 50.69,
+    "text": "FOR YOUR NUMBER,"
+   },
+   {
+    "start": 50.72,
+    "end": 51.8,
+    "text": "WHAT WOULD\nYOU SAY?"
+   }
+  ]
+ },
+ "labels": {
+  "01-hook-walk": [
+   {
+    "text": "IF A JAPANESE GIRL",
+    "fill": "#ffffff",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 990,
+    "size": 96,
+    "seconds": 5.0
+   },
+   {
+    "text": "APPROACHES YOU FIRST...",
+    "fill": "#ffd400",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1110,
+    "size": 96,
+    "seconds": 5.0
+   },
+   {
+    "text": "PAY ATTENTION!",
+    "fill": "#ff4d5e",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1230,
+    "size": 104,
+    "seconds": 5.0
+   }
+  ],
+  "04-nanpa-word": [
+   {
+    "text": "NANPA",
+    "fill": "#ffd400",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1300,
+    "size": 150,
+    "seconds": 0.9
+   }
+  ],
+  "05-first-move": [
+   {
+    "text": "SHE APPROACHES FIRST",
+    "fill": "#ffd400",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1300,
+    "size": 100,
+    "seconds": 2.0
+   }
+  ],
+  "06-gyakunan": [
+   {
+    "text": "GYAKUNAN",
+    "fill": "#ffd400",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1300,
+    "size": 150,
+    "seconds": 1.3
+   }
+  ],
+  "07-reverse": [
+   {
+    "text": "REVERSE PICKUP",
+    "fill": "#ffd400",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1300,
+    "size": 120,
+    "seconds": 1.3
+   }
+  ],
+  "15-gaijin": [
+   {
+    "text": "GAIJIN HUNTER",
+    "fill": "#ff4d5e",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1300,
+    "size": 130,
+    "seconds": 1.3
+   }
+  ],
+  "17-line": [
+   {
+    "text": "LINE OR INSTAGRAM?",
+    "fill": "#ffd400",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1300,
+    "size": 104,
+    "seconds": 1.6
+   }
+  ],
+  "21-final-point": [
+   {
+    "text": "WHAT WOULD YOU SAY?",
+    "fill": "#ffd400",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1300,
+    "size": 104,
+    "seconds": 1.5
+   }
+  ],
+  "22-ending": [
+   {
+    "text": "WOULD YOU GIVE HER",
+    "fill": "#ffffff",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1150,
+    "size": 100,
+    "seconds": 1.8
+   },
+   {
+    "text": "YOUR NUMBER?",
+    "fill": "#ffd400",
+    "stroke": "#000000",
+    "stroke_width": 12,
+    "y": 1270,
+    "size": 118,
+    "seconds": 1.8
+   }
+  ]
+ },
+ "effects": {
+  "punch": [
+   "04-nanpa-word",
+   "06-gyakunan",
+   "15-gaijin"
+  ],
+  "transitions": [
+   {
+    "section": "21-final-point",
+    "effect": "flash",
+    "frames": 4
+   }
+  ]
+ },
+ "style": {
+  "labels": {
+   "font": "Impact",
+   "font_style": "Regular"
+  },
+  "subtitles": {
+   "font": "Impact",
+   "font_style": "Regular",
+   "outline": 8,
+   "stroke_width": 10
+  },
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -6.5
+  }
+ },
+ "sfx": {
+  "enabled": false
+ },
+ "_notes": "Music: owner-supplied 'Detune' by Infraction (No Copyright Music) found in the video folder; attribution in youtube-metadata.md. Clips have no audio. No food-offering clip supplied; ending reuses the walk and pointing clips."
+}

@@ -1,0 +1,78 @@
+{
+  "_comment": "v013 Morning Transformation. Three Flow clips, three DIFFERENT women (auburn+glasses / dark bob / dark bun+bangs), so the story is three morning transformations, each girl stays herself across her own cut. Every Veo morph is jumped with a frame-accurate hard cut on a beat. 130 BPM: beat 0.4615 s. Plan: ~/.venvs/shortkit/bin/python scripts/shortkit-plan.py \"videos/v013-morning transformation/spec.json\" --strict",
+  "id": "v013-morning-transformation",
+  "title": "Morning Transformation — From Sleepy to Stunning",
+  "fps": 30,
+  "platforms": ["yt", "tiktok", "ig"],
+  "music": {
+    "style": "kawaii-pop",
+    "nominal_bpm": 130,
+    "file": "videos/v013-morning transformation/The-Bass-Trend-.mp3",
+    "allow_unlisted": true,
+    "downbeat": 0.188,
+    "gain_db": -3.0,
+    "restart_after_silence": true,
+    "licence_note": "USER-PROVIDED, LICENCE UNKNOWN (same file as v012, taken from a Roblox edit). Expect Content ID claims on YouTube; on TikTok/Reels add the sound in-app. The shared/music library has only internal placeholder tracks."
+  },
+  "sources": {
+    "A": {
+      "file": "Woman_transforms_into_leather_ou…_df77df4a.mp4",
+      "size": [720, 1280],
+      "notes": "Girl A, auburn hair + glasses, white bedroom, full body. 7.917 s 24 fps. Yawn + rub eye 0-1.6, arms-up stretch 1.6-3.8, hands in hair / hair shake 3.8-5.0, still smile 5.2-5.95. Morph frames 143-146; leather clean from frame 148 (6.167 s), hair mid-flip; peace sign ~7.0.",
+      "framings": {"wide": "fill", "face": [330, 370, 300], "mid": [230, 370, 480], "mid-push": [215, 370, 500, 240]}
+    },
+    "B": {
+      "file": "Woman_transforming_into_catgirl_…_1ee989e1.mp4",
+      "size": [720, 1280],
+      "notes": "Girl B, dark bob + bangs, pink bedroom, full body. Hair touch 0.5-2.0, big hair shake 2.0-3.0, hands on cheeks 3.0-4.46; morph 4.5-4.96; leather catgirl clean from 5.0 s; hands on hips 5.0-6.3, cat paws 6.5-7.9.",
+      "framings": {"wide": "fill", "face": [320, 360, 300], "mid": [230, 360, 470], "mid-push": [215, 360, 480, 240]}
+    },
+    "C": {
+      "file": "Woman_dancing_with_costume_change_69ad213f.mp4",
+      "size": [720, 1280],
+      "notes": "Girl C, dark hair in a bun + bangs, living room, medium shot. Waving 0-1.0, cute fists 2.0-4.96. Source already hard-switches at frame 120 (5.0 s) to the corset outfit with a closer camera; clean, kept as is. Hand at face 5.0-6.0, wink + paws 6.0-7.9.",
+      "framings": {"wide": "fill", "close": [200, 360, 520], "push": [150, 360, 640, 165]}
+    }
+  },
+  "structure": {
+    "beats_per_bar": 4,
+    "sections": [
+      {"name": "wakeA", "beats": 3, "label": null,
+       "shots": {"source": "A", "source_in": 0.2, "framing": "face"}},
+      {"name": "wakeB", "beats": 3,
+       "shots": {"source": "B", "source_in": 0.6, "framing": "mid"}},
+      {"name": "wakeC", "beats": 2,
+       "shots": {"source": "C", "source_in": 0.0, "framing": "wide"}},
+      {"name": "buildA", "beats": 7, "cuts_at": [4],
+       "shots": {"source": "A", "framings": ["wide", "mid-push"], "align": {"source_time": 5.4968, "to": "end"}}},
+      {"name": "pause", "beats": 1, "continues": true, "music": "silent",
+       "events": {"build": ["end"]}},
+      {"name": "revealA", "beats": 3, "drop": true, "events": {"section": ["start"]},
+       "shots": {"source": "A", "framing": "wide", "align": {"source_time": 6.1667, "to": "start"}}},
+      {"name": "preB", "beats": 3, "events": {"cut": ["start"]},
+       "shots": {"source": "B", "framing": "mid", "align": {"source_time": 4.4583, "to": "end"}}},
+      {"name": "revealB", "beats": 5, "cuts_at": [3], "events": {"section": ["start"]},
+       "shots": {"source": "B", "framings": ["wide", "mid-push"], "align": {"source_time": 5.0, "to": "start"}}},
+      {"name": "preC", "beats": 2, "events": {"cut": ["start"]},
+       "shots": {"source": "C", "framing": "wide", "align": {"source_time": 4.9583, "to": "end"}}},
+      {"name": "revealC", "seconds": 2.88, "events": {"section": ["start"]},
+       "shots": {"source": "C", "framing": "push", "align": {"source_time": 5.0, "to": "start"}}}
+    ]
+  },
+  "narration": {"voice": "af_bella", "speed": 1.0, "lines": [
+    {"text": "Every morning starts the same way...", "section": "wakeA", "offset": 0.15},
+    {"text": "But today... I feel different.", "section": "buildA", "offset": 0.35},
+    {"text": "Now... let's make today unforgettable.", "section": "preC", "offset": 0.05}
+  ]},
+  "subtitles": true,
+  "style": {"subtitles": {"uppercase": true, "size": 46, "margin": 0.15, "outline": 5}},
+  "sfx": {"on_cuts": false, "section_whoosh": false,
+          "prefer": {"section": "sub-impact-snap-01", "build": "reverse-chime-0.8", "cut": "whoosh-short-01"}},
+  "effects": {
+    "punch": [],
+    "transitions": [
+      {"section": "preB", "effect": "zoom_blur", "frames": 4},
+      {"section": "preC", "effect": "zoom_blur", "frames": 4}
+    ]
+  }
+}

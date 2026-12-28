@@ -1,0 +1,162 @@
+{
+ "offset": 2.12,
+ "bpm": 128.0,
+ "shots": [
+  {
+   "section": "c2_wonder",
+   "line": 24,
+   "text": "I wonder if you have controlla, uh",
+   "song": [
+    45.13,
+    46.9
+   ],
+   "video": [
+    42.9667,
+    44.8333
+   ],
+   "source": "clip4",
+   "clip_ratio": 1.59,
+   "landmarks": [
+    [
+     45.176,
+     0.496,
+     true
+    ],
+    [
+     45.306,
+     0.716,
+     true
+    ],
+    [
+     45.386,
+     0.856,
+     true
+    ],
+    [
+     45.516,
+     1.166,
+     true
+    ],
+    [
+     45.636,
+     1.276,
+     true
+    ],
+    [
+     45.756,
+     1.476,
+     true
+    ],
+    [
+     45.966,
+     1.946,
+     true
+    ],
+    [
+     46.176,
+     2.176,
+     true
+    ],
+    [
+     46.406,
+     2.466,
+     true
+    ],
+    [
+     46.686,
+     2.986,
+     true
+    ],
+    [
+     46.776,
+     3.086,
+     true
+    ],
+    [
+     46.836,
+     3.136,
+     true
+    ]
+   ],
+   "before": {
+    "source_in": 1.0,
+    "speed": 1.0,
+    "n": 12,
+    "mean_abs_ms": 311.7,
+    "rms_ms": 350.4,
+    "max_abs_ms": 593.3,
+    "p90_ms": 497.3,
+    "residual_ms": [
+     -593.3,
+     -503.3,
+     -443.3,
+     -263.3,
+     -273.3,
+     -193.3,
+     66.7,
+     86.7,
+     146.7,
+     386.7,
+     396.7,
+     386.7
+    ]
+   },
+   "after": {
+    "n": 12,
+    "mean_abs_ms": 60.1,
+    "rms_ms": 67.3,
+    "max_abs_ms": 102.0,
+    "p90_ms": 99.0,
+    "residual_ms": [
+     -96.8,
+     -50.8,
+     -18.8,
+     99.2,
+     67.2,
+     -102.0,
+     64.0,
+     38.0,
+     -92.0,
+     44.0,
+     34.0,
+     14.0
+    ]
+   },
+   "pieces": [
+    {
+     "start": 42.9667,
+     "end": 43.5667,
+     "source_in": 0.5054,
+     "speed": 1.25,
+     "n_landmarks": 5,
+     "clipped": true
+    },
+    {
+     "start": 43.5667,
+     "end": 44.1667,
+     "source_in": 1.5168,
+     "speed": 1.25,
+     "n_landmarks": 3,
+     "clipped": true,
+     "jump_s": 0.262
+    },
+    {
+     "start": 44.1667,
+     "end": 44.8333,
+     "source_in": 2.4318,
+     "speed": 1.25,
+     "n_landmarks": 4,
+     "clipped": true,
+     "jump_s": 0.165
+    }
+   ],
+   "flags": [
+    "speed limit hit"
+   ],
+   "needs_new_take": true
+  }
+ ],
+ "needs_new_take": [
+  "c2_wonder"
+ ]
+}

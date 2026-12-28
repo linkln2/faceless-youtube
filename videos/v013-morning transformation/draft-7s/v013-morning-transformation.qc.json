@@ -1,0 +1,134 @@
+{
+ "pass": true,
+ "counts": {
+  "pass": 11,
+  "warn": 1,
+  "fail": 0
+ },
+ "spec": "videos/v013-morning transformation/spec.json",
+ "export": "videos/v013-morning transformation/exports/v013-morning-transformation.mp4",
+ "project": "videos/v013-morning transformation/v013-morning-transformation.fcproj",
+ "reference": null,
+ "duration": 7.2333,
+ "shots": 2,
+ "checks": [
+  {
+   "name": "plan",
+   "status": "pass",
+   "detail": "the spec resolves with no problems"
+  },
+  {
+   "name": "plan-warnings",
+   "status": "warn",
+   "detail": "videos/v013-morning transformation/The-Bass-Trend-.mp3 has no drop_s in tracks.csv: the drop will not be placed on the 'drop' section"
+  },
+  {
+   "name": "timeline",
+   "status": "pass",
+   "detail": "2 shots on their planned frames, no holes; 0 labels, 1 music clips, 1 SFX, 0 narration lines, 0 transitions",
+   "measured": {
+    "shots": 2,
+    "labels": 0,
+    "transitions": 0,
+    "frames": 217
+   }
+  },
+  {
+   "name": "captions",
+   "status": "pass",
+   "detail": "the spec has no subtitles"
+  },
+  {
+   "name": "labels",
+   "status": "pass",
+   "detail": "labels are inside the safe area"
+  },
+  {
+   "name": "stream",
+   "status": "pass",
+   "detail": "1080x1920 30 fps h264 + aac 48000 Hz 2 ch",
+   "measured": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "expected": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   }
+  },
+  {
+   "name": "duration",
+   "status": "pass",
+   "detail": "217 frames (7.233 s); the plan is 217 frames (7.2333 s)",
+   "measured": 217,
+   "expected": 217
+  },
+  {
+   "name": "loudness",
+   "status": "pass",
+   "detail": "integrated -14.0 LUFS (target -14 ± 1)",
+   "measured": -14.0,
+   "expected": -14.0
+  },
+  {
+   "name": "true-peak",
+   "status": "pass",
+   "detail": "true peak -1.7 dBTP (max -0.9)",
+   "measured": -1.7,
+   "expected": -0.9
+  },
+  {
+   "name": "silence",
+   "status": "pass",
+   "detail": "no silence outside the planned silent sections",
+   "expected": []
+  },
+  {
+   "name": "black",
+   "status": "pass",
+   "detail": "no black frames"
+  },
+  {
+   "name": "freshness",
+   "status": "pass",
+   "detail": "the export is newer than the project and spec"
+  }
+ ],
+ "contact_sheet": {
+  "path": "videos/v013-morning transformation/exports/v013-morning-transformation.contact.jpg",
+  "columns": 6,
+  "rows": 1,
+  "labelled": true,
+  "tiles": [
+   {
+    "time": 2.767,
+    "kind": "shot",
+    "shot": 1,
+    "section": "pajamas",
+    "source": "morning",
+    "framing": "wide",
+    "tile": 1
+   },
+   {
+    "time": 6.383,
+    "kind": "shot",
+    "shot": 2,
+    "section": "reveal",
+    "source": "morning",
+    "framing": "wide",
+    "tile": 2
+   }
+  ]
+ },
+ "checked_at": "2026-11-19T13:41:41"
+}

@@ -1,0 +1,124 @@
+{
+ "lines": {
+  "vo_02.wav": {
+   "line": 2,
+   "text": "Starting in Tokyo, we're sailing north to Muroran, in Hokkaido,",
+   "spoken": "Starting in Tokyo, we're sailing north to Muroran, in Hokkaido,",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "205ca922962cbae2",
+   "duration": 3.81
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "then heading to Sakata,",
+   "spoken": "then heading to Sakata,",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "5c450121aa06c37f",
+   "duration": 1.421
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "and beautiful Kanazawa.",
+   "spoken": "and beautiful Kanazawa.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "b16430f721473e1a",
+   "duration": 1.374
+  },
+  "vo_05.wav": {
+   "line": 5,
+   "text": "Next, we're crossing the sea to Busan, in South Korea!",
+   "spoken": "Next, we're crossing the sea to Busan, in South Korea!",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "4c9168afdc12b30e",
+   "duration": 3.058
+  },
+  "vo_06.wav": {
+   "line": 6,
+   "text": "I can't wait to explore the city and try some amazing Korean food.",
+   "spoken": "I can't wait to explore the city and try some amazing Korean food.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "8c0ba82af8f0094a",
+   "duration": 3.84
+  },
+  "vo_07.wav": {
+   "line": 7,
+   "text": "Then it's back to Japan, with stops in Yatsushiro,",
+   "spoken": "Then it's back to Japan, with stops in Yatsushiro,",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "7dd08aa2e21a0120",
+   "duration": 3.055
+  },
+  "vo_08.wav": {
+   "line": 8,
+   "text": "then on to Kochi,",
+   "spoken": "then on to Kochi,",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "713732073318945f",
+   "duration": 1.234
+  },
+  "vo_09.wav": {
+   "line": 9,
+   "text": "and Osaka,",
+   "spoken": "and Osaka,",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "23d6223948cc58bf",
+   "duration": 0.843
+  },
+  "vo_10.wav": {
+   "line": 10,
+   "text": "before we finally return to Tokyo.",
+   "spoken": "before we finally return to Tokyo.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "604c2bfdcf60e151",
+   "duration": 2.07
+  },
+  "vo_11.wav": {
+   "line": 11,
+   "text": "Nine port calls, two countries, and so many new places to discover.",
+   "spoken": "Nine port calls, two countries, and so many new places to discover.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "54135846df7c3386",
+   "duration": 4.178
+  },
+  "vo_12.wav": {
+   "line": 12,
+   "text": "This is going to be unforgettable!",
+   "spoken": "This is going to be unforgettable!",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "cc191e9a4b641d98",
+   "duration": 1.786
+  },
+  "vo_13.wav": {
+   "line": 13,
+   "text": "First stop, Muroran in Hokkaido! I can't wait to show you around.",
+   "spoken": "First stop, Muroran in Hokkaido! I can't wait to show you around.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "7973ae508316832e",
+   "duration": 3.712
+  }
+ }
+}

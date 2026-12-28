@@ -1,0 +1,3102 @@
+{
+ "version": 1,
+ "song": "/Users/Codes/faceless-youtube/videos/v017-controlla-extended/Controlla - Tera Kòrá.mp3",
+ "section": [
+  0.0,
+  62.0
+ ],
+ "stem": "/Users/Codes/faceless-youtube/videos/v017-controlla-extended/song/stems/573e8b02227d/vocals.wav",
+ "stem_start": 0.0,
+ "bpm": 128.0,
+ "beats": [
+  0.246,
+  0.714,
+  1.183,
+  1.652,
+  2.121,
+  2.589,
+  3.058,
+  3.527,
+  3.996,
+  4.464,
+  4.933,
+  5.402,
+  5.871,
+  6.339,
+  6.808,
+  7.277,
+  7.746,
+  8.214,
+  8.683,
+  9.152,
+  9.621,
+  10.089,
+  10.558,
+  11.027,
+  11.496,
+  11.964,
+  12.433,
+  12.902,
+  13.371,
+  13.839,
+  14.308,
+  14.777,
+  15.246,
+  15.714,
+  16.183,
+  16.652,
+  17.121,
+  17.589,
+  18.058,
+  18.527,
+  18.996,
+  19.464,
+  19.933,
+  20.402,
+  20.871,
+  21.339,
+  21.808,
+  22.277,
+  22.746,
+  23.214,
+  23.683,
+  24.152,
+  24.621,
+  25.089,
+  25.558,
+  26.027,
+  26.496,
+  26.964,
+  27.433,
+  27.902,
+  28.371,
+  28.839,
+  29.308,
+  29.777,
+  30.246,
+  30.714,
+  31.183,
+  31.652,
+  32.121,
+  32.589,
+  33.058,
+  33.527,
+  33.996,
+  34.464,
+  34.933,
+  35.402,
+  35.871,
+  36.339,
+  36.808,
+  37.277,
+  37.746,
+  38.214,
+  38.683,
+  39.152,
+  39.621,
+  40.089,
+  40.558,
+  41.027,
+  41.496,
+  41.964,
+  42.433,
+  42.902,
+  43.371,
+  43.839,
+  44.308,
+  44.777,
+  45.246,
+  45.714,
+  46.183,
+  46.652,
+  47.121,
+  47.589,
+  48.058,
+  48.527,
+  48.996,
+  49.464,
+  49.933,
+  50.402,
+  50.871,
+  51.339,
+  51.808,
+  52.277,
+  52.746,
+  53.214,
+  53.683,
+  54.152,
+  54.621,
+  55.089,
+  55.558,
+  56.027,
+  56.496,
+  56.964,
+  57.433,
+  57.902,
+  58.371,
+  58.839,
+  59.308,
+  59.777,
+  60.246,
+  60.714,
+  61.183,
+  61.652
+ ],
+ "downbeats": [
+  0.246,
+  2.121,
+  3.996,
+  5.871,
+  7.746,
+  9.621,
+  11.496,
+  13.371,
+  15.246,
+  17.121,
+  18.996,
+  20.871,
+  22.746,
+  24.621,
+  26.496,
+  28.371,
+  30.246,
+  32.121,
+  33.996,
+  35.871,
+  37.746,
+  39.621,
+  41.496,
+  43.371,
+  45.246,
+  47.121,
+  48.996,
+  50.871,
+  52.746,
+  54.621,
+  56.496,
+  58.371,
+  60.246
+ ],
+ "bursts": [
+  [
+   5.37,
+   6.37
+  ],
+  [
+   6.77,
+   7.53
+  ],
+  [
+   8.66,
+   9.37
+  ],
+  [
+   10.47,
+   11.04
+  ],
+  [
+   12.42,
+   13.03
+  ],
+  [
+   13.14,
+   15.02
+  ],
+  [
+   15.15,
+   15.85
+  ],
+  [
+   15.95,
+   16.54
+  ],
+  [
+   16.65,
+   16.9
+  ],
+  [
+   17.01,
+   18.79
+  ],
+  [
+   18.99,
+   20.73
+  ],
+  [
+   20.87,
+   21.22
+  ],
+  [
+   21.34,
+   22.53
+  ],
+  [
+   22.76,
+   23.59
+  ],
+  [
+   23.69,
+   24.04
+  ],
+  [
+   24.15,
+   24.4
+  ],
+  [
+   24.53,
+   26.29
+  ],
+  [
+   26.5,
+   28.17
+  ],
+  [
+   28.37,
+   28.72
+  ],
+  [
+   28.84,
+   29.08
+  ],
+  [
+   29.29,
+   29.64
+  ],
+  [
+   29.74,
+   29.99
+  ],
+  [
+   30.17,
+   30.39
+  ],
+  [
+   30.49,
+   31.52
+  ],
+  [
+   31.66,
+   31.9
+  ],
+  [
+   32.01,
+   33.4
+  ],
+  [
+   33.52,
+   33.78
+  ],
+  [
+   33.97,
+   34.82
+  ],
+  [
+   34.95,
+   35.34
+  ],
+  [
+   35.63,
+   37.15
+  ],
+  [
+   37.26,
+   37.97
+  ],
+  [
+   38.1,
+   39.38
+  ],
+  [
+   39.52,
+   41.73
+  ],
+  [
+   41.85,
+   44.98
+  ],
+  [
+   45.13,
+   46.57
+  ],
+  [
+   46.67,
+   46.9
+  ],
+  [
+   47.02,
+   48.77
+  ],
+  [
+   48.97,
+   50.67
+  ],
+  [
+   50.87,
+   51.24
+  ],
+  [
+   51.34,
+   52.52
+  ],
+  [
+   52.75,
+   54.41
+  ],
+  [
+   54.52,
+   56.28
+  ],
+  [
+   56.49,
+   58.15
+  ],
+  [
+   58.38,
+   58.74
+  ],
+  [
+   58.84,
+   59.09
+  ],
+  [
+   59.3,
+   60.07
+  ],
+  [
+   60.17,
+   60.39
+  ],
+  [
+   60.49,
+   61.52
+  ],
+  [
+   61.66,
+   61.9
+  ]
+ ],
+ "burst_text": [
+  "Marias!",
+  "Freesia Cadet.",
+  "Ladies!",
+  "You ready?",
+  "Bad songs?",
+  "♪ Turn that wrong gal ♪ ♪ Turn that wrong ♪",
+  "I won't let you off.",
+  "Contrula",
+  "",
+  "The way you just control bumper, huh?",
+  "",
+  "- ",
+  "",
+  "",
+  "",
+  "",
+  "I want to see your control bumper!",
+  "Why don't come down all of that, huh?",
+  "This is it, bro.",
+  "",
+  "FACE IT BRUH!",
+  "No!",
+  "Shut the f-",
+  "Because this time electric",
+  "Uh!",
+  "The same path gal, where you get it?",
+  "Ugh!",
+  "",
+  "On this.",
+  "Big boompak y'all just wait and stick",
+  "Be so bad fun.",
+  "They're asking for you all in Hong Kong.",
+  "The way you do it in a random you get an iPhone now",
+  "Not no samsangi put you in a mansion or pack a malfunction. Ayy girl!",
+  "I wonder if you have controller",
+  "Uh!",
+  "The way you desk control, Bumpa!",
+  "",
+  "",
+  "I'm not gonna",
+  "- ",
+  "I want to see you control bumper",
+  "",
+  "Let's get back up.",
+  "",
+  "Vs. Hapha!",
+  "Shut the fk up!",
+  "because this time electric",
+  "Uh!"
+ ],
+ "phrases": [
+  {
+   "line": 3,
+   "text": "Yuh ready?",
+   "start": 10.47,
+   "end": 11.04
+  },
+  {
+   "line": 4,
+   "text": "Bad songs",
+   "start": 12.42,
+   "end": 13.03
+  },
+  {
+   "line": 5,
+   "text": "Turn around gyal",
+   "start": 13.14,
+   "end": 14.156
+  },
+  {
+   "line": 6,
+   "text": "Turn around",
+   "start": 14.156,
+   "end": 15.02
+  },
+  {
+   "line": 7,
+   "text": "I wonder if you have controlla, uh",
+   "start": 15.15,
+   "end": 16.9
+  },
+  {
+   "line": 8,
+   "text": "Di way you does control bumpa, uh",
+   "start": 17.01,
+   "end": 18.79
+  },
+  {
+   "line": 9,
+   "text": "Whine down, come down anlé sa, uh",
+   "start": 18.99,
+   "end": 20.73
+  },
+  {
+   "line": 10,
+   "text": "Féséy brap on di anaconda",
+   "start": 20.87,
+   "end": 22.53
+  },
+  {
+   "line": 11,
+   "text": "Coulda, coulda carnival di club or a bar, uh",
+   "start": 22.76,
+   "end": 24.4
+  },
+  {
+   "line": 12,
+   "text": "I want to see you control bumpa, uh",
+   "start": 24.53,
+   "end": 26.29
+  },
+  {
+   "line": 13,
+   "text": "Whine down, come down anlé sa, uh",
+   "start": 26.5,
+   "end": 28.17
+  },
+  {
+   "line": 14,
+   "text": "Féséy brap, uh, féséy brap now",
+   "start": 28.37,
+   "end": 29.99
+  },
+  {
+   "line": 15,
+   "text": "Shock dem 'cause di style electric, uh",
+   "start": 30.17,
+   "end": 31.9
+  },
+  {
+   "line": 16,
+   "text": "Di style bad, gyal, weh you get it? Uh",
+   "start": 32.01,
+   "end": 33.78
+  },
+  {
+   "line": 17,
+   "text": "Bend over, push back pon dis",
+   "start": 33.97,
+   "end": 34.82
+  },
+  {
+   "line": 18,
+   "text": "Big bumpa gyal, just whine and stick",
+   "start": 34.95,
+   "end": 37.15
+  },
+  {
+   "line": 19,
+   "text": "Piss ou bad fum",
+   "start": 37.26,
+   "end": 37.97
+  },
+  {
+   "line": 20,
+   "text": "They asking for you all in Hong Kong",
+   "start": 38.1,
+   "end": 39.38
+  },
+  {
+   "line": 21,
+   "text": "Di way you do it ah no random",
+   "start": 39.52,
+   "end": 40.576
+  },
+  {
+   "line": 22,
+   "text": "You getting iPhone now, not no Samsung",
+   "start": 40.576,
+   "end": 41.73
+  },
+  {
+   "line": 23,
+   "text": "He put you in a mansion ou paka malfunction",
+   "start": 41.85,
+   "end": 44.98
+  },
+  {
+   "line": 24,
+   "text": "I wonder if you have controlla, uh",
+   "start": 45.13,
+   "end": 46.9
+  },
+  {
+   "line": 25,
+   "text": "Di way you does control bumpa, uh",
+   "start": 47.02,
+   "end": 48.77
+  },
+  {
+   "line": 26,
+   "text": "Whine down, come down anlé sa, uh",
+   "start": 48.97,
+   "end": 50.67
+  },
+  {
+   "line": 27,
+   "text": "Féséy brap on di anaconda",
+   "start": 50.87,
+   "end": 52.52
+  },
+  {
+   "line": 28,
+   "text": "Coulda, coulda carnival di club or a bar, uh",
+   "start": 52.75,
+   "end": 54.41
+  },
+  {
+   "line": 29,
+   "text": "I want to see you control bumpa, uh",
+   "start": 54.52,
+   "end": 56.28
+  },
+  {
+   "line": 30,
+   "text": "Whine down, come down anlé sa, uh",
+   "start": 56.49,
+   "end": 58.15
+  },
+  {
+   "line": 31,
+   "text": "Féséy brap, uh, féséy brap now",
+   "start": 58.38,
+   "end": 60.39
+  }
+ ],
+ "words": [
+  {
+   "text": "Yuh",
+   "start": 10.47,
+   "end": 10.626,
+   "source": "interpolated",
+   "locked": false,
+   "line": 3
+  },
+  {
+   "text": "ready?",
+   "start": 10.626,
+   "end": 11.04,
+   "source": "interpolated",
+   "locked": false,
+   "line": 3
+  },
+  {
+   "text": "Bad",
+   "start": 12.42,
+   "end": 12.676,
+   "source": "whisper",
+   "locked": false,
+   "line": 4
+  },
+  {
+   "text": "songs",
+   "start": 12.676,
+   "end": 13.03,
+   "source": "whisper",
+   "locked": false,
+   "line": 4
+  },
+  {
+   "text": "Turn",
+   "start": 13.14,
+   "end": 13.386,
+   "source": "whisper",
+   "locked": false,
+   "line": 5
+  },
+  {
+   "text": "around",
+   "start": 13.386,
+   "end": 13.836,
+   "source": "whisper",
+   "locked": false,
+   "line": 5
+  },
+  {
+   "text": "gyal",
+   "start": 13.836,
+   "end": 14.156,
+   "source": "whisper",
+   "locked": false,
+   "line": 5
+  },
+  {
+   "text": "Turn",
+   "start": 14.156,
+   "end": 14.456,
+   "source": "whisper",
+   "locked": false,
+   "line": 6
+  },
+  {
+   "text": "around",
+   "start": 14.456,
+   "end": 15.02,
+   "source": "whisper",
+   "locked": false,
+   "line": 6
+  },
+  {
+   "text": "I",
+   "start": 15.15,
+   "end": 15.296,
+   "source": "whisper",
+   "locked": false,
+   "line": 7
+  },
+  {
+   "text": "wonder",
+   "start": 15.296,
+   "end": 15.516,
+   "source": "whisper",
+   "locked": false,
+   "line": 7
+  },
+  {
+   "text": "if",
+   "start": 15.516,
+   "end": 15.626,
+   "source": "whisper",
+   "locked": false,
+   "line": 7
+  },
+  {
+   "text": "you",
+   "start": 15.626,
+   "end": 15.736,
+   "source": "whisper",
+   "locked": false,
+   "line": 7
+  },
+  {
+   "text": "have",
+   "start": 15.736,
+   "end": 16.176,
+   "source": "whisper",
+   "locked": false,
+   "line": 7
+  },
+  {
+   "text": "controlla,",
+   "start": 16.176,
+   "end": 16.726,
+   "source": "whisper",
+   "locked": false,
+   "line": 7
+  },
+  {
+   "text": "uh",
+   "start": 16.726,
+   "end": 16.9,
+   "source": "interpolated",
+   "locked": false,
+   "line": 7
+  },
+  {
+   "text": "Di",
+   "start": 17.01,
+   "end": 17.196,
+   "source": "interpolated",
+   "locked": false,
+   "line": 8
+  },
+  {
+   "text": "way",
+   "start": 17.196,
+   "end": 17.376,
+   "source": "whisper",
+   "locked": false,
+   "line": 8
+  },
+  {
+   "text": "you",
+   "start": 17.376,
+   "end": 17.616,
+   "source": "whisper",
+   "locked": false,
+   "line": 8
+  },
+  {
+   "text": "does",
+   "start": 17.616,
+   "end": 17.816,
+   "source": "interpolated",
+   "locked": false,
+   "line": 8
+  },
+  {
+   "text": "control",
+   "start": 17.816,
+   "end": 18.156,
+   "source": "whisper",
+   "locked": false,
+   "line": 8
+  },
+  {
+   "text": "bumpa,",
+   "start": 18.156,
+   "end": 18.566,
+   "source": "whisper",
+   "locked": false,
+   "line": 8
+  },
+  {
+   "text": "uh",
+   "start": 18.566,
+   "end": 18.79,
+   "source": "interpolated",
+   "locked": false,
+   "line": 8
+  },
+  {
+   "text": "Whine",
+   "start": 18.99,
+   "end": 19.266,
+   "source": "whisper",
+   "locked": false,
+   "line": 9
+  },
+  {
+   "text": "down,",
+   "start": 19.266,
+   "end": 19.496,
+   "source": "whisper",
+   "locked": false,
+   "line": 9
+  },
+  {
+   "text": "come",
+   "start": 19.496,
+   "end": 19.966,
+   "source": "whisper",
+   "locked": false,
+   "line": 9
+  },
+  {
+   "text": "down",
+   "start": 19.966,
+   "end": 20.086,
+   "source": "whisper",
+   "locked": false,
+   "line": 9
+  },
+  {
+   "text": "anlé",
+   "start": 20.086,
+   "end": 20.446,
+   "source": "whisper",
+   "locked": false,
+   "line": 9
+  },
+  {
+   "text": "sa,",
+   "start": 20.446,
+   "end": 20.526,
+   "source": "interpolated",
+   "locked": false,
+   "line": 9
+  },
+  {
+   "text": "uh",
+   "start": 20.526,
+   "end": 20.73,
+   "source": "interpolated",
+   "locked": false,
+   "line": 9
+  },
+  {
+   "text": "Féséy",
+   "start": 20.87,
+   "end": 21.156,
+   "source": "whisper",
+   "locked": false,
+   "line": 10
+  },
+  {
+   "text": "brap",
+   "start": 21.156,
+   "end": 21.606,
+   "source": "interpolated",
+   "locked": false,
+   "line": 10
+  },
+  {
+   "text": "on",
+   "start": 21.606,
+   "end": 21.716,
+   "source": "interpolated",
+   "locked": false,
+   "line": 10
+  },
+  {
+   "text": "di",
+   "start": 21.716,
+   "end": 21.846,
+   "source": "interpolated",
+   "locked": false,
+   "line": 10
+  },
+  {
+   "text": "anaconda",
+   "start": 21.846,
+   "end": 22.53,
+   "source": "interpolated",
+   "locked": false,
+   "line": 10
+  },
+  {
+   "text": "Coulda,",
+   "start": 22.76,
+   "end": 23.016,
+   "source": "whisper",
+   "locked": false,
+   "line": 11
+  },
+  {
+   "text": "coulda",
+   "start": 23.016,
+   "end": 23.236,
+   "source": "whisper",
+   "locked": false,
+   "line": 11
+  },
+  {
+   "text": "carnival",
+   "start": 23.236,
+   "end": 23.496,
+   "source": "whisper",
+   "locked": false,
+   "line": 11
+  },
+  {
+   "text": "di",
+   "start": 23.496,
+   "end": 23.706,
+   "source": "interpolated",
+   "locked": false,
+   "line": 11
+  },
+  {
+   "text": "club",
+   "start": 23.706,
+   "end": 23.836,
+   "source": "interpolated",
+   "locked": false,
+   "line": 11
+  },
+  {
+   "text": "or",
+   "start": 23.836,
+   "end": 23.956,
+   "source": "whisper",
+   "locked": false,
+   "line": 11
+  },
+  {
+   "text": "a",
+   "start": 23.956,
+   "end": 24.176,
+   "source": "interpolated",
+   "locked": false,
+   "line": 11
+  },
+  {
+   "text": "bar,",
+   "start": 24.176,
+   "end": 24.256,
+   "source": "whisper",
+   "locked": false,
+   "line": 11
+  },
+  {
+   "text": "uh",
+   "start": 24.256,
+   "end": 24.4,
+   "source": "interpolated",
+   "locked": false,
+   "line": 11
+  },
+  {
+   "text": "I",
+   "start": 24.53,
+   "end": 24.676,
+   "source": "whisper",
+   "locked": false,
+   "line": 12
+  },
+  {
+   "text": "want",
+   "start": 24.676,
+   "end": 24.906,
+   "source": "whisper",
+   "locked": false,
+   "line": 12
+  },
+  {
+   "text": "to",
+   "start": 24.906,
+   "end": 25.146,
+   "source": "whisper",
+   "locked": false,
+   "line": 12
+  },
+  {
+   "text": "see",
+   "start": 25.146,
+   "end": 25.306,
+   "source": "whisper",
+   "locked": false,
+   "line": 12
+  },
+  {
+   "text": "you",
+   "start": 25.306,
+   "end": 25.426,
+   "source": "whisper",
+   "locked": false,
+   "line": 12
+  },
+  {
+   "text": "control",
+   "start": 25.426,
+   "end": 25.816,
+   "source": "whisper",
+   "locked": false,
+   "line": 12
+  },
+  {
+   "text": "bumpa,",
+   "start": 25.816,
+   "end": 26.046,
+   "source": "whisper",
+   "locked": false,
+   "line": 12
+  },
+  {
+   "text": "uh",
+   "start": 26.046,
+   "end": 26.29,
+   "source": "interpolated",
+   "locked": false,
+   "line": 12
+  },
+  {
+   "text": "Whine",
+   "start": 26.5,
+   "end": 26.846,
+   "source": "whisper",
+   "locked": false,
+   "line": 13
+  },
+  {
+   "text": "down,",
+   "start": 26.846,
+   "end": 27.006,
+   "source": "whisper",
+   "locked": false,
+   "line": 13
+  },
+  {
+   "text": "come",
+   "start": 27.006,
+   "end": 27.316,
+   "source": "whisper",
+   "locked": false,
+   "line": 13
+  },
+  {
+   "text": "down",
+   "start": 27.316,
+   "end": 27.446,
+   "source": "whisper",
+   "locked": false,
+   "line": 13
+  },
+  {
+   "text": "anlé",
+   "start": 27.446,
+   "end": 27.956,
+   "source": "interpolated",
+   "locked": false,
+   "line": 13
+  },
+  {
+   "text": "sa,",
+   "start": 27.956,
+   "end": 28.036,
+   "source": "whisper",
+   "locked": false,
+   "line": 13
+  },
+  {
+   "text": "uh",
+   "start": 28.036,
+   "end": 28.17,
+   "source": "interpolated",
+   "locked": false,
+   "line": 13
+  },
+  {
+   "text": "Féséy",
+   "start": 28.37,
+   "end": 28.636,
+   "source": "interpolated",
+   "locked": false,
+   "line": 14
+  },
+  {
+   "text": "brap,",
+   "start": 28.636,
+   "end": 28.856,
+   "source": "interpolated",
+   "locked": false,
+   "line": 14
+  },
+  {
+   "text": "uh,",
+   "start": 28.856,
+   "end": 29.316,
+   "source": "interpolated",
+   "locked": false,
+   "line": 14
+  },
+  {
+   "text": "féséy",
+   "start": 29.316,
+   "end": 29.566,
+   "source": "interpolated",
+   "locked": false,
+   "line": 14
+  },
+  {
+   "text": "brap",
+   "start": 29.566,
+   "end": 29.786,
+   "source": "whisper",
+   "locked": false,
+   "line": 14
+  },
+  {
+   "text": "now",
+   "start": 29.786,
+   "end": 29.99,
+   "source": "whisper",
+   "locked": false,
+   "line": 14
+  },
+  {
+   "text": "Shock",
+   "start": 30.17,
+   "end": 30.306,
+   "source": "whisper",
+   "locked": false,
+   "line": 15
+  },
+  {
+   "text": "dem",
+   "start": 30.306,
+   "end": 30.516,
+   "source": "whisper",
+   "locked": false,
+   "line": 15
+  },
+  {
+   "text": "'cause",
+   "start": 30.516,
+   "end": 30.866,
+   "source": "whisper",
+   "locked": false,
+   "line": 15
+  },
+  {
+   "text": "di",
+   "start": 30.866,
+   "end": 30.996,
+   "source": "interpolated",
+   "locked": false,
+   "line": 15
+  },
+  {
+   "text": "style",
+   "start": 30.996,
+   "end": 31.326,
+   "source": "whisper",
+   "locked": false,
+   "line": 15
+  },
+  {
+   "text": "electric,",
+   "start": 31.326,
+   "end": 31.746,
+   "source": "whisper",
+   "locked": false,
+   "line": 15
+  },
+  {
+   "text": "uh",
+   "start": 31.746,
+   "end": 31.9,
+   "source": "interpolated",
+   "locked": false,
+   "line": 15
+  },
+  {
+   "text": "Di",
+   "start": 32.01,
+   "end": 32.176,
+   "source": "interpolated",
+   "locked": false,
+   "line": 16
+  },
+  {
+   "text": "style",
+   "start": 32.176,
+   "end": 32.586,
+   "source": "whisper",
+   "locked": false,
+   "line": 16
+  },
+  {
+   "text": "bad,",
+   "start": 32.586,
+   "end": 32.646,
+   "source": "whisper",
+   "locked": false,
+   "line": 16
+  },
+  {
+   "text": "gyal,",
+   "start": 32.646,
+   "end": 32.896,
+   "source": "whisper",
+   "locked": false,
+   "line": 16
+  },
+  {
+   "text": "weh",
+   "start": 32.896,
+   "end": 33.066,
+   "source": "whisper",
+   "locked": false,
+   "line": 16
+  },
+  {
+   "text": "you",
+   "start": 33.066,
+   "end": 33.166,
+   "source": "whisper",
+   "locked": false,
+   "line": 16
+  },
+  {
+   "text": "get",
+   "start": 33.166,
+   "end": 33.326,
+   "source": "whisper",
+   "locked": false,
+   "line": 16
+  },
+  {
+   "text": "it?",
+   "start": 33.326,
+   "end": 33.546,
+   "source": "whisper",
+   "locked": false,
+   "line": 16
+  },
+  {
+   "text": "Uh",
+   "start": 33.546,
+   "end": 33.78,
+   "source": "interpolated",
+   "locked": false,
+   "line": 16
+  },
+  {
+   "text": "Bend",
+   "start": 33.97,
+   "end": 34.116,
+   "source": "whisper",
+   "locked": false,
+   "line": 17
+  },
+  {
+   "text": "over,",
+   "start": 34.116,
+   "end": 34.356,
+   "source": "whisper",
+   "locked": false,
+   "line": 17
+  },
+  {
+   "text": "push",
+   "start": 34.356,
+   "end": 34.506,
+   "source": "whisper",
+   "locked": false,
+   "line": 17
+  },
+  {
+   "text": "back",
+   "start": 34.506,
+   "end": 34.616,
+   "source": "whisper",
+   "locked": false,
+   "line": 17
+  },
+  {
+   "text": "pon",
+   "start": 34.616,
+   "end": 34.746,
+   "source": "whisper",
+   "locked": false,
+   "line": 17
+  },
+  {
+   "text": "dis",
+   "start": 34.746,
+   "end": 34.82,
+   "source": "whisper",
+   "locked": false,
+   "line": 17
+  },
+  {
+   "text": "Big",
+   "start": 34.95,
+   "end": 35.206,
+   "source": "interpolated",
+   "locked": false,
+   "line": 18
+  },
+  {
+   "text": "bumpa",
+   "start": 35.206,
+   "end": 35.856,
+   "source": "whisper",
+   "locked": false,
+   "line": 18
+  },
+  {
+   "text": "gyal,",
+   "start": 35.856,
+   "end": 35.986,
+   "source": "whisper",
+   "locked": false,
+   "line": 18
+  },
+  {
+   "text": "just",
+   "start": 35.986,
+   "end": 36.346,
+   "source": "whisper",
+   "locked": false,
+   "line": 18
+  },
+  {
+   "text": "whine",
+   "start": 36.346,
+   "end": 36.606,
+   "source": "whisper",
+   "locked": false,
+   "line": 18
+  },
+  {
+   "text": "and",
+   "start": 36.606,
+   "end": 36.826,
+   "source": "whisper",
+   "locked": false,
+   "line": 18
+  },
+  {
+   "text": "stick",
+   "start": 36.826,
+   "end": 37.15,
+   "source": "whisper",
+   "locked": false,
+   "line": 18
+  },
+  {
+   "text": "Piss",
+   "start": 37.26,
+   "end": 37.406,
+   "source": "interpolated",
+   "locked": false,
+   "line": 19
+  },
+  {
+   "text": "ou",
+   "start": 37.406,
+   "end": 37.526,
+   "source": "whisper",
+   "locked": false,
+   "line": 19
+  },
+  {
+   "text": "bad",
+   "start": 37.526,
+   "end": 37.756,
+   "source": "whisper",
+   "locked": false,
+   "line": 19
+  },
+  {
+   "text": "fum",
+   "start": 37.756,
+   "end": 37.97,
+   "source": "whisper",
+   "locked": false,
+   "line": 19
+  },
+  {
+   "text": "They",
+   "start": 38.1,
+   "end": 38.246,
+   "source": "whisper",
+   "locked": false,
+   "line": 20
+  },
+  {
+   "text": "asking",
+   "start": 38.246,
+   "end": 38.496,
+   "source": "whisper",
+   "locked": false,
+   "line": 20
+  },
+  {
+   "text": "for",
+   "start": 38.496,
+   "end": 38.716,
+   "source": "whisper",
+   "locked": false,
+   "line": 20
+  },
+  {
+   "text": "you",
+   "start": 38.716,
+   "end": 38.826,
+   "source": "whisper",
+   "locked": false,
+   "line": 20
+  },
+  {
+   "text": "all",
+   "start": 38.826,
+   "end": 38.976,
+   "source": "whisper",
+   "locked": false,
+   "line": 20
+  },
+  {
+   "text": "in",
+   "start": 38.976,
+   "end": 39.156,
+   "source": "whisper",
+   "locked": false,
+   "line": 20
+  },
+  {
+   "text": "Hong",
+   "start": 39.156,
+   "end": 39.306,
+   "source": "whisper",
+   "locked": false,
+   "line": 20
+  },
+  {
+   "text": "Kong",
+   "start": 39.306,
+   "end": 39.38,
+   "source": "whisper",
+   "locked": false,
+   "line": 20
+  },
+  {
+   "text": "Di",
+   "start": 39.52,
+   "end": 39.656,
+   "source": "interpolated",
+   "locked": false,
+   "line": 21
+  },
+  {
+   "text": "way",
+   "start": 39.656,
+   "end": 39.776,
+   "source": "whisper",
+   "locked": false,
+   "line": 21
+  },
+  {
+   "text": "you",
+   "start": 39.776,
+   "end": 39.886,
+   "source": "whisper",
+   "locked": false,
+   "line": 21
+  },
+  {
+   "text": "do",
+   "start": 39.886,
+   "end": 39.976,
+   "source": "whisper",
+   "locked": false,
+   "line": 21
+  },
+  {
+   "text": "it",
+   "start": 39.976,
+   "end": 40.116,
+   "source": "whisper",
+   "locked": false,
+   "line": 21
+  },
+  {
+   "text": "ah",
+   "start": 40.116,
+   "end": 40.216,
+   "source": "whisper",
+   "locked": false,
+   "line": 21
+  },
+  {
+   "text": "no",
+   "start": 40.216,
+   "end": 40.376,
+   "source": "interpolated",
+   "locked": false,
+   "line": 21
+  },
+  {
+   "text": "random",
+   "start": 40.376,
+   "end": 40.576,
+   "source": "whisper",
+   "locked": false,
+   "line": 21
+  },
+  {
+   "text": "You",
+   "start": 40.576,
+   "end": 40.716,
+   "source": "whisper",
+   "locked": false,
+   "line": 22
+  },
+  {
+   "text": "getting",
+   "start": 40.716,
+   "end": 40.891,
+   "source": "whisper",
+   "locked": false,
+   "line": 22
+  },
+  {
+   "text": "iPhone",
+   "start": 40.891,
+   "end": 41.286,
+   "source": "whisper",
+   "locked": false,
+   "line": 22
+  },
+  {
+   "text": "now,",
+   "start": 41.286,
+   "end": 41.366,
+   "source": "whisper",
+   "locked": false,
+   "line": 22
+  },
+  {
+   "text": "not",
+   "start": 41.366,
+   "end": 41.436,
+   "source": "interpolated",
+   "locked": false,
+   "line": 22
+  },
+  {
+   "text": "no",
+   "start": 41.436,
+   "end": 41.536,
+   "source": "interpolated",
+   "locked": false,
+   "line": 22
+  },
+  {
+   "text": "Samsung",
+   "start": 41.536,
+   "end": 41.73,
+   "source": "interpolated",
+   "locked": false,
+   "line": 22
+  },
+  {
+   "text": "He",
+   "start": 41.85,
+   "end": 42.086,
+   "source": "interpolated",
+   "locked": false,
+   "line": 23
+  },
+  {
+   "text": "put",
+   "start": 42.086,
+   "end": 42.246,
+   "source": "interpolated",
+   "locked": false,
+   "line": 23
+  },
+  {
+   "text": "you",
+   "start": 42.246,
+   "end": 42.566,
+   "source": "interpolated",
+   "locked": false,
+   "line": 23
+  },
+  {
+   "text": "in",
+   "start": 42.566,
+   "end": 42.806,
+   "source": "whisper",
+   "locked": false,
+   "line": 23
+  },
+  {
+   "text": "a",
+   "start": 42.806,
+   "end": 43.026,
+   "source": "whisper",
+   "locked": false,
+   "line": 23
+  },
+  {
+   "text": "mansion",
+   "start": 43.026,
+   "end": 43.616,
+   "source": "whisper",
+   "locked": false,
+   "line": 23
+  },
+  {
+   "text": "ou",
+   "start": 43.616,
+   "end": 43.726,
+   "source": "whisper",
+   "locked": false,
+   "line": 23
+  },
+  {
+   "text": "paka",
+   "start": 43.726,
+   "end": 44.316,
+   "source": "whisper",
+   "locked": false,
+   "line": 23
+  },
+  {
+   "text": "malfunction",
+   "start": 44.316,
+   "end": 44.98,
+   "source": "whisper",
+   "locked": false,
+   "line": 23
+  },
+  {
+   "text": "I",
+   "start": 45.13,
+   "end": 45.306,
+   "source": "whisper",
+   "locked": false,
+   "line": 24
+  },
+  {
+   "text": "wonder",
+   "start": 45.306,
+   "end": 45.516,
+   "source": "whisper",
+   "locked": false,
+   "line": 24
+  },
+  {
+   "text": "if",
+   "start": 45.516,
+   "end": 45.756,
+   "source": "whisper",
+   "locked": false,
+   "line": 24
+  },
+  {
+   "text": "you",
+   "start": 45.756,
+   "end": 45.966,
+   "source": "whisper",
+   "locked": false,
+   "line": 24
+  },
+  {
+   "text": "have",
+   "start": 45.966,
+   "end": 46.176,
+   "source": "whisper",
+   "locked": false,
+   "line": 24
+  },
+  {
+   "text": "controlla,",
+   "start": 46.176,
+   "end": 46.686,
+   "source": "whisper",
+   "locked": false,
+   "line": 24
+  },
+  {
+   "text": "uh",
+   "start": 46.686,
+   "end": 46.9,
+   "source": "interpolated",
+   "locked": false,
+   "line": 24
+  },
+  {
+   "text": "Di",
+   "start": 47.02,
+   "end": 47.166,
+   "source": "interpolated",
+   "locked": false,
+   "line": 25
+  },
+  {
+   "text": "way",
+   "start": 47.166,
+   "end": 47.406,
+   "source": "whisper",
+   "locked": false,
+   "line": 25
+  },
+  {
+   "text": "you",
+   "start": 47.406,
+   "end": 47.626,
+   "source": "whisper",
+   "locked": false,
+   "line": 25
+  },
+  {
+   "text": "does",
+   "start": 47.626,
+   "end": 47.806,
+   "source": "interpolated",
+   "locked": false,
+   "line": 25
+  },
+  {
+   "text": "control",
+   "start": 47.806,
+   "end": 48.166,
+   "source": "whisper",
+   "locked": false,
+   "line": 25
+  },
+  {
+   "text": "bumpa,",
+   "start": 48.166,
+   "end": 48.556,
+   "source": "whisper",
+   "locked": false,
+   "line": 25
+  },
+  {
+   "text": "uh",
+   "start": 48.556,
+   "end": 48.77,
+   "source": "interpolated",
+   "locked": false,
+   "line": 25
+  },
+  {
+   "text": "Whine",
+   "start": 48.97,
+   "end": 49.266,
+   "source": "whisper",
+   "locked": false,
+   "line": 26
+  },
+  {
+   "text": "down,",
+   "start": 49.266,
+   "end": 49.496,
+   "source": "whisper",
+   "locked": false,
+   "line": 26
+  },
+  {
+   "text": "come",
+   "start": 49.496,
+   "end": 49.836,
+   "source": "whisper",
+   "locked": false,
+   "line": 26
+  },
+  {
+   "text": "down",
+   "start": 49.836,
+   "end": 49.956,
+   "source": "whisper",
+   "locked": false,
+   "line": 26
+  },
+  {
+   "text": "anlé",
+   "start": 49.956,
+   "end": 50.286,
+   "source": "interpolated",
+   "locked": false,
+   "line": 26
+  },
+  {
+   "text": "sa,",
+   "start": 50.286,
+   "end": 50.436,
+   "source": "whisper",
+   "locked": false,
+   "line": 26
+  },
+  {
+   "text": "uh",
+   "start": 50.436,
+   "end": 50.67,
+   "source": "interpolated",
+   "locked": false,
+   "line": 26
+  },
+  {
+   "text": "Féséy",
+   "start": 50.87,
+   "end": 51.156,
+   "source": "interpolated",
+   "locked": false,
+   "line": 27
+  },
+  {
+   "text": "brap",
+   "start": 51.156,
+   "end": 51.486,
+   "source": "whisper",
+   "locked": false,
+   "line": 27
+  },
+  {
+   "text": "on",
+   "start": 51.486,
+   "end": 51.596,
+   "source": "interpolated",
+   "locked": false,
+   "line": 27
+  },
+  {
+   "text": "di",
+   "start": 51.596,
+   "end": 51.836,
+   "source": "interpolated",
+   "locked": false,
+   "line": 27
+  },
+  {
+   "text": "anaconda",
+   "start": 51.836,
+   "end": 52.52,
+   "source": "interpolated",
+   "locked": false,
+   "line": 27
+  },
+  {
+   "text": "Coulda,",
+   "start": 52.75,
+   "end": 52.996,
+   "source": "interpolated",
+   "locked": false,
+   "line": 28
+  },
+  {
+   "text": "coulda",
+   "start": 52.996,
+   "end": 53.226,
+   "source": "interpolated",
+   "locked": false,
+   "line": 28
+  },
+  {
+   "text": "carnival",
+   "start": 53.226,
+   "end": 53.706,
+   "source": "interpolated",
+   "locked": false,
+   "line": 28
+  },
+  {
+   "text": "di",
+   "start": 53.706,
+   "end": 53.816,
+   "source": "whisper",
+   "locked": false,
+   "line": 28
+  },
+  {
+   "text": "club",
+   "start": 53.816,
+   "end": 53.956,
+   "source": "interpolated",
+   "locked": false,
+   "line": 28
+  },
+  {
+   "text": "or",
+   "start": 53.956,
+   "end": 54.036,
+   "source": "whisper",
+   "locked": false,
+   "line": 28
+  },
+  {
+   "text": "a",
+   "start": 54.036,
+   "end": 54.166,
+   "source": "interpolated",
+   "locked": false,
+   "line": 28
+  },
+  {
+   "text": "bar,",
+   "start": 54.166,
+   "end": 54.236,
+   "source": "interpolated",
+   "locked": false,
+   "line": 28
+  },
+  {
+   "text": "uh",
+   "start": 54.236,
+   "end": 54.41,
+   "source": "whisper",
+   "locked": false,
+   "line": 28
+  },
+  {
+   "text": "I",
+   "start": 54.52,
+   "end": 54.676,
+   "source": "whisper",
+   "locked": false,
+   "line": 29
+  },
+  {
+   "text": "want",
+   "start": 54.676,
+   "end": 54.916,
+   "source": "whisper",
+   "locked": false,
+   "line": 29
+  },
+  {
+   "text": "to",
+   "start": 54.916,
+   "end": 54.986,
+   "source": "whisper",
+   "locked": false,
+   "line": 29
+  },
+  {
+   "text": "see",
+   "start": 54.986,
+   "end": 55.296,
+   "source": "whisper",
+   "locked": false,
+   "line": 29
+  },
+  {
+   "text": "you",
+   "start": 55.296,
+   "end": 55.386,
+   "source": "whisper",
+   "locked": false,
+   "line": 29
+  },
+  {
+   "text": "control",
+   "start": 55.386,
+   "end": 55.816,
+   "source": "interpolated",
+   "locked": false,
+   "line": 29
+  },
+  {
+   "text": "bumpa,",
+   "start": 55.816,
+   "end": 56.046,
+   "source": "interpolated",
+   "locked": false,
+   "line": 29
+  },
+  {
+   "text": "uh",
+   "start": 56.046,
+   "end": 56.28,
+   "source": "interpolated",
+   "locked": false,
+   "line": 29
+  },
+  {
+   "text": "Whine",
+   "start": 56.49,
+   "end": 56.776,
+   "source": "whisper",
+   "locked": false,
+   "line": 30
+  },
+  {
+   "text": "down,",
+   "start": 56.776,
+   "end": 57.016,
+   "source": "whisper",
+   "locked": false,
+   "line": 30
+  },
+  {
+   "text": "come",
+   "start": 57.016,
+   "end": 57.316,
+   "source": "whisper",
+   "locked": false,
+   "line": 30
+  },
+  {
+   "text": "down",
+   "start": 57.316,
+   "end": 57.456,
+   "source": "whisper",
+   "locked": false,
+   "line": 30
+  },
+  {
+   "text": "anlé",
+   "start": 57.456,
+   "end": 57.796,
+   "source": "whisper",
+   "locked": false,
+   "line": 30
+  },
+  {
+   "text": "sa,",
+   "start": 57.796,
+   "end": 57.926,
+   "source": "whisper",
+   "locked": false,
+   "line": 30
+  },
+  {
+   "text": "uh",
+   "start": 57.926,
+   "end": 58.15,
+   "source": "interpolated",
+   "locked": false,
+   "line": 30
+  },
+  {
+   "text": "Féséy",
+   "start": 58.38,
+   "end": 58.856,
+   "source": "whisper",
+   "locked": false,
+   "line": 31
+  },
+  {
+   "text": "brap,",
+   "start": 58.856,
+   "end": 59.016,
+   "source": "whisper",
+   "locked": false,
+   "line": 31
+  },
+  {
+   "text": "uh,",
+   "start": 59.016,
+   "end": 59.456,
+   "source": "interpolated",
+   "locked": false,
+   "line": 31
+  },
+  {
+   "text": "féséy",
+   "start": 59.456,
+   "end": 59.886,
+   "source": "whisper",
+   "locked": false,
+   "line": 31
+  },
+  {
+   "text": "brap",
+   "start": 59.886,
+   "end": 60.206,
+   "source": "whisper",
+   "locked": false,
+   "line": 31
+  },
+  {
+   "text": "now",
+   "start": 60.206,
+   "end": 60.39,
+   "source": "interpolated",
+   "locked": false,
+   "line": 31
+  }
+ ],
+ "whisper_tokens": [
+  [
+   "You're",
+   0.0,
+   5.38
+  ],
+  [
+   "ready.",
+   5.38,
+   12.48
+  ],
+  [
+   "Bad",
+   12.48,
+   12.67
+  ],
+  [
+   "songs.",
+   12.67,
+   13.19
+  ],
+  [
+   "Turn",
+   13.19,
+   13.44
+  ],
+  [
+   "around",
+   13.44,
+   13.84
+  ],
+  [
+   "girl.",
+   13.84,
+   14.3
+  ],
+  [
+   "Turn",
+   14.3,
+   14.36
+  ],
+  [
+   "around.",
+   14.36,
+   15.16
+  ],
+  [
+   "I",
+   15.16,
+   15.2
+  ],
+  [
+   "wonder",
+   15.2,
+   15.49
+  ],
+  [
+   "if",
+   15.49,
+   15.56
+  ],
+  [
+   "you",
+   15.56,
+   15.68
+  ],
+  [
+   "have",
+   15.68,
+   15.97
+  ],
+  [
+   "controller.",
+   15.97,
+   16.7
+  ],
+  [
+   "The",
+   16.7,
+   16.9
+  ],
+  [
+   "way",
+   16.9,
+   17.1
+  ],
+  [
+   "you",
+   17.1,
+   17.3
+  ],
+  [
+   "just",
+   17.3,
+   17.56
+  ],
+  [
+   "control",
+   17.56,
+   18.02
+  ],
+  [
+   "bumper.",
+   18.02,
+   18.62
+  ],
+  [
+   "Wine",
+   18.62,
+   18.88
+  ],
+  [
+   "don't",
+   18.88,
+   19.21
+  ],
+  [
+   "come",
+   19.21,
+   19.47
+  ],
+  [
+   "down,",
+   19.47,
+   19.86
+  ],
+  [
+   "Alexa.",
+   19.86,
+   20.46
+  ],
+  [
+   "Face",
+   20.46,
+   20.63
+  ],
+  [
+   "it",
+   20.63,
+   20.72
+  ],
+  [
+   "up,",
+   20.72,
+   20.92
+  ],
+  [
+   "anaconda.",
+   20.92,
+   22.3
+  ],
+  [
+   "Gouda.",
+   22.3,
+   22.64
+  ],
+  [
+   "Gouda",
+   22.64,
+   22.95
+  ],
+  [
+   "can",
+   22.95,
+   23.14
+  ],
+  [
+   "even",
+   23.14,
+   23.4
+  ],
+  [
+   "rip",
+   23.4,
+   23.59
+  ],
+  [
+   "up",
+   23.59,
+   23.72
+  ],
+  [
+   "or",
+   23.72,
+   23.85
+  ],
+  [
+   "abba.",
+   23.85,
+   24.3
+  ],
+  [
+   "I",
+   24.3,
+   24.36
+  ],
+  [
+   "want",
+   24.36,
+   24.62
+  ],
+  [
+   "to",
+   24.62,
+   24.75
+  ],
+  [
+   "see",
+   24.75,
+   24.94
+  ],
+  [
+   "you",
+   24.94,
+   25.13
+  ],
+  [
+   "control",
+   25.13,
+   25.58
+  ],
+  [
+   "bumper.",
+   25.58,
+   26.16
+  ],
+  [
+   "Wine",
+   26.16,
+   26.42
+  ],
+  [
+   "don't",
+   26.42,
+   26.74
+  ],
+  [
+   "come",
+   26.74,
+   27.08
+  ],
+  [
+   "down,",
+   27.08,
+   27.28
+  ],
+  [
+   "They",
+   27.28,
+   28.42
+  ],
+  [
+   "say,",
+   28.42,
+   29.39
+  ],
+  [
+   "\"Brap,",
+   29.39,
+   29.78
+  ],
+  [
+   "now,",
+   29.78,
+   30.12
+  ],
+  [
+   "shock",
+   30.12,
+   30.4
+  ],
+  [
+   "them",
+   30.4,
+   30.64
+  ],
+  [
+   "because",
+   30.64,
+   30.76
+  ],
+  [
+   "they",
+   30.76,
+   30.84
+  ],
+  [
+   "sound",
+   30.84,
+   31.12
+  ],
+  [
+   "electric.\"",
+   31.12,
+   31.8
+  ],
+  [
+   "They",
+   31.8,
+   32.03
+  ],
+  [
+   "say,",
+   32.03,
+   32.31
+  ],
+  [
+   "\"Brap,",
+   32.31,
+   32.68
+  ],
+  [
+   "girl,",
+   32.68,
+   33.03
+  ],
+  [
+   "where",
+   33.03,
+   33.32
+  ],
+  [
+   "you",
+   33.32,
+   33.49
+  ],
+  [
+   "get",
+   33.49,
+   33.66
+  ],
+  [
+   "it?\"",
+   33.66,
+   34.08
+  ],
+  [
+   "Then",
+   34.08,
+   34.36
+  ],
+  [
+   "over",
+   34.36,
+   34.64
+  ],
+  [
+   "push",
+   34.64,
+   34.92
+  ],
+  [
+   "back",
+   34.92,
+   35.2
+  ],
+  [
+   "on",
+   35.2,
+   35.34
+  ],
+  [
+   "this",
+   35.34,
+   35.64
+  ],
+  [
+   "big",
+   35.64,
+   35.79
+  ],
+  [
+   "bumper",
+   35.79,
+   36.09
+  ],
+  [
+   "girl,",
+   36.09,
+   36.48
+  ],
+  [
+   "just",
+   36.48,
+   36.65
+  ],
+  [
+   "wind",
+   36.65,
+   36.82
+  ],
+  [
+   "and",
+   36.82,
+   36.94
+  ],
+  [
+   "stick,",
+   36.94,
+   37.32
+  ],
+  [
+   "be",
+   37.32,
+   37.45
+  ],
+  [
+   "so",
+   37.45,
+   37.58
+  ],
+  [
+   "bad",
+   37.58,
+   37.78
+  ],
+  [
+   "firm.",
+   37.78,
+   38.16
+  ],
+  [
+   "They",
+   38.16,
+   38.34
+  ],
+  [
+   "asking",
+   38.34,
+   38.61
+  ],
+  [
+   "for",
+   38.61,
+   38.74
+  ],
+  [
+   "you",
+   38.74,
+   38.87
+  ],
+  [
+   "all",
+   38.87,
+   39.0
+  ],
+  [
+   "in",
+   39.0,
+   39.09
+  ],
+  [
+   "Hong",
+   39.09,
+   39.27
+  ],
+  [
+   "Kong.",
+   39.27,
+   39.56
+  ],
+  [
+   "The",
+   39.56,
+   39.72
+  ],
+  [
+   "way",
+   39.72,
+   39.88
+  ],
+  [
+   "you",
+   39.88,
+   40.04
+  ],
+  [
+   "do",
+   40.04,
+   40.15
+  ],
+  [
+   "it",
+   40.15,
+   40.26
+  ],
+  [
+   "in",
+   40.26,
+   40.37
+  ],
+  [
+   "a",
+   40.37,
+   40.42
+  ],
+  [
+   "random,",
+   40.42,
+   40.86
+  ],
+  [
+   "you",
+   40.86,
+   41.02
+  ],
+  [
+   "get",
+   41.02,
+   41.18
+  ],
+  [
+   "an",
+   41.18,
+   41.29
+  ],
+  [
+   "iPhone",
+   41.29,
+   41.62
+  ],
+  [
+   "now.",
+   41.62,
+   42.0
+  ],
+  [
+   "Not",
+   42.0,
+   42.12
+  ],
+  [
+   "know",
+   42.12,
+   42.28
+  ],
+  [
+   "Samsung,",
+   42.28,
+   42.64
+  ],
+  [
+   "you",
+   42.64,
+   42.76
+  ],
+  [
+   "put",
+   42.76,
+   42.88
+  ],
+  [
+   "you",
+   42.88,
+   43.0
+  ],
+  [
+   "in",
+   43.0,
+   43.08
+  ],
+  [
+   "a",
+   43.08,
+   43.12
+  ],
+  [
+   "mansion,",
+   43.12,
+   43.52
+  ],
+  [
+   "you",
+   43.52,
+   43.64
+  ],
+  [
+   "pack",
+   43.64,
+   43.8
+  ],
+  [
+   "a",
+   43.8,
+   43.84
+  ],
+  [
+   "malfunction.",
+   43.84,
+   44.44
+  ],
+  [
+   "Hey,",
+   44.44,
+   44.77
+  ],
+  [
+   "girl,",
+   44.77,
+   45.16
+  ],
+  [
+   "I",
+   45.16,
+   45.22
+  ],
+  [
+   "wonder",
+   45.22,
+   45.61
+  ],
+  [
+   "if",
+   45.61,
+   45.74
+  ],
+  [
+   "you",
+   45.74,
+   45.94
+  ],
+  [
+   "have",
+   45.94,
+   46.2
+  ],
+  [
+   "controller,",
+   46.2,
+   47.04
+  ],
+  [
+   "the",
+   47.04,
+   47.23
+  ],
+  [
+   "way",
+   47.23,
+   47.42
+  ],
+  [
+   "you",
+   47.42,
+   47.61
+  ],
+  [
+   "just",
+   47.61,
+   47.86
+  ],
+  [
+   "control",
+   47.86,
+   48.3
+  ],
+  [
+   "bumper,",
+   48.3,
+   48.84
+  ],
+  [
+   "why",
+   48.84,
+   49.05
+  ],
+  [
+   "don't",
+   49.05,
+   49.4
+  ],
+  [
+   "come",
+   49.4,
+   49.76
+  ],
+  [
+   "down?",
+   49.76,
+   50.4
+  ],
+  [
+   "They",
+   50.4,
+   50.6
+  ],
+  [
+   "say,",
+   50.6,
+   50.85
+  ],
+  [
+   "\"Brap,",
+   50.85,
+   51.2
+  ],
+  [
+   "now,",
+   51.2,
+   51.45
+  ],
+  [
+   "shock",
+   51.45,
+   51.7
+  ],
+  [
+   "them",
+   51.7,
+   51.9
+  ],
+  [
+   "because",
+   51.9,
+   52.26
+  ],
+  [
+   "they",
+   52.26,
+   52.46
+  ],
+  [
+   "sound",
+   52.46,
+   52.71
+  ],
+  [
+   "electric.\"",
+   52.71,
+   53.4
+  ],
+  [
+   "They",
+   53.4,
+   53.45
+  ],
+  [
+   "say,",
+   53.45,
+   53.51
+  ],
+  [
+   "\"Brap,",
+   53.51,
+   53.59
+  ],
+  [
+   "girl,",
+   53.59,
+   53.66
+  ],
+  [
+   "where",
+   53.66,
+   53.72
+  ],
+  [
+   "you",
+   53.72,
+   53.76
+  ],
+  [
+   "get",
+   53.76,
+   53.8
+  ],
+  [
+   "it,",
+   53.8,
+   53.84
+  ],
+  [
+   "then",
+   53.84,
+   53.89
+  ],
+  [
+   "over",
+   53.89,
+   53.94
+  ],
+  [
+   "push",
+   53.94,
+   53.99
+  ],
+  [
+   "back",
+   53.99,
+   54.04
+  ],
+  [
+   "on",
+   54.04,
+   54.06
+  ],
+  [
+   "this",
+   54.06,
+   54.11
+  ],
+  [
+   "big",
+   54.11,
+   54.15
+  ],
+  [
+   "bumper",
+   54.15,
+   54.23
+  ],
+  [
+   "girl,",
+   54.23,
+   54.4
+  ],
+  [
+   "just",
+   54.4,
+   54.52
+  ],
+  [
+   "wind",
+   54.52,
+   54.64
+  ],
+  [
+   "and",
+   54.64,
+   54.73
+  ],
+  [
+   "stick,",
+   54.73,
+   54.94
+  ],
+  [
+   "be",
+   54.94,
+   55.0
+  ],
+  [
+   "so",
+   55.0,
+   55.06
+  ],
+  [
+   "bad",
+   55.06,
+   55.15
+  ],
+  [
+   "firm.",
+   55.15,
+   55.4
+  ],
+  [
+   "They",
+   55.4,
+   55.52
+  ],
+  [
+   "asking",
+   55.52,
+   55.7
+  ],
+  [
+   "for",
+   55.7,
+   55.79
+  ],
+  [
+   "you",
+   55.79,
+   55.88
+  ],
+  [
+   "all",
+   55.88,
+   55.97
+  ],
+  [
+   "in",
+   55.97,
+   56.03
+  ],
+  [
+   "Hong",
+   56.03,
+   56.15
+  ],
+  [
+   "Kong.",
+   56.15,
+   56.4
+  ],
+  [
+   "When",
+   56.4,
+   56.69
+  ],
+  [
+   "don't",
+   56.69,
+   57.05
+  ],
+  [
+   "come",
+   57.05,
+   57.34
+  ],
+  [
+   "don't",
+   57.34,
+   57.7
+  ],
+  [
+   "alas",
+   57.7,
+   57.98
+  ],
+  [
+   "a",
+   57.98,
+   58.05
+  ],
+  [
+   "a",
+   58.05,
+   58.18
+  ],
+  [
+   "They",
+   58.18,
+   58.47
+  ],
+  [
+   "say",
+   58.47,
+   58.69
+  ],
+  [
+   "brah",
+   58.69,
+   59.0
+  ],
+  [
+   "a",
+   59.0,
+   59.18
+  ],
+  [
+   "They",
+   59.18,
+   59.47
+  ],
+  [
+   "say",
+   59.47,
+   59.69
+  ],
+  [
+   "brah",
+   59.69,
+   59.98
+  ],
+  [
+   "a",
+   59.98,
+   60.08
+  ],
+  [
+   "Shock",
+   60.08,
+   60.32
+  ],
+  [
+   "them",
+   60.32,
+   60.51
+  ],
+  [
+   "cause",
+   60.51,
+   60.75
+  ],
+  [
+   "they",
+   60.75,
+   60.94
+  ],
+  [
+   "style",
+   60.94,
+   61.18
+  ],
+  [
+   "electric",
+   61.18,
+   61.58
+  ],
+  [
+   "a",
+   61.58,
+   61.9
+  ]
+ ]
+}

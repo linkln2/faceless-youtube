@@ -1,0 +1,293 @@
+{
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "section": "Opening",
+   "text": "What if one journey could take us from ancient temples to breathtaking ocean cliffs, from peaceful Japanese gardens to the colorful streets of South Korea?",
+   "file": "vo_01.wav",
+   "spoken": "What if one journey could take us from ancient temples to breathtaking ocean cliffs, from peaceful Japanese gardens to the colorful streets of South Korea?",
+   "duration": 9.169
+  },
+  {
+   "section": "Opening",
+   "text": "Today, we're exploring eight unforgettable destinations along a virtual cruise route.",
+   "file": "vo_02.wav",
+   "spoken": "Today, we're exploring eight unforgettable destinations along a virtual cruise route.",
+   "duration": 5.141
+  },
+  {
+   "section": "Opening",
+   "text": "Our adventure begins in Tokyo. And every stop has a different story to tell.",
+   "file": "vo_03.wav",
+   "spoken": "Our adventure begins in Tokyo. And every stop has a different story to tell.",
+   "duration": 4.544
+  },
+  {
+   "section": "Tokyo",
+   "text": "Tokyo is a city of contrasts. Beyond its futuristic skyline, centuries of tradition are still part of everyday life.",
+   "file": "vo_04.wav",
+   "spoken": "Tokyo is a city of contrasts. Beyond its futuristic skyline, centuries of tradition are still part of everyday life.",
+   "duration": 7.851
+  },
+  {
+   "section": "Tokyo",
+   "text": "At Senso-ji Temple in Asakusa, the enormous red lantern, the five-story pagoda and the lively Nakamise shopping street create one of Japan's most recognizable scenes.",
+   "file": "vo_05.wav",
+   "spoken": "At Sensoji Temple in Asakusa, the enormous red lantern, the five-story pagoda and the lively Nakamise shopping street create one of Japan's most recognizable scenes.",
+   "duration": 11.2
+  },
+  {
+   "section": "Tokyo",
+   "text": "As we leave Tokyo behind, the skyline slowly disappears, and the open sea welcomes us.",
+   "file": "vo_06.wav",
+   "spoken": "As we leave Tokyo behind, the skyline slowly disappears, and the open sea welcomes us.",
+   "duration": 5.675
+  },
+  {
+   "section": "Muroran",
+   "text": "Far to the north, Hokkaido reveals a completely different side of Japan.",
+   "file": "vo_07.wav",
+   "spoken": "Far to the north, Hokkaido reveals a completely different side of Japan.",
+   "duration": 4.187
+  },
+  {
+   "section": "Muroran",
+   "text": "Near Muroran, Cape Chikyu rises above the Pacific Ocean, where steep cliffs meet an endless blue horizon.",
+   "file": "vo_08.wav",
+   "spoken": "Near Muroran, Cape Chikyu rises above the Pacific Ocean, where steep cliffs meet an endless blue horizon.",
+   "duration": 6.656
+  },
+  {
+   "section": "Muroran",
+   "text": "The white lighthouse stands over the rugged coastline, while powerful waves break against the rocks below.",
+   "file": "vo_09.wav",
+   "spoken": "The white lighthouse stands over the rugged coastline, while powerful waves break against the rocks below.",
+   "duration": 5.888
+  },
+  {
+   "section": "Muroran",
+   "text": "Sometimes, the most unforgettable view is simply the ocean stretching as far as you can see.",
+   "file": "vo_10.wav",
+   "spoken": "Sometimes, the most unforgettable view is simply the ocean stretching as far as you can see.",
+   "duration": 5.44
+  },
+  {
+   "section": "Sakata",
+   "text": "Continuing along Japan's coast, we reach Sakata, a historic port city shaped by trade and tradition.",
+   "file": "vo_11.wav",
+   "spoken": "Continuing along Japan's coast, we reach Sakata, a historic port city shaped by trade and tradition.",
+   "duration": 6.528
+  },
+  {
+   "section": "Sakata",
+   "text": "The Sankyo Soko rice warehouses, built in 1893, remind us of a time when rice and coastal shipping helped the region prosper.",
+   "file": "vo_12.wav",
+   "spoken": "The Sankyo Soko rice warehouses, built in eighteen ninety-three, remind us of a time when rice and coastal shipping helped the region prosper.",
+   "duration": 9.195
+  },
+  {
+   "section": "Sakata",
+   "text": "Beneath the tall zelkova trees, their wooden walls preserve the character of an earlier Japan.",
+   "file": "vo_13.wav",
+   "spoken": "Beneath the tall zelkova trees, their wooden walls preserve the character of an earlier Japan.",
+   "duration": 5.419
+  },
+  {
+   "section": "Sakata",
+   "text": "Sakata is also home to Somaro, a former traditional restaurant that is now a registered cultural property, where Sakata's maiko still dance for visitors.",
+   "file": "vo_14.wav",
+   "spoken": "Sakata is also home to Somaro, a former traditional restaurant that is now a registered cultural property, where Sakata's maiko still dance for visitors.",
+   "duration": 9.792
+  },
+  {
+   "section": "Kanazawa",
+   "text": "Next is Kanazawa, where craftsmanship, history and nature seem to belong together.",
+   "file": "vo_15.wav",
+   "spoken": "Next is Kanazawa, where craftsmanship, history and nature seem to belong together.",
+   "duration": 5.035
+  },
+  {
+   "section": "Kanazawa",
+   "text": "Kenrokuen is celebrated as one of Japan's three great landscape gardens.",
+   "file": "vo_16.wav",
+   "spoken": "Kenrokuen is celebrated as one of Japan's three great landscape gardens.",
+   "duration": 4.651
+  },
+  {
+   "section": "Kanazawa",
+   "text": "Its peaceful ponds, winding paths, carefully shaped trees and iconic stone lantern create a scene that transforms beautifully with the seasons.",
+   "file": "vo_17.wav",
+   "spoken": "Its peaceful ponds, winding paths, carefully shaped trees and iconic stone lantern create a scene that transforms beautifully with the seasons.",
+   "duration": 8.811
+  },
+  {
+   "section": "Kanazawa",
+   "text": "Nearby, the wooden streets of Higashi Chaya and the historic Kanazawa Castle grounds reveal more of the city's heritage.",
+   "file": "vo_18.wav",
+   "spoken": "Nearby, the wooden streets of Higashi Chaya and the historic Kanazawa Castle grounds reveal more of the city's heritage.",
+   "duration": 7.296
+  },
+  {
+   "section": "Kanazawa",
+   "text": "Nothing here needs to be rushed. Every view invites you to stop and look a little longer.",
+   "file": "vo_19.wav",
+   "spoken": "Nothing here needs to be rushed. Every view invites you to stop and look a little longer.",
+   "duration": 5.013
+  },
+  {
+   "section": "Busan",
+   "text": "Now we cross the sea and arrive in South Korea. Busan welcomes us with an entirely different kind of beauty.",
+   "file": "vo_20.wav",
+   "spoken": "Now we cross the sea and arrive in South Korea. Busan welcomes us with an entirely different kind of beauty.",
+   "duration": 6.72
+  },
+  {
+   "section": "Busan",
+   "text": "High above the city, Gamcheon Culture Village is a maze of narrow pathways, colorful houses, murals and rooftops.",
+   "file": "vo_21.wav",
+   "spoken": "High above the city, Gamcheon Culture Village is a maze of narrow pathways, colorful houses, murals and rooftops.",
+   "duration": 7.36
+  },
+  {
+   "section": "Busan",
+   "text": "But behind its cheerful appearance lies a deeper history. The neighborhood grew as a home for refugees during the Korean War.",
+   "file": "vo_22.wav",
+   "spoken": "But behind its cheerful appearance lies a deeper history. The neighborhood grew as a home for refugees during the Korean War.",
+   "duration": 7.373
+  },
+  {
+   "section": "Busan",
+   "text": "Over time, community creativity and art projects helped transform it into the destination visitors know today.",
+   "file": "vo_23.wav",
+   "spoken": "Over time, community creativity and art projects helped transform it into the destination visitors know today.",
+   "duration": 7.147
+  },
+  {
+   "section": "Busan",
+   "text": "Here, the past and present meet, and every little alley leads to another unexpected view.",
+   "file": "vo_24.wav",
+   "spoken": "Here, the past and present meet, and every little alley leads to another unexpected view.",
+   "duration": 5.291
+  },
+  {
+   "section": "Yatsushiro",
+   "text": "Our journey returns to Japan, this time to Yatsushiro on the island of Kyushu. Here, the atmosphere becomes quieter again.",
+   "file": "vo_25.wav",
+   "spoken": "Our journey returns to Japan, this time to Yatsushiro on the island of Kyushu. Here, the atmosphere becomes quieter again.",
+   "duration": 7.851
+  },
+  {
+   "section": "Yatsushiro",
+   "text": "Shohinken Garden offers a glimpse into traditional Japanese landscape design, where water, plants and architecture work together in harmony.",
+   "file": "vo_26.wav",
+   "spoken": "Shohinken Garden offers a glimpse into traditional Japanese landscape design, where water, plants and architecture work together in harmony.",
+   "duration": 8.683
+  },
+  {
+   "section": "Yatsushiro",
+   "text": "In late May and early June, its famous Higo irises bring delicate shades of purple and white to the garden.",
+   "file": "vo_27.wav",
+   "spoken": "In late May and early June, its famous Higo irises bring delicate shades of purple and white to the garden.",
+   "duration": 6.443
+  },
+  {
+   "section": "Yatsushiro",
+   "text": "Not every beautiful destination needs noise or crowds. Some are best enjoyed in silence.",
+   "file": "vo_28.wav",
+   "spoken": "Not every beautiful destination needs noise or crowds. Some are best enjoyed in silence.",
+   "duration": 5.674
+  },
+  {
+   "section": "Kochi",
+   "text": "Further along Japan's southern coast, Kochi invites us into the country's castle history.",
+   "file": "vo_29.wav",
+   "spoken": "Further along Japan's southern coast, Kochi invites us into the country's castle history.",
+   "duration": 5.156
+  },
+  {
+   "section": "Kochi",
+   "text": "Kochi Castle is remarkable because both its keep and its main palace, rebuilt in the seventeen hundreds, still stand today. That's a rare combination in Japan.",
+   "file": "vo_30.wav",
+   "spoken": "Kochi Castle is remarkable because both its keep and its main palace, rebuilt in the seventeen hundreds, still stand today. That's a rare combination in Japan.",
+   "duration": 10.368
+  },
+  {
+   "section": "Kochi",
+   "text": "Its white walls, dark tiled roofs and imposing stone foundations reveal the craftsmanship of another era.",
+   "file": "vo_31.wav",
+   "spoken": "Its white walls, dark tiled roofs and imposing stone foundations reveal the craftsmanship of another era.",
+   "duration": 6.72
+  },
+  {
+   "section": "Osaka",
+   "text": "Then comes Osaka, a city that knows how to surprise you.",
+   "file": "vo_32.wav",
+   "spoken": "Then comes Osaka, a city that knows how to surprise you.",
+   "duration": 3.347
+  },
+  {
+   "section": "Osaka",
+   "text": "During the day, Osaka Castle Park offers a peaceful escape, with historic architecture rising above the trees.",
+   "file": "vo_33.wav",
+   "spoken": "During the day, Osaka Castle Park offers a peaceful escape, with historic architecture rising above the trees.",
+   "duration": 6.955
+  },
+  {
+   "section": "Osaka",
+   "text": "But after sunset, the city reveals another personality.",
+   "file": "vo_34.wav",
+   "spoken": "But after sunset, the city reveals another personality.",
+   "duration": 3.413
+  },
+  {
+   "section": "Osaka",
+   "text": "In Dotonbori, giant illuminated signs light up the streets, sightseeing boats glide along the canal, and crowds gather around restaurants and food stalls.",
+   "file": "vo_35.wav",
+   "spoken": "In Dotonbori, giant illuminated signs light up the streets, sightseeing boats glide along the canal, and crowds gather around restaurants and food stalls.",
+   "duration": 9.621
+  },
+  {
+   "section": "Osaka",
+   "text": "From the peaceful gardens of Kanazawa to the glowing streets of Osaka, Japan never seems to run out of contrasts.",
+   "file": "vo_36.wav",
+   "spoken": "From the peaceful gardens of Kanazawa to the glowing streets of Osaka, Japan never seems to run out of contrasts.",
+   "duration": 6.687
+  },
+  {
+   "section": "Return to Tokyo",
+   "text": "And finally, our journey brings us back to Tokyo. The skyline appears across the water, with Rainbow Bridge welcoming us into the bay.",
+   "file": "vo_37.wav",
+   "spoken": "And finally, our journey brings us back to Tokyo. The skyline appears across the water, with Rainbow Bridge welcoming us into the bay.",
+   "duration": 8.341
+  },
+  {
+   "section": "Return to Tokyo",
+   "text": "Along our illustrative route, that's about four thousand nine hundred kilometers of ancient temples, spectacular coastlines, historic towns, colorful neighborhoods and extraordinary gardens.",
+   "file": "vo_38.wav",
+   "spoken": "Along our illustrative route, that's about four thousand nine hundred kilometers of ancient temples, spectacular coastlines, historic towns, colorful neighborhoods and extraordinary gardens.",
+   "duration": 11.584
+  },
+  {
+   "section": "Return to Tokyo",
+   "text": "Together, they tell a story of culture, history and discovery.",
+   "file": "vo_39.wav",
+   "spoken": "Together, they tell a story of culture, history and discovery.",
+   "duration": 3.52
+  },
+  {
+   "section": "Return to Tokyo",
+   "text": "Now I have one question for you. If you could choose just one of these places to visit, which would it be?",
+   "file": "vo_40.wav",
+   "spoken": "Now I have one question for you. If you could choose just one of these places to visit, which would it be?",
+   "duration": 5.779
+  },
+  {
+   "section": "Return to Tokyo",
+   "text": "Tell me in the comments, and join me for our next virtual journey.",
+   "file": "vo_41.wav",
+   "spoken": "Tell me in the comments, and join me for our next virtual journey.",
+   "duration": 3.477
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "Five signs a girl might be single.",
+   "spoken": "Five signs a girl might be single.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "55e52580525477eb",
+   "duration": 1.878
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "And the last one is the most obvious.",
+   "spoken": "And the last one is the most obvious.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "2d504ffb5fb69938",
+   "duration": 2.033
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "Number one. She talks about doing fun things on her own, like solo trips or concerts.",
+   "spoken": "Number one. She talks about doing fun things on her own, like solo trips or concerts.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "747654cff79c5579",
+   "duration": 5.009
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "Number two. She replies fast, even late at night, and keeps the chat going.",
+   "spoken": "Number two. She replies fast, even late at night, and keeps the chat going.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "2fd72f2a5fa18469",
+   "duration": 4.274
+  },
+  "vo_05.wav": {
+   "line": 5,
+   "text": "Number three. Her weekends always seem to be free.",
+   "spoken": "Number three. Her weekends always seem to be free.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "47048446fc66380b",
+   "duration": 2.704
+  },
+  "vo_06.wav": {
+   "line": 6,
+   "text": "Number four. She never mentions a boyfriend, not even once.",
+   "spoken": "Number four. She never mentions a boyfriend, not even once.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "6991d11d05a2f140",
+   "duration": 3.385
+  },
+  "vo_07.wav": {
+   "line": 7,
+   "text": "Number five. She asks if you're single.",
+   "spoken": "Number five. She asks if you're single.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "cf92a6d81504a288",
+   "duration": 2.202
+  },
+  "vo_08.wav": {
+   "line": 8,
+   "text": "That's rarely a random question!",
+   "spoken": "That's rarely a random question!",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "92c65f9f2cbcffdd",
+   "duration": 1.65
+  },
+  "vo_09.wav": {
+   "line": 9,
+   "text": "Which sign do you notice first? Comment one to five.",
+   "spoken": "Which sign do you notice first? Comment one to five.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "444e2e02e97dfd8a",
+   "duration": 2.942
+  }
+ }
+}

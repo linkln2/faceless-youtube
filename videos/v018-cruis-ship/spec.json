@@ -1,0 +1,263 @@
+{
+ "id": "v018-cruise-vlog-ep1",
+ "title": "AI Travel Vlog Ep. 1: Japan & South Korea Cruise",
+ "fps": 60,
+ "platforms": [
+  "yt",
+  "tiktok",
+  "ig",
+  "fb"
+ ],
+ "sources": {
+  "talk": {
+   "file": "Woman_boards_cruise_ship_new.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "map": {
+   "file": "cruise-route-map.mp4",
+   "size": [
+    1080,
+    1920
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "board": {
+   "file": "Woman_boards_cruise_ship_bc1674da.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "corridor": {
+   "file": "Woman_walking_down_ship_corridor_098a2871.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  },
+  "sunset": {
+   "file": "Woman_on_cruise_ship_speaking_last.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill"
+   }
+  }
+ },
+ "music": {
+  "style": "chill-lofi",
+  "file": "videos/v018-cruis-ship/'Eternal Love' by Twisterium Royalty Free Music.mp3",
+  "allow_unlisted": true,
+  "bpm": 72,
+  "gain_db": -12.0,
+  "duck_db": -6.0,
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 66.3,
+    "fade_out": 2.5
+   }
+  ]
+ },
+ "snap": null,
+ "sfx": {
+  "enabled": false
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "harbor",
+    "seconds": 7.4,
+    "shots": {
+     "source": "talk",
+     "framing": "wide",
+     "align": {
+      "source_time": 0.0,
+      "to": "start"
+     }
+    }
+   },
+   {
+    "name": "route",
+    "seconds": 38.0,
+    "shots": {
+     "source": "map",
+     "framing": "wide",
+     "align": {
+      "source_time": 0.0,
+      "to": "start"
+     }
+    }
+   },
+   {
+    "name": "boarding",
+    "seconds": 5.5,
+    "shots": {
+     "source": "board",
+     "framing": "wide",
+     "align": {
+      "source_time": 0.0,
+      "to": "start"
+     }
+    }
+   },
+   {
+    "name": "corridor",
+    "seconds": 7.5,
+    "shots": {
+     "source": "corridor",
+     "framing": "wide",
+     "align": {
+      "source_time": 0.0,
+      "to": "start"
+     }
+    }
+   },
+   {
+    "name": "sunset",
+    "seconds": 7.9,
+    "shots": {
+     "source": "sunset",
+     "framing": "wide",
+     "align": {
+      "source_time": 0.0,
+      "to": "start"
+     }
+    }
+   }
+  ]
+ },
+ "effects": {
+  "transitions": [
+   {
+    "section": "route",
+    "effect": "cross_dissolve",
+    "frames": 30,
+    "align": "start"
+   },
+   {
+    "section": "boarding",
+    "effect": "cross_dissolve",
+    "frames": 30,
+    "align": "start"
+   },
+   {
+    "section": "corridor",
+    "effect": "cross_dissolve",
+    "frames": 24,
+    "align": "start"
+   },
+   {
+    "section": "sunset",
+    "effect": "cross_dissolve",
+    "frames": 24,
+    "align": "start"
+   }
+  ]
+ },
+ "labels": {
+  "sunset": [
+   {
+    "text": "NEXT STOP: MURORAN, HOKKAIDO",
+    "fill": "#ffffff",
+    "stroke": "#0b2a4a",
+    "y": 1180,
+    "size": 52,
+    "delay_beats": 6.6,
+    "seconds": 2.3
+   }
+  ]
+ },
+ "narration": {
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+   {
+    "file": "audio/talk-dialogue.wav",
+    "at": 0.0
+   },
+   {
+    "text": "Starting in Tokyo, we're sailing north to Muroran, in Hokkaido,",
+    "at": 9.8
+   },
+   {
+    "text": "then heading to Sakata,",
+    "at": 14.53
+   },
+   {
+    "text": "and beautiful Kanazawa.",
+    "at": 17.94
+   },
+   {
+    "text": "Next, we're crossing the sea to Busan, in South Korea!",
+    "at": 20.76
+   },
+   {
+    "text": "I can't wait to explore the city and try some amazing Korean food.",
+    "at": 23.9
+   },
+   {
+    "text": "Then it's back to Japan, with stops in Yatsushiro,",
+    "at": 27.82
+   },
+   {
+    "text": "then on to Kochi,",
+    "at": 31.25
+   },
+   {
+    "text": "and Osaka,",
+    "at": 34.75
+   },
+   {
+    "text": "before we finally return to Tokyo.",
+    "at": 37.3
+   },
+   {
+    "text": "Nine port calls, two countries, and so many new places to discover.",
+    "at": 39.7
+   },
+   {
+    "text": "This is going to be unforgettable!",
+    "at": 44.1
+   },
+   {
+    "text": "First stop, Muroran in Hokkaido! I can't wait to show you around.",
+    "at": 55.0
+   },
+   {
+    "file": "audio/sunset-dialogue.wav",
+    "at": 58.9
+   }
+  ]
+ },
+ "subtitles": true,
+ "export": {
+  "file": "v018-cruise-vlog-ep1.mp4"
+ },
+ "style": {
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -7.5
+  },
+  "subtitles": {
+   "max_chars_per_line": 24
+  }
+ }
+}

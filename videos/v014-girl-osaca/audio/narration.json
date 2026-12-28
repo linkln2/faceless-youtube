@@ -1,0 +1,64 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "Thinking of marrying an Osaka girl? Here's what you should know!",
+   "spoken": "Thinking of marrying an Osaka girl? Here's what you should know!",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "9d81d35437f5c63e",
+   "duration": 3.306
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "First, she's honest. Bad outfit? She'll tell you!",
+   "spoken": "First, she's honest. Bad outfit? She'll tell you!",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "b7c8e0141fc4d2c5",
+   "duration": 2.733
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "Second, she's got a big heart and an even bigger personality.",
+   "spoken": "Second, she's got a big heart and an even bigger personality.",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "99dc89780878e46d",
+   "duration": 3.627
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "Third, takoyaki is serious business. Don't mess with the toppings!",
+   "spoken": "Third, takoyaki is serious business. Don't mess with the toppings!",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "66806e38d2035ed5",
+   "duration": 4.004
+  },
+  "vo_05.wav": {
+   "line": 5,
+   "text": "And finally, humor is her love language.",
+   "spoken": "And finally, humor is her love language.",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "e7ea5ba74eb13d6a",
+   "duration": 2.45
+  },
+  "vo_06.wav": {
+   "line": 6,
+   "text": "Marry an Osaka girl? Expect honesty, laughter, and never a boring day!",
+   "spoken": "Marry an Osaka girl? Expect honesty, laughter, and never a boring day!",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "e30e3dbee3776342",
+   "duration": 4.52
+  }
+ }
+}

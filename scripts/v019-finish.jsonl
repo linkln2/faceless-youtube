@@ -1,0 +1,4 @@
+{"id":"edit.selectAll","params":{}}
+{"id":"clip.setTimeInterpolation","params":{"mode":"frameBlending"}}
+{"id":"edit.deselectAll","params":{}}
+{"id":"sequence.settings","params":{"maxRenderQuality":true}}

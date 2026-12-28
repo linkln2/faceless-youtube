@@ -1,0 +1,521 @@
+{
+ "id": "v027-aries-taurus-first-date",
+ "title": "What Happens When Aries Takes Taurus on a First Date",
+ "fps": 30,
+ "platforms": [
+  "yt"
+ ],
+ "sources": {
+  "s01": {
+   "file": "s01_dragged.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     820,
+     136
+    ]
+   }
+  },
+  "s02": {
+   "file": "s02_outside_early.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     136,
+     512,
+     760,
+     125
+    ],
+    "b": [
+     155,
+     640,
+     720,
+     163
+    ]
+   }
+  },
+  "s03": {
+   "file": "s03_outfit.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     420,
+     760,
+     138
+    ]
+   }
+  },
+  "s04": {
+   "file": "s04_the_plan.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     560,
+     820,
+     136
+    ],
+    "b": [
+     150,
+     660,
+     800,
+     158
+    ]
+   }
+  },
+  "s05": {
+   "file": "s05_where_eating.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     140,
+     330,
+     700,
+     128
+    ]
+   }
+  },
+  "s06": {
+   "file": "s06_gokart_race.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     135,
+     600,
+     620,
+     142
+    ],
+    "b": [
+     150,
+     260,
+     1020,
+     158
+    ]
+   }
+  },
+  "s07": {
+   "file": "s07_menu.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     150,
+     300,
+     650,
+     156
+    ],
+    "b": [
+     150,
+     730,
+     700,
+     156
+    ]
+   }
+  },
+  "s08": {
+   "file": "s08_food_arrives.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     700,
+     136
+    ],
+    "b": [
+     142,
+     700,
+     640,
+     150
+    ]
+   }
+  },
+  "s09": {
+   "file": "s09_well_see.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     150,
+     300,
+     820,
+     156
+    ],
+    "b": [
+     150,
+     720,
+     820,
+     156
+    ]
+   }
+  },
+  "s10": {
+   "file": "s10_taurus_texts.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     820,
+     136
+    ]
+   }
+  },
+  "s11": {
+   "file": "s11_aries_reads.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     125,
+     512,
+     720,
+     131
+    ]
+   }
+  },
+  "s12": {
+   "file": "s12_fire_and_earth.png",
+   "still": true,
+   "size": [
+    1024,
+    1536
+   ],
+   "framings": {
+    "a": [
+     136,
+     512,
+     800,
+     125
+    ]
+   }
+  }
+ },
+ "music": {
+  "file": "videos/v027-aries-takes-taurus-first-date/Stylish Vlog Event Trap by Infraction [Copyright Free Music].mp3",
+  "allow_unlisted": true,
+  "style": "upbeat-dance",
+  "gain_db": -20.0,
+  "duck_db": -3.0
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "01-s01",
+    "seconds": 4.545,
+    "shots": {
+     "source": "s01",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "02-s02",
+    "seconds": 4.145,
+    "shots": {
+     "source": "s02",
+     "framings": [
+      "a",
+      "b"
+     ]
+    },
+    "cuts_at_s": [
+     1.9
+    ]
+   },
+   {
+    "name": "03-s03",
+    "seconds": 3.535,
+    "shots": {
+     "source": "s03",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "04-s04",
+    "seconds": 4.76,
+    "shots": {
+     "source": "s04",
+     "framings": [
+      "a",
+      "b"
+     ]
+    },
+    "cuts_at_s": [
+     3.82
+    ]
+   },
+   {
+    "name": "05-s05",
+    "seconds": 2.965,
+    "shots": {
+     "source": "s05",
+     "framing": "a"
+    }
+   },
+   {
+    "name": "06-s06",
+    "seconds": 4.745,
+    "shots": {
+     "source": "s06",
+     "framings": [
+      "a",
+      "b"
+     ]
+    },
+    "cuts_at_s": [
+     2.52
+    ],
+    "events": {
+     "cut": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "07-s07",
+    "seconds": 5.17,
+    "shots": {
+     "source": "s07",
+     "framings": [
+      "a",
+      "b"
+     ]
+    },
+    "cuts_at_s": [
+     2.65
+    ]
+   },
+   {
+    "name": "08-s08",
+    "seconds": 6.215,
+    "shots": {
+     "source": "s08",
+     "framings": [
+      "a",
+      "b"
+     ]
+    },
+    "cuts_at_s": [
+     2.96
+    ]
+   },
+   {
+    "name": "09-s09",
+    "seconds": 4.385,
+    "shots": {
+     "source": "s09",
+     "framings": [
+      "a",
+      "b"
+     ]
+    },
+    "cuts_at_s": [
+     2.5
+    ]
+   },
+   {
+    "name": "10-s10",
+    "seconds": 2.235,
+    "shots": {
+     "source": "s10",
+     "framing": "a"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "11-s11",
+    "seconds": 1.02,
+    "shots": {
+     "source": "s11",
+     "framing": "a"
+    },
+    "events": {
+     "cut": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "12-s12",
+    "seconds": 5.78,
+    "shots": {
+     "source": "s12",
+     "framing": "a"
+    }
+   }
+  ]
+ },
+ "narration": {
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+   {
+    "text": "What happens when Aries takes Taurus on a first date?",
+    "at": 0.1
+   },
+   {
+    "text": "Someone is getting dragged."
+   },
+   {
+    "text": "Aries shows up twenty minutes early and is already texting, \"I'm outside.\""
+   },
+   {
+    "text": "Taurus is still at home, choosing an outfit. Very slowly."
+   },
+   {
+    "text": "Aries has planned go-karts, rock climbing and a rooftop bar. All in one night."
+   },
+   {
+    "text": "Taurus has just one question. \"Where are we eating?\""
+   },
+   {
+    "text": "On the track, Aries goes full speed. Taurus drives like it's a lazy Sunday."
+   },
+   {
+    "text": "At dinner, Aries orders in five seconds. Taurus reads the whole menu. Twice."
+   },
+   {
+    "text": "Then the food arrives, and Taurus finally smiles."
+   },
+   {
+    "text": "Aries learns the secret: the way to this heart is dinner."
+   },
+   {
+    "text": "Aries asks, \"So, same time tomorrow?\" Taurus just says, \"We'll see.\""
+   },
+   {
+    "text": "Three days later, Taurus texts first."
+   },
+   {
+    "text": "\"Same place?\""
+   },
+   {
+    "text": "Fire and earth. Slow, but real."
+   },
+   {
+    "text": "Are you the Aries or the Taurus? Tell me below."
+   }
+  ]
+ },
+ "subtitles": {
+  "mode": "text",
+  "uppercase": true,
+  "max_chars_per_line": 20,
+  "max_lines": 2,
+  "size": 78
+ },
+ "effects": {
+  "punch": [
+   "11-s11"
+  ],
+  "transitions": [
+   {
+    "section": "06-s06",
+    "effect": "cross_zoom",
+    "frames": 6
+   },
+   {
+    "section": "08-s08",
+    "effect": "flash",
+    "frames": 4
+   },
+   {
+    "section": "11-s11",
+    "effect": "flash",
+    "frames": 4
+   }
+  ]
+ },
+ "sfx": {
+  "on_cuts": false,
+  "section_whoosh": false,
+  "gain_db": -4.0,
+  "prefer": {
+   "label": "sparkle",
+   "cut": "short"
+  }
+ },
+ "style": {
+  "labels": {
+   "font": "Impact",
+   "font_style": "Regular"
+  },
+  "subtitles": {
+   "font": "Impact",
+   "font_style": "Regular",
+   "outline": 8,
+   "stroke_width": 10
+  },
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -6.5
+  }
+ },
+ "export": {
+  "file": "aries-taurus-first-date-preview.mp4"
+ },
+ "_notes": "12 owner-made ChatGPT scenes (1024x1536 stills) animated with push/pull and close-up cuts. Music: owner's Infraction track copied from v026.",
+ "labels": {
+  "10-s10": [
+   {
+    "text": "3 DAYS LATER...",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 360,
+    "size": 104,
+    "seconds": 1.8
+   }
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "a4": 432.0,
+ "offset_cents": -31.766653633429282,
+ "versions": [
+  {
+   "stem": "piano432_A_basic_salamander",
+   "performance": "basic",
+   "instrument": "salamander",
+   "bend": -1334,
+   "bend_cents": -32.568359375,
+   "a4_correction_cents": -0.79,
+   "expected_a4_hz": 431.99707904123926,
+   "notes": 259,
+   "vel_min": 64,
+   "vel_max": 64,
+   "vel_mean": 64.0,
+   "vel_distinct": 1,
+   "pedal_events": 63,
+   "music_start_s": 0.5,
+   "music_end_s": 120.5,
+   "file_s": 120.95,
+   "raw_peak_dbfs": -18.691586258842545,
+   "raw_lufs": -36.41486967105416,
+   "gain_db": 14.414869671054163,
+   "lufs": -22.0,
+   "true_peak_dbtp": -4.2711892128178235,
+   "sample_peak_dbfs": -4.2767165878630955,
+   "clipped_samples_raw": 0,
+   "render_log_tail": [
+    "-- Cutting the rendering at the last MIDI End of Track message",
+    "Wrote 6072320 frames of sound data in/Users/Codes/faceless-youtube/poc/piano-432/renders/raw/piano432_A_basic_salamander.f32.wav",
+    "Enabling freewheeling",
+    "Changing default sample path to Samples/"
+   ]
+  },
+  {
+   "stem": "piano432_B_expressive_salamander",
+   "performance": "expressive",
+   "instrument": "salamander",
+   "bend": -1334,
+   "bend_cents": -32.568359375,
+   "a4_correction_cents": -0.79,
+   "expected_a4_hz": 431.99707904123926,
+   "notes": 259,
+   "vel_min": 24,
+   "vel_max": 82,
+   "vel_mean": 41.43629343629344,
+   "vel_distinct": 47,
+   "pedal_events": 184,
+   "music_start_s": 0.5,
+   "music_end_s": 120.5,
+   "file_s": 124.45,
+   "raw_peak_dbfs": -19.795981310807996,
+   "raw_lufs": -40.70920085754168,
+   "gain_db": 18.70920085754168,
+   "lufs": -22.003957965120154,
+   "true_peak_dbtp": -1.0783549398168666,
+   "sample_peak_dbfs": -1.0867804533511563,
+   "clipped_samples_raw": 0,
+   "render_log_tail": [
+    "-- Cutting the rendering at the last MIDI End of Track message",
+    "Wrote 6240256 frames of sound data in/Users/Codes/faceless-youtube/poc/piano-432/renders/raw/piano432_B_expressive_salamander.f32.wav",
+    "Enabling freewheeling",
+    "Changing default sample path to Samples/"
+   ]
+  },
+  {
+   "stem": "piano432_C_expressive_osiris-warm",
+   "performance": "expressive",
+   "instrument": "osiris",
+   "bend": -1492,
+   "bend_cents": -36.42578125,
+   "a4_correction_cents": -4.66,
+   "expected_a4_hz": 432.000217688496,
+   "notes": 259,
+   "vel_min": 24,
+   "vel_max": 82,
+   "vel_mean": 41.43629343629344,
+   "vel_distinct": 47,
+   "pedal_events": 184,
+   "music_start_s": 0.5,
+   "music_end_s": 120.5,
+   "file_s": 124.4,
+   "raw_peak_dbfs": -8.886448607378481,
+   "raw_lufs": -28.21368301024226,
+   "gain_db": 6.206780361394188,
+   "lufs": -21.999999999999996,
+   "true_peak_dbtp": -2.6741408709655703,
+   "sample_peak_dbfs": -2.6796682460084558,
+   "clipped_samples_raw": 0,
+   "render_log_tail": [
+    "1 tracks in the SMF.",
+    "-- Cutting the rendering at the last MIDI End of Track message",
+    "Wrote 6240256 frames of sound data in/Users/Codes/faceless-youtube/poc/piano-432/renders/raw/piano432_C_expressive_osiris-warm.f32.wav",
+    "Enabling freewheeling"
+   ]
+  }
+ ],
+ "timing": {
+  "bpm": 54.0,
+  "bars": 27,
+  "beats": 108,
+  "duration_s": 120.0,
+  "sections": [
+   [
+    "Intro",
+    0,
+    3,
+    0.0,
+    0.0
+   ],
+   [
+    "A",
+    3,
+    8,
+    13.333333333333334,
+    13.339496440502554
+   ],
+   [
+    "B",
+    11,
+    5,
+    48.88888888888889,
+    48.88530122035281
+   ],
+   [
+    "A'",
+    16,
+    8,
+    71.11111111111111,
+    71.02415024861905
+   ],
+   [
+    "Coda",
+    24,
+    3,
+    106.66666666666667,
+    105.90198689942937
+   ]
+  ],
+  "peak_beat": 66.75,
+  "peak_basic_s": 74.16666666666667,
+  "peak_expr_s": 74.16407864998739,
+  "end_basic_s": 120.0,
+  "end_expr_s": 120.0,
+  "expr_scale": [
+   1.01491153075654,
+   0.9870512512238191
+  ],
+  "expr_bpm_min": 39.43974733253588,
+  "expr_bpm_max": 56.34964983531476,
+  "expr_bpm_median": 54.57318888739102,
+  "expr_bar_bpm": [
+   53.96873867396285,
+   54.73086931998547,
+   53.301779026180114,
+   53.80186836316732,
+   54.64369360238827,
+   54.64369360238827,
+   53.268687855826464,
+   53.80186836316732,
+   54.64369360238827,
+   54.64369360238827,
+   52.86880247532082,
+   53.69178716681276,
+   54.47682350414095,
+   54.77668070259659,
+   54.51484534346452,
+   53.59265901327435,
+   52.4860281781003,
+   55.594460265659485,
+   55.93380848774845,
+   54.73234225547907,
+   55.320467412732384,
+   56.1860538157767,
+   56.1860538157767,
+   54.3610650236904,
+   55.49204776619155,
+   54.04758443082379,
+   45.28116836795268
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "_comment": "v013: first 'morning transformation' Short (8 s format: ordinary -> one-frame switch -> fashion reveal). Veo morphed the outfit over frames 143-146 (5.958-6.125 s) of the source; the edit jumps over them with a hard cut on the bar-4 downbeat (beat 12 of the 130 BPM track). No dissolve, no flash, no punch: the change itself is the effect.",
+  "id": "v013-morning-transformation",
+  "title": "Morning transformation",
+  "fps": 30,
+  "platforms": ["yt", "tiktok", "ig"],
+  "narration": [],
+  "subtitles": false,
+  "music": {
+    "style": "kawaii-pop",
+    "nominal_bpm": 130,
+    "file": "videos/v013-morning transformation/The-Bass-Trend-.mp3",
+    "allow_unlisted": true,
+    "downbeat": 0.188,
+    "gain_db": -3.0,
+    "licence_note": "USER-PROVIDED, LICENCE UNKNOWN (same track as v012, taken from a Roblox edit). Expect Content ID claims on YouTube; on TikTok/Reels add the sound in-app."
+  },
+  "sources": {
+    "morning": {
+      "file": "Woman_transforms_into_leather_ou…_df77df4a.mp4",
+      "size": [720, 1280],
+      "notes": "Character A (auburn hair, glasses). 720x1280 24 fps 7.917 s. Pajamas clean 0-5.958 s (yawn 0-1.5, stretch 1.5-4, hair shake 4.3-5); morph frames 143-146; leather clean from frame 148 (6.167 s), hair mid-flip, peace sign ~7 s.",
+      "framings": {"wide": "fill"}
+    },
+    "catgirl": {
+      "file": "Woman_transforming_into_catgirl_…_1ee989e1.mp4",
+      "size": [720, 1280],
+      "notes": "Character B (dark bob, bangs). NOT USED in v013. Nightgown -> leather catgirl; morph roughly 4.4-4.9 s (measure frames before using)."
+    },
+    "costume": {
+      "file": "Woman_dancing_with_costume_change_69ad213f.mp4",
+      "size": [720, 1280],
+      "notes": "Third character (not in the handoff). NOT USED in v013. White tank/shorts -> black corset with red sash; change between 4.75 and 5.0 s, looks close to a hard switch already."
+    }
+  },
+  "structure": {
+    "beats_per_bar": 4,
+    "sections": [
+      {"name": "pajamas", "beats": 12,
+       "shots": {"source": "morning", "framing": "wide", "align": {"source_time": 5.9583, "to": "end"}}},
+      {"name": "reveal", "seconds": 1.7, "events": {"section": ["start"]},
+       "shots": {"source": "morning", "framing": "wide", "align": {"source_time": 6.1667, "to": "start"}}}
+    ]
+  },
+  "sfx": {"on_cuts": false, "section_whoosh": false, "prefer": {"section": "sub-impact-01"}},
+  "effects": {"punch": [], "transitions": []}
+}

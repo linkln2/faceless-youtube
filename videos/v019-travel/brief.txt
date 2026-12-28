@@ -1,0 +1,235 @@
+# v019 — COMPLETE PROJECT HANDOFF & PRODUCTION APPROVAL
+(Saved verbatim from the owner's message, 2026-11-20. The owner's working narration is in script-owner-original.txt; the verified final narration is script.txt.)
+
+## 1. Immediate instruction: GO
+
+You are approved to begin the 1920×1080 landscape cruise-map rendering now.
+
+Do not wait for the missing videos to complete work that can already be done.
+
+The original v019 production brief and story were developed in ChatGPT but were not saved to the project directory. This message restores those instructions.
+
+Please save this brief and the narration as permanent files in the v019 project so we do not lose them between sessions.
+
+## 2. Project identity
+
+**Channel:** Asian Girls Style
+**Video:** Japan & South Korea — 8 Incredible Places to Discover by Cruise
+**Project:** v019
+**Format:** YouTube long-form documentary
+**Target:** Approximately 5 minutes
+**Resolution:** 1920×1080
+**Aspect ratio:** 16:9 landscape
+**Narration:** Natural English female voice
+**Editor:** FilmCraft / shortkit
+
+The video is a fictional virtual cruise journey presented by our recurring AI travel influencer.
+
+Our objective is a beautiful, educational travel story, not a repetitive slideshow.
+
+We want viewers to experience eight destinations through authentic historical information, cinematic imagery, ambient sound, beautiful music and the animated cruise route.
+
+## 3. Exact itinerary
+
+Use this sequence without changing the order:
+
+1. Tokyo — Senso-ji Temple and Nakamise Street
+2. Muroran — Cape Chikyu Lighthouse
+3. Sakata — Sankyo Soko Rice Warehouses and Somaro
+4. Kanazawa — Kenrokuen Garden, Higashi Chaya District and Kanazawa Castle
+5. Busan, South Korea — Gamcheon Culture Village
+6. Yatsushiro — Shohinken Garden
+7. Kochi — Kochi Castle
+8. Osaka — Dotonbori and Osaka Castle Park
+9. Return to Tokyo — Tokyo Harbor and Rainbow Bridge
+
+## 4. Landscape animated cruise map
+
+Use the previously built TripTrail project:
+
+`poc/cruise-map-triptrail/`
+
+Existing route file:
+
+`poc/cruise-map-triptrail/itineraries/japan-korea-cruise.json`
+
+Existing portrait video:
+
+`poc/cruise-map-triptrail/out/japan-korea-cruise.mp4`
+
+Render a new landscape version at 1920×1080 using the original itinerary and water waypoints.
+
+Requirements:
+
+- Accurate coastlines and navigable water routes
+- Ship travels smoothly in the correct direction
+- Red animated route line
+- Destination names and flags
+- Smooth camera tracking, pans and zooms
+- Camera framing suitable for landscape
+- Correct nine-stop sequence
+- No black frames, missing tiles or distorted geography
+- NASA/USGS and OSM credits retained
+- Check performance and render quality
+
+We don't need to show the full animation continuously. Insert short map excerpts between destination chapters.
+
+Present the journey as an illustrative virtual cruise.
+
+Do not claim it is an official MSC Bellissima voyage. You may describe the mapped route as approximately 4,900 km, but make it clear this is our illustrative route distance rather than a verified real ship itinerary.
+
+## 5. Existing media and known problems
+
+The original v019 media manifest contains 57 files. Use the manifest as the source of truth for exact filenames and coverage.
+
+Known issues:
+
+- A Gamcheon-named clip actually contains Kochi Castle.
+- Some generated clips transition between unrelated locations halfway through. Split at clean boundaries and assign each portion to its correct destination.
+- Some Kanazawa clips have pillarboxing. Reframe carefully without stretching.
+- Sakata canal images are fictional Japanese-style illustrations and must not be identified as a real landmark in Sakata.
+- Exclude the canal quote image that incorrectly presents the fictional location as authentic.
+- The imagined Kochi Castle interior must not be presented as verified footage of the real interior.
+
+All external imagery must have appropriate commercial-use rights. Realistic AI-generated visuals should be disclosed according to YouTube's synthetic-content requirements.
+
+## 6. Missing footage
+
+I will supply these separately:
+
+**Required**
+- Yatsushiro: 1–2 eight-second Shohinken Garden videos and a still
+- Tokyo Harbor: One eight-second return-arrival video
+- Kochi Castle: One eight-second exterior video
+
+**Recommended**
+- Kanazawa: Higashi Chaya District video
+- Kanazawa: Kanazawa Castle video
+
+Do not invent missing files. Leave placeholders in the media timeline until assets arrive.
+
+## 7. Music decision
+
+Do not reuse Eternal Love by default.
+
+Research a suitable track from the YouTube Audio Library, using music permitted for our intended YouTube publication.
+
+Preferred style:
+
+- Cinematic
+- Warm
+- Adventurous
+- Inspirational
+- Instrumental
+- Suitable for cultural travel documentaries
+
+Check the exact track license and attribution requirements.
+
+Use music to connect the whole journey, with gentle emotional changes between chapters. Avoid distracting or overly dramatic sound effects.
+
+If no suitable licensed track is available, report the options before using a substitute.
+
+## 8. Documentary storytelling
+
+The story should be narrated by our recurring fictional AI influencer.
+
+She speaks naturally, warmly and with curiosity, guiding the viewer through the destinations.
+
+The film should feel like one continuous adventure rather than nine unrelated sections.
+
+Proposed title:
+
+**Japan & South Korea: 8 Incredible Places to Discover by Cruise**
+
+The working script (see script-owner-original.txt) is the creative foundation. Word count, punctuation and pauses may be adjusted to make the measured narration fit approximately five minutes, while retaining factual accuracy, story order and tone.
+
+## 9. FilmCraft visual editing
+
+Use a natural mixture of:
+
+- Still images with subtle, restrained camera movement
+- Eight-second generated videos
+- Short landscape cruise-map transitions
+- Existing destination quote cards
+- Sound bridges
+- Original narrator voiceover
+- Licensed cinematic background music
+
+Follow our established picture → video → picture → video rhythm where it improves the storytelling.
+
+Do not create unnecessary image animation or transitions when a shot already looks good.
+
+No excessive slow motion, morphing, aggressive zooms, repetitive transitions or distorted buildings.
+
+Keep the authentic environmental audio from the generated clips where appropriate.
+
+Balance ambience with narration. Let some destination sounds become more prominent during short scenic pauses.
+
+The presenter should not need to appear in every scene. Her role is to narrate the adventure; the destinations are the main visual attraction.
+
+## 10. Five-minute target timeline
+
+| Time | Section |
+|---|---|
+| 00:00–00:20 | Opening |
+| 00:20–00:48 | Tokyo |
+| 00:48–01:15 | Muroran |
+| 01:15–01:47 | Sakata |
+| 01:47–02:18 | Kanazawa |
+| 02:18–02:53 | Busan |
+| 02:53–03:23 | Yatsushiro |
+| 03:23–03:55 | Kochi |
+| 03:55–04:32 | Osaka |
+| 04:32–05:00 | Return to Tokyo |
+
+Treat these times as initial editorial targets. Measure the generated narration and adjust individual scene timings without rushing the voice.
+
+## 11. Verification and research
+
+Verify factual claims before locking the narration, especially:
+
+- Somaro's present-day role and historical designation
+- Sankyo Warehouses' construction date
+- Kenrokuen's status and famous features
+- Gamcheon's history
+- Shohinken's seasonal Higo irises
+- Kochi Castle's original structures
+- Landmark names and pronunciations
+
+Do not silently substitute generic AI images for real named attractions.
+
+Where a fictional visual is retained, treat it as illustrative rather than authentic documentary footage.
+
+## 12. Deliverables
+
+1. Saved master project brief
+2. Final narration script
+3. Landscape animated map MP4
+4. Timestamped storyboard and asset-to-scene mapping
+5. Voiceover audio
+6. Licensed music choice and source documentation
+7. Final 1920×1080 video, when assets are ready
+8. FilmCraft QC report
+9. YouTube title, description and timestamp chapters
+10. Thumbnail plan
+11. Three suggested Shorts excerpts
+
+## 13. Work that may begin now
+
+You are approved to:
+
+- Save the brief and script into v019
+- Verify and correct the narration
+- Prepare the timed storyboard
+- Render the landscape cruise map
+- Identify soundtrack candidates
+- Work with existing footage
+- Prepare placeholders for missing assets
+
+Keep all work isolated within the v019 project.
+
+Do not begin the final full video export until the missing footage is supplied and the edited timeline has been checked.
+
+Please report the completed landscape map, saved script, storyboard and remaining asset gaps.
+
+**The creative goal is simple: make viewers feel they've discovered eight remarkable places, and leave them wanting to explore more.**

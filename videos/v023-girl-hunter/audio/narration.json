@@ -1,0 +1,114 @@
+{
+ "lines": {
+  "vo_01.wav": {
+   "line": 1,
+   "text": "If a Japanese girl walks up to you first, something interesting might be happening.",
+   "spoken": "If a Japanese girl walks up to you first, something interesting might be happening.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "f1109b2e2993dad2",
+   "duration": 4.997
+  },
+  "vo_02.wav": {
+   "line": 2,
+   "text": "In Japan, when a guy approaches a girl to flirt, there's a word for it: nanpa.",
+   "spoken": "In Japan, when a guy approaches a girl to flirt, there's a word for it: nahn-pah.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "7022029fc9f41f6d",
+   "duration": 5.097
+  },
+  "vo_03.wav": {
+   "line": 3,
+   "text": "But when a girl makes the first move? That's called gyakunan, or reverse pickup.",
+   "spoken": "But when a girl makes the first move? That's called gyah-koo-nahn, or reverse pickup.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "e6a8ec4d01e77a1b",
+   "duration": 5.155
+  },
+  "vo_04.wav": {
+   "line": 4,
+   "text": "And here's what makes it interesting.",
+   "spoken": "And here's what makes it interesting.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "d86e76779f855af4",
+   "duration": 1.823
+  },
+  "vo_05.wav": {
+   "line": 5,
+   "text": "Approaching complete strangers isn't always the norm in Japan, so getting approached out of nowhere can feel pretty unexpected.",
+   "spoken": "Approaching complete strangers isn't always the norm in Japan, so getting approached out of nowhere can feel pretty unexpected.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "7040fe19d781673e",
+   "duration": 8.028
+  },
+  "vo_06.wav": {
+   "line": 6,
+   "text": "Maybe she thinks you're cute. Maybe she's curious about you. Or maybe she's especially interested in dating foreigners.",
+   "spoken": "Maybe she thinks you're cute. Maybe she's curious about you. Or maybe she's especially interested in dating foreigners.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "95bd84528bebcb84",
+   "duration": 7.609
+  },
+  "vo_07.wav": {
+   "line": 7,
+   "text": "There's even a slang expression for that: gaijin hunter.",
+   "spoken": "There's even a slang expression for that: guy-jin hunter.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "2f7967e45fe00fac",
+   "duration": 3.551
+  },
+  "vo_08.wav": {
+   "line": 8,
+   "text": "But don't jump to conclusions just because someone asks for your LINE or Instagram.",
+   "spoken": "But don't jump to conclusions just because someone asks for your Line or Instagram.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "01e67c2e7718f2f8",
+   "duration": 5.321
+  },
+  "vo_09.wav": {
+   "line": 9,
+   "text": "She might simply want to get to know you.",
+   "spoken": "She might simply want to get to know you.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "8606b0064c0de788",
+   "duration": 1.94
+  },
+  "vo_10.wav": {
+   "line": 10,
+   "text": "So here's the real question…",
+   "spoken": "So here's the real question.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "8c3416c4fa8baff1",
+   "duration": 1.733
+  },
+  "vo_11.wav": {
+   "line": 11,
+   "text": "If a Japanese girl approached you on the street and asked for your number, what would you say?",
+   "spoken": "If a Japanese girl approached you on the street and asked for your number, what would you say?",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "lang": "en-us",
+   "sig": "2704673ee925c5ea",
+   "duration": 5.071
+  }
+ }
+}

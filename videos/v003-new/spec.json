@@ -1,0 +1,732 @@
+{
+ "id": "v003-japanese-women-american-men",
+ "title": "Do Japanese Women Actually Like American Men?",
+ "fps": 30,
+ "platforms": [
+  "yt"
+ ],
+ "sources": {
+  "g01": {
+   "file": "g01_v024-1_1.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g02": {
+   "file": "g02_v011-yellowtop_Create_an_8-second_photorealistic_vertical_6f6e2166.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g03": {
+   "file": "g03_v024-3_3.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g04": {
+   "file": "g04_v025-sweater_Girl_smiling_and_playing_hair_b8e9030a.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g05": {
+   "file": "g05_v025-whitecap_Woman_trying_to_kiss_cameraman_52094fc4.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g06": {
+   "file": "g06_v024-7_7.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g07": {
+   "file": "g07_v023-contact_Woman_asking_for_contact_informa_98d6bd2f.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g08": {
+   "file": "g08_v020-white_Woman_walking_towards_camera_c9eeb96e.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g09": {
+   "file": "g09_v007-ramen_3._Woman_eating_ramen_in_cafe_0004503d.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  },
+  "g10": {
+   "file": "g10_v014-osaka_Woman_dancing_in_street_47378d99.mp4",
+   "size": [
+    720,
+    1280
+   ],
+   "framings": {
+    "wide": "fill",
+    "close": [
+     170,
+     360,
+     460
+    ]
+   }
+  }
+ },
+ "music": {
+  "file": "videos/v003-new/Stylish Vlog Event Trap by Infraction [Copyright Free Music].mp3",
+  "allow_unlisted": true,
+  "style": "upbeat-dance",
+  "gain_db": -20.0,
+  "duck_db": -3.0
+ },
+ "structure": {
+  "beats_per_bar": 4,
+  "sections": [
+   {
+    "name": "01-hook",
+    "seconds": 3.2,
+    "shots": {
+     "source": "g06",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "02-walk",
+    "seconds": 2.6,
+    "shots": {
+     "source": "g08",
+     "source_in": 2.0,
+     "framing": "wide",
+     "speed": 1.6
+    }
+   },
+   {
+    "name": "03-foreign",
+    "seconds": 2.06,
+    "shots": {
+     "source": "g01",
+     "source_in": 1.5,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "04-reality",
+    "seconds": 2.0,
+    "shots": {
+     "source": "g02",
+     "source_in": 3.0,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "05-curious",
+    "seconds": 2.04,
+    "shots": {
+     "source": "g09",
+     "source_in": 0.6,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "06-cafe",
+    "seconds": 2.13,
+    "shots": {
+     "source": "g03",
+     "source_in": 2.0,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "07-cultures",
+    "seconds": 1.27,
+    "shots": {
+     "source": "g10",
+     "source_in": 1.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "08-wave",
+    "seconds": 1.32,
+    "shots": {
+     "source": "g07",
+     "source_in": 1.5,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "09-city",
+    "seconds": 1.61,
+    "shots": {
+     "source": "g04",
+     "source_in": 0.5,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "10-dance",
+    "seconds": 1.02,
+    "shots": {
+     "source": "g10",
+     "source_in": 4.5,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "11-nobody",
+    "seconds": 2.34,
+    "shots": {
+     "source": "g03",
+     "source_in": 5.0,
+     "framing": "close"
+    }
+   },
+   {
+    "name": "12-confident",
+    "seconds": 1.45,
+    "shots": {
+     "source": "g05",
+     "source_in": 2.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "13-attractive",
+    "seconds": 2.01,
+    "shots": {
+     "source": "g01",
+     "source_in": 5.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "14-communicate",
+    "seconds": 1.37,
+    "shots": {
+     "source": "g07",
+     "source_in": 3.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "15-treat",
+    "seconds": 1.4,
+    "shots": {
+     "source": "g09",
+     "source_in": 5.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "16-respect",
+    "seconds": 1.88,
+    "shots": {
+     "source": "g06",
+     "source_in": 3.3,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "17-passport",
+    "seconds": 1.6,
+    "shots": {
+     "source": "g04",
+     "source_in": 3.0,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "18-preferences",
+    "seconds": 1.1,
+    "shots": {
+     "source": "g10",
+     "source_in": 6.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "19-smile",
+    "seconds": 1.02,
+    "shots": {
+     "source": "g02",
+     "source_in": 5.5,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "20-kiss",
+    "seconds": 1.72,
+    "shots": {
+     "source": "g05",
+     "source_in": 4.0,
+     "framing": "wide"
+    },
+    "events": {
+     "label": [
+      "start"
+     ]
+    }
+   },
+   {
+    "name": "21-question",
+    "seconds": 2.11,
+    "shots": {
+     "source": "g02",
+     "source_in": 0.0,
+     "framing": "wide"
+    }
+   },
+   {
+    "name": "22-cta",
+    "seconds": 2.5,
+    "shots": {
+     "source": "g06",
+     "source_in": 5.3,
+     "framing": "wide"
+    }
+   }
+  ]
+ },
+ "narration": {
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lines": [
+   {
+    "text": "Do Japanese women actually like American men?",
+    "at": 0.1
+   },
+   {
+    "text": "Some American guys think being foreign gives them an advantage in Japan."
+   },
+   {
+    "text": "But the reality might surprise you."
+   },
+   {
+    "text": "Sure, some Japanese women are curious about dating Americans."
+   },
+   {
+    "text": "Different cultures, different personalities, even different expectations about romance."
+   },
+   {
+    "text": "But here's the part nobody talks about."
+   },
+   {
+    "text": "Being American doesn't automatically make you attractive."
+   },
+   {
+    "text": "How you communicate, how you treat someone, and whether you respect their culture matter more than your passport."
+   },
+   {
+    "text": "Everyone has their own preferences."
+   },
+   {
+    "text": "So, American guys… would you ever move to Japan for love?",
+    "spoken": "So, American guys, would you ever move to Japan for love?"
+   }
+  ]
+ },
+ "subtitles": {
+  "mode": "text",
+  "uppercase": true,
+  "max_chars_per_line": 22,
+  "max_lines": 2,
+  "size": 78,
+  "cues": [
+   {
+    "start": 0.1,
+    "end": 2.04,
+    "text": "DO JAPANESE WOMEN\nACTUALLY LIKE"
+   },
+   {
+    "start": 2.08,
+    "end": 3.19,
+    "text": "AMERICAN MEN?",
+    "color": "#FFF000",
+    "size": 100
+   },
+   {
+    "start": 3.22,
+    "end": 5.8,
+    "text": "SOME AMERICAN GUYS\nTHINK BEING FOREIGN",
+    "color": "#FFF000"
+   },
+   {
+    "start": 5.83,
+    "end": 7.84,
+    "text": "GIVES THEM AN\nADVANTAGE IN JAPAN."
+   },
+   {
+    "start": 7.88,
+    "end": 9.84,
+    "text": "BUT THE REALITY\nMIGHT SURPRISE YOU.",
+    "color": "#FF3434"
+   },
+   {
+    "start": 9.88,
+    "end": 10.34,
+    "text": "SURE,"
+   },
+   {
+    "start": 10.38,
+    "end": 12.48,
+    "text": "SOME JAPANESE\nWOMEN ARE CURIOUS"
+   },
+   {
+    "start": 12.51,
+    "end": 14.01,
+    "text": "ABOUT DATING\nAMERICANS.",
+    "color": "#FFF000"
+   },
+   {
+    "start": 14.05,
+    "end": 15.28,
+    "text": "DIFFERENT CULTURES,",
+    "color": "#FFF000",
+    "size": 96
+   },
+   {
+    "start": 15.32,
+    "end": 16.61,
+    "text": "DIFFERENT\nPERSONALITIES,"
+   },
+   {
+    "start": 16.64,
+    "end": 18.21,
+    "text": "EVEN DIFFERENT\nEXPECTATIONS"
+   },
+   {
+    "start": 18.25,
+    "end": 19.23,
+    "text": "ABOUT ROMANCE."
+   },
+   {
+    "start": 19.27,
+    "end": 21.57,
+    "text": "BUT HERE'S THE PART\nNOBODY TALKS ABOUT.",
+    "color": "#FF3434"
+   },
+   {
+    "start": 21.61,
+    "end": 23.02,
+    "text": "BEING AMERICAN\nDOESN'T AUTOMATICALLY"
+   },
+   {
+    "start": 23.05,
+    "end": 25.04,
+    "text": "MAKE YOU ATTRACTIVE.",
+    "color": "#FF3434"
+   },
+   {
+    "start": 25.07,
+    "end": 26.4,
+    "text": "HOW YOU COMMUNICATE,"
+   },
+   {
+    "start": 26.43,
+    "end": 27.8,
+    "text": "HOW YOU TREAT\nSOMEONE,"
+   },
+   {
+    "start": 27.84,
+    "end": 29.68,
+    "text": "AND WHETHER YOU\nRESPECT THEIR CULTURE",
+    "color": "#FFF000"
+   },
+   {
+    "start": 29.71,
+    "end": 31.28,
+    "text": "MATTER MORE THAN\nYOUR PASSPORT.",
+    "color": "#FFF000"
+   },
+   {
+    "start": 31.31,
+    "end": 33.4,
+    "text": "EVERYONE HAS THEIR\nOWN PREFERENCES."
+   },
+   {
+    "start": 33.43,
+    "end": 35.12,
+    "text": "SO, AMERICAN GUYS…",
+    "color": "#FFF000",
+    "size": 96
+   },
+   {
+    "start": 35.15,
+    "end": 37.25,
+    "text": "WOULD YOU EVER MOVE\nTO JAPAN FOR LOVE?",
+    "color": "#FF3434"
+   }
+  ]
+ },
+ "labels": {
+  "01-hook": [
+   {
+    "text": "DO JAPANESE WOMEN",
+    "fill": "#FFFFFF",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 960,
+    "size": 90,
+    "seconds": 3.15
+   },
+   {
+    "text": "ACTUALLY LIKE",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1070,
+    "size": 104,
+    "seconds": 3.15
+   },
+   {
+    "text": "AMERICAN MEN?",
+    "fill": "#FF3434",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1185,
+    "size": 112,
+    "seconds": 3.15
+   }
+  ],
+  "04-reality": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 780,
+    "y": 560,
+    "size": 170,
+    "seconds": 0.9
+   }
+  ],
+  "06-cafe": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 760,
+    "y": 710,
+    "size": 170,
+    "seconds": 0.9
+   }
+  ],
+  "08-wave": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 860,
+    "y": 620,
+    "size": 170,
+    "seconds": 0.9
+   }
+  ],
+  "17-passport": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 700,
+    "y": 600,
+    "size": 170,
+    "seconds": 0.9
+   }
+  ],
+  "20-kiss": [
+   {
+    "text": "←",
+    "fill": "#ff2020",
+    "stroke": "#ffffff",
+    "stroke_width": 6,
+    "x": 580,
+    "y": 830,
+    "size": 170,
+    "seconds": 0.9
+   },
+   {
+    "text": "♥",
+    "fill": "#FF3434",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 830,
+    "y": 600,
+    "size": 120,
+    "seconds": 1.2,
+    "delay_beats": 1
+   }
+  ],
+  "22-cta": [
+   {
+    "text": "WOULD YOU MOVE",
+    "fill": "#FFFFFF",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 960,
+    "size": 92,
+    "seconds": 2.48
+   },
+   {
+    "text": "TO JAPAN FOR LOVE? ♥",
+    "fill": "#FF3434",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1070,
+    "size": 92,
+    "seconds": 2.48
+   },
+   {
+    "text": "YES ♥ / NO — COMMENT BELOW!",
+    "fill": "#FFF000",
+    "stroke": "#000000",
+    "stroke_width": 10,
+    "x": 540,
+    "y": 1185,
+    "size": 62,
+    "seconds": 2.48
+   }
+  ]
+ },
+ "sfx": {
+  "on_cuts": false,
+  "section_whoosh": false,
+  "gain_db": -6.0,
+  "prefer": {
+   "label": "blip"
+  }
+ },
+ "style": {
+  "labels": {
+   "font": "Impact",
+   "font_style": "Regular"
+  },
+  "subtitles": {
+   "font": "Impact",
+   "font_style": "Regular",
+   "outline": 8,
+   "stroke_width": 10
+  },
+  "mix": {
+   "limiter": true,
+   "limiter_ceiling_db": -6.5
+  }
+ },
+ "export": {
+  "file": "japanese-women-american-men-preview.mp4"
+ },
+ "_notes": "10 characters drawn with random.Random(20261123) from 41 eligible library characters; see selection.md. g08 (v020 walking) at 1.6x = real-time correction of Veo slow motion (owner pref). Flags added by finish-flags.py after the skeleton build."
+}
